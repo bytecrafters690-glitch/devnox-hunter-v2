@@ -1,0 +1,37 @@
+DEVNOX HUNTER — third-party skill pack provenance
+===================================================
+
+Pack:    AboutSecurity pentest skills
+Source:  https://github.com/wgpsec/AboutSecurity (skills/ directory)
+Author:  WgpSec (wgpsec.org)
+Commit:  c0d3a4645f26be5b94f64344b501db4191dc9788
+Pull date: 2026-11-27
+
+Imported: 249 skills, flattened from skills/<category>/<skill>/ (and the deeper
+code-audit/java, code-audit/php, exploit/*, postexploit/product levels) into
+./skills/<skill>/ so DEVNOX HUNTER's flat skill loader can discover them.
+
+Imported data modules (second pull, same commit):
+  - Dic/      -> wordlists/aboutsecurity/ (305 files, mounted read-only at
+                 /opt/seclists/aboutsecurity so advanced tools accept
+                 "seclists:aboutsecurity/<path>")
+  - Payload/  -> skills/payload-library/references/ (88 files, 15 categories)
+  - Vuln/     -> skills/vuln-knowledge/references/ (664 entries, YAML frontmatter
+                 + Chinese exploit write-ups)
+Generated (not upstream files): the top-level SKILL.md files and index files in
+payload-library, vuln-knowledge and wordlist-library, plus the small
+vuln-knowledge/scripts/search.py fallback searcher.
+
+Not imported: the upstream evals/ directories (benchmark fixtures only).
+Kept as-is:   SKILL.md bodies, references/ files, dictionaries and payloads.
+
+Modification: the frontmatter `description` of the curated default-enabled
+skills was replaced with a concise English sentence so the agent's skill
+listing stays inside its 8 KB discovery budget. Bodies are unchanged.
+
+License: the upstream repository declares no license. This copy is included as
+reference material for authorized security testing; review with the upstream
+project before redistribution.
+
+Note: the upstream category layout is preserved in this file only; on disk all
+skills are flat because the loader and agent bindings use the directory name.
