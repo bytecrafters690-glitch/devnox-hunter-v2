@@ -1,0 +1,257 @@
+# Wordlist index
+
+Generated from `_meta.yaml`. Every path is relative to the SecLists root as
+`seclists:aboutsecurity/<path>`. Use `wordlist_lookup` to filter at runtime.
+
+## auth (47 files)
+_认证相关字典集合，包含用户名密码对、凭据组合_
+
+- `auth/credential-pair.txt` — 常见的用户名:密码组合对（冒号分隔）
+- `auth/device-default/oa-system-default.txt` — 政务/企业 OA 系统默认口令（致远OA、泛微OA 等）
+- `auth/device-default/security-appliance-default.txt` — 防火墙/VPN/安全审计/日志审计等安全设备默认口令（天融信、华为、H3C、启明星辰、深信服、安恒、绿盟、网神、联想网御等）
+- `auth/flask/flask-secret-key.txt` — 常见 Flask SECRET_KEY 示例（flask secret key wordlist）
+- `auth/jwt/jwt-secret.txt` — 常见默认 JWT HMAC 密钥（jwt secret wordlist）
+- `auth/password/complex/alphanum-6char.txt` — 6位字母数字混合密码（含大小写和数字）
+- `auth/password/complex/alphanum-8char.txt` — 8位字母数字混合密码（含大小写和数字）
+- `auth/password/complex/complex-6char-all-four-rules.txt` — 6位密码，满足大写+小写+数字+特殊字符四种规则
+- `auth/password/complex/complex-6char-alpha-digit-special.txt` — 6位密码，含字母+数字+特殊字符
+- `auth/password/complex/complex-6char-three-of-four.txt` — 6位密码，满足四种字符类型中的任意三种
+- `auth/password/complex/complex-6char-upper-lower-digit-no-repeat.txt` — 6位密码，含大小写+数字且无重复字符
+- `auth/password/complex/complex-6char-upper-lower-digit.txt` — 6位密码，含大写+小写+数字
+- `auth/password/complex/complex-8char-all-four-rules.txt` — 8位密码，满足大写+小写+数字+特殊字符四种规则
+- `auth/password/complex/complex-8char-alpha-digit-special.txt` — 8位密码，含字母+数字+特殊字符
+- `auth/password/complex/complex-8char-three-of-four.txt` — 8位密码，满足四种字符类型中的任意三种
+- `auth/password/complex/complex-8char-upper-lower-digit-no-repeat.txt` — 8位密码，含大小写+数字且无重复字符
+- `auth/password/complex/complex-8char-upper-lower-digit.txt` — 8位密码，含大写+小写+数字
+- `auth/password/complex/complex-top100.txt` — 最常见的100个复杂密码
+- `auth/password/complex/complex-top1000.txt` — 最常见的1000个复杂密码
+- `auth/password/complex/complex-top30.txt` — 最常见的30个复杂密码
+- `auth/password/pass-admin.txt` — 以admin为前缀的管理员常用密码组合
+- `auth/password/password-top10.txt` — 最常见的10个弱口令，覆盖常见密码与 rockyou 高频口令子集
+- `auth/password/password-top100.txt` — 最常见的约100个弱口令，覆盖常见密码与 rockyou 高频口令子集
+- `auth/password/password-top1000.txt` — 约1000个常见弱口令集合，覆盖常见密码与 rockyou 高频口令子集
+- `auth/password/password-top100000.txt` — 约100000个密码的超大字典，可替代 rockyou 常见密码字典
+- `auth/password/password-top20000.txt` — 约20000个常用密码集合，可替代 rockyou 做常见密码爆破
+- `auth/password/sql.txt` — SQL注入认证绕过用的密码Payload
+- `auth/password/wpa/top200000-wpa.txt` — 约20万个最常见的WPA/WiFi密码
+- `auth/password/wpa/top447-wpa.txt` — 最常见的447个WiFi密码
+- `auth/password/wpa/top4800-wpa.txt` — 最常见的4800个WiFi密码
+- `auth/password/wpa/top62-wpa.txt` — 最常见的62个WiFi密码
+- `auth/username/cn-email.txt` — 中国常见测试邮箱地址格式的用户名（含163/qq/gmail等后缀）
+- `auth/username/cn-phone.txt` — 中国常见测试手机号码格式
+- `auth/username/pinyin/cn-firstname.txt` — 中国常见名字（中文汉字）
+- `auth/username/pinyin/cn-fullname-14k.txt` — 大规模中文全名集合（汉字，约14000个）
+- `auth/username/pinyin/cn-fullname-1k.txt` — 常见中文全名（汉字，约1000个）
+- `auth/username/pinyin/cn-surname.txt` — 中国常见姓氏（中文汉字，含复姓）
+- `auth/username/pinyin/lastname.txt` — 中国常见姓氏的拼音格式
+- `auth/username/pinyin/pinyin-abbrev.txt` — 姓氏全拼+名字首字母缩写格式（如zhangj、caijh）
+- `auth/username/pinyin/pinyin-dot-fullname.txt` — 点分全名拼音格式（如zhang.wei、w.zhang）
+- `auth/username/pinyin/pinyin-firstname.txt` — 中文名字的拼音（如anqi、anyang）
+- `auth/username/pinyin/pinyin-fullname.txt` — 中文姓名全拼连写格式（如anwenran、baihonglu）
+- `auth/username/pinyin/pinyin-initials.txt` — 中文姓名首字母缩写格式（如cb、cf）
+- `auth/username/user-mail.txt` — 常见的邮件系统管理员用户名
+- `auth/username/user-us.txt` — 英文常见用户名集合
+- `auth/username/user-web.txt` — Web应用常见用户名及数字ID
+- `auth/username/username-top10000.txt` — 约10000个通用用户名集合
+
+## network (4 files)
+_网络扫描相关字典，含DNS服务器、排除网段和本地IP变体_
+
+- `network/dns-servers.txt` — 常用公共DNS服务器IP地址（含国内外）
+- `network/exclude.txt` — 扫描时应排除的保留IP网段（内网、环回等）
+- `network/local-ip.txt` — 本地回环地址的各种编码和表示变体
+- `network/subdomain/subdomain-common.txt` — 常见子域名字典（业务/环境/基础设施关键字，如 api、admin、oa、vpn、mail、test、dev 等）
+
+## port (43 files)
+_各类网络服务端口的默认凭据字典集合，含端口列表_
+
+- `port/db2/pass.txt` — DB2数据库常见默认密码
+- `port/db2/user.txt` — DB2数据库常见默认用户名
+- `port/esxi/pass.txt` — ESXi常见密码
+- `port/esxi/user.txt` — ESXi常见用户名
+- `port/ftp/pass.txt` — FTP服务常见密码
+- `port/ftp/user.txt` — FTP服务常见用户名
+- `port/memcached/pass.txt` — Memcached常见密码
+- `port/memcached/user.txt` — Memcached常见用户名
+- `port/mongodb/pass.txt` — MongoDB常见密码
+- `port/mongodb/user.txt` — MongoDB常见用户名
+- `port/mysql/pass.txt` — MySQL常见密码
+- `port/mysql/user.txt` — MySQL常见默认用户名
+- `port/oracle/pass.txt` — Oracle数据库常见密码
+- `port/oracle/sid.txt` — Oracle数据库常见SID名称
+- `port/oracle/user-common.txt` — Oracle最常见的默认用户名（精简版）
+- `port/oracle/user-extended.txt` — Oracle数据库用户名大字典
+- `port/pop3/pass.txt` — POP3邮件服务常见密码
+- `port/pop3/user.txt` — POP3邮件服务用户名大字典
+- `port/port-list.md` — 常见端口号与对应服务的详细对照表
+- `port/port.txt` — 常用端口号列表
+- `port/postgresql/pass.txt` — PostgreSQL常见密码
+- `port/postgresql/user.txt` — PostgreSQL常见默认用户名
+- `port/rdp/pass.txt` — RDP远程桌面常见密码
+- `port/rdp/user.txt` — RDP远程桌面常见用户名
+- `port/redis/pass.txt` — Redis常见认证密码
+- `port/smtp/cn-email-username.txt` — 中国常见邮箱用户名集合
+- `port/smtp/pass.txt` — SMTP邮件服务常见密码
+- `port/smtp/us-email-username.txt` — 英文常见邮箱用户名集合
+- `port/smtp/user.txt` — SMTP邮件服务通用用户名大字典
+- `port/snmp/pass.txt` — SNMP常见社区字符串（Community String）
+- `port/sqlserver/pass.txt` — SQL Server常见密码
+- `port/sqlserver/user.txt` — SQL Server常见默认用户名
+- `port/ssh/pass-common.txt` — SSH常见密码精简版
+- `port/ssh/pass-extended.txt` — SSH常见密码扩展版
+- `port/ssh/user-common.txt` — SSH最常见默认用户名（精简版）
+- `port/ssh/user-extended.txt` — SSH常见用户名扩展版
+- `port/svn/pass.txt` — SVN服务常见密码
+- `port/svn/user.txt` — SVN服务常见用户名
+- `port/telnet/pass.txt` — Telnet服务常见密码
+- `port/telnet/user.txt` — Telnet服务常见用户名
+- `port/vnc/pass.txt` — VNC远程桌面常见密码
+- `port/weblogic/pass.txt` — WebLogic常见默认密码
+- `port/weblogic/user.txt` — WebLogic默认用户名
+
+## regular (29 files)
+_通用基础数据字典，含字母、数字、地址、关键词等规则化数据_
+
+- `regular/address/area-code.txt` — 全国行政区划代码（省/市/区/县）
+- `regular/address/cn-areas.txt` — 中国区/县级行政区名称
+- `regular/address/cn-cities.txt` — 中国城市名称列表
+- `regular/address/cn-pcas.json` — 中国省市区街道四级联动JSON数据
+- `regular/eicar.txt` — EICAR防病毒测试文件标准字符串
+- `regular/keyword/keyword-common.txt` — 配置文件中的敏感关键词（数据库连接、密码等）
+- `regular/letter/lower-1char.txt` — 单个小写字母a到z
+- `regular/letter/lower-2char.txt` — 两位小写字母全排列（aa到zz）
+- `regular/letter/lower-3char.txt` — 三位小写字母全排列（aaa到zzz）
+- `regular/letter/lower-4char.txt` — 四位小写字母全排列（aaaa到zzzz）
+- `regular/letter/misc.txt` — 数字和常见短字符串混合集合
+- `regular/letter/upper-1char.txt` — 单个大写字母A到Z
+- `regular/letter/upper-2char.txt` — 两位大写字母全排列（AA到ZZ）
+- `regular/letter/upper-3char.txt` — 三位大写字母全排列（AAA到ZZZ）
+- `regular/letter/upper-4char.txt` — 四位大写字母全排列（AAAA到ZZZZ）
+- `regular/number/birthday.txt` — 日期格式数字集合（19800101-20201231等）
+- `regular/number/num-0-10.txt` — 数字0到10
+- `regular/number/num-0-100.txt` — 数字0到100
+- `regular/number/num-0-1000.txt` — 数字0到1000
+- `regular/number/num-0-10000.txt` — 数字0到10000
+- `regular/number/num-0-100000.txt` — 数字0到100000
+- `regular/number/num-0-5000.txt` — 数字0到5000
+- `regular/number/num-00-99.txt` — 两位数字00到99（补零格式）
+- `regular/number/num-000-999.txt` — 三位数字000到999（补零格式）
+- `regular/number/num-0000-1000.txt` — 四位数字0000到1000（补零格式）
+- `regular/number/num-000000-010000.txt` — 六位数字000000到010000
+- `regular/number/num-000000-100000.txt` — 六位数字000000到100000
+- `regular/number/num-1000-9999.txt` — 四位数字1000到9999
+- `regular/seo/seo-word.txt` — 黑帽SEO/博彩/棋牌等违规关键词集合
+
+## web (110 files)
+_Web方向字典总集合，按用途细分为目录扫描、API参数、文件上传、备份文件、HTTP头、Webshell、DNS、报错指纹、CMS、中间件与服务等子字典_
+
+- `web/api-param/api.txt` — API路径分隔符和特殊编码字符
+- `web/api-param/param-callback.txt` — JSONP回调函数常见参数名及测试值
+- `web/api-param/param-captcha.txt` — 验证码绕过用的常见测试值
+- `web/api-param/param-common.txt` — 常见敏感信息相关参数名（身份证、手机号、用户ID等）
+- `web/api-param/param-extended.txt` — 大规模通用HTTP参数名字典
+- `web/api-param/param-findpassword.txt` — 找回密码功能相关的接口路径和参数名
+- `web/api-param/param-imagesize.txt` — 图片尺寸相关参数名及大数值Payload
+- `web/api-param/param-json.txt` — JSON格式的分页请求Payload模板
+- `web/api-param/param-lfi.txt` — 本地文件包含（LFI）常见参数名
+- `web/api-param/param-login.txt` — 登录接口常见路径和参数名
+- `web/api-param/param-rce.txt` — 远程命令执行（RCE）常见参数名
+- `web/api-param/param-redirect.txt` — URL重定向绕过Payload集合
+- `web/api-param/param-register.txt` — 用户注册功能相关的接口路径和参数名
+- `web/api-param/param-sqli.txt` — SQL注入常见参数名
+- `web/api-param/param-ssrf.txt` — SSRF常见参数名
+- `web/api-param/param-xss.txt` — XSS常见参数名
+- `web/api-param/top100-param-cookie.txt` — 最常见的100个Cookie参数名
+- `web/api-param/top100-param-get.txt` — 最常见的100个GET请求参数名
+- `web/api-param/top100-param-post.txt` — 最常见的100个POST请求参数名
+- `web/cms/thinkphp-controller.txt` — ThinkPHP框架控制器和类名集合
+- `web/cms/wordpress.txt` — WordPress核心文件和管理路径集合
+- `web/ctf/param.txt` — CTF常用的文件包含和命令执行Payload
+- `web/ctf/sql.txt` — CTF SQL注入常用数字和测试值
+- `web/ctf/uri.txt` — CTF常用的备份文件和源码泄露路径
+- `web/directory/admin-dir.txt` — 后台管理目录路径集合
+- `web/directory/api.txt` — API接口路径和Spring Actuator端点
+- `web/directory/asp/asp-directory.txt` — ASP网站目录路径大字典
+- `web/directory/asp/asp.txt` — ASP文件路径大字典（含.asp后缀）
+- `web/directory/asp/top100-asp.txt` — 最常见的100个ASP页面路径
+- `web/directory/aspx/ashx.txt` — ASHX处理程序路径字典
+- `web/directory/aspx/aspx-directory.txt` — ASPX网站目录路径大字典
+- `web/directory/aspx/aspx.txt` — ASPX文件路径字典
+- `web/directory/aspx/top100-ashx.txt` — 最常见的ASHX处理程序路径
+- `web/directory/aspx/top100-aspx.txt` — 最常见的100个ASPX页面路径
+- `web/directory/common.txt` — 通用Web目录和文件路径
+- `web/directory/js/js.txt` — 常见JS文件路径集合
+- `web/directory/jsp/action.txt` — Struts的.action路径集合
+- `web/directory/jsp/do-directory.txt` — .do后缀的目录路径字典
+- `web/directory/jsp/do.txt` — .do后缀的文件路径大字典
+- `web/directory/jsp/jsp-directory.txt` — JSP网站目录路径字典
+- `web/directory/jsp/jsp.txt` — JSP文件路径大字典
+- `web/directory/jsp/top100-do.txt` — 最常见的100个.do路径
+- `web/directory/jsp/top100-jsp.txt` — 最常见的100个JSP页面路径
+- `web/directory/login.txt` — 登录页面路径集合
+- `web/directory/main.txt` — 大规模综合目录扫描字典
+- `web/directory/payment-callback.txt` — 微信支付、支付宝异步通知与支付回调路径
+- `web/directory/php/php-directory.txt` — PHP网站目录路径字典
+- `web/directory/php/php.txt` — PHP文件路径大字典
+- `web/directory/php/top100-php.txt` — 最常见的100个PHP页面路径
+- `web/directory/redteam-config.txt` — 红队常用的敏感配置文件路径（.aws、.git、.env等）
+- `web/directory/redteam-file-suffix.txt` — 红队常用的敏感文件后缀名
+- `web/directory/redteam-file.txt` — 红队常用的敏感文件名（不含后缀）
+- `web/directory/secondary/secondary-common.txt` — 常见二级目录路径精简版
+- `web/directory/secondary/secondary-extended.txt` — 二级目录路径大字典
+- `web/dns/dns.txt` — 超大规模子域名前缀字典
+- `web/dns/oob.txt` — 常见OOB（带外数据）DNS平台域名
+- `web/dns/top-dns.txt` — 最常见的子域名前缀
+- `web/errors/top100-errors.txt` — 最常见的100个Web应用错误信息特征
+- `web/file-backup/bak-directory.txt` — 备份文件目录路径字典
+- `web/file-backup/bak.txt` — 常见备份文件路径（.bak等）
+- `web/file-backup/cfm-directory.txt` — ColdFusion CFM文件目录路径
+- `web/file-backup/cfm.txt` — ColdFusion CFM敏感文件路径
+- `web/file-backup/cgi-directory.txt` — CGI脚本目录路径
+- `web/file-backup/cgi.txt` — CGI脚本文件路径
+- `web/file-backup/db-directory.txt` — 数据库文件目录路径（.mdb等）
+- `web/file-backup/db.txt` — 数据库文件路径（.mdb等）
+- `web/file-backup/misc.txt` — 综合杂项文件扫描大字典
+- `web/file-backup/py.txt` — Python脚本文件路径
+- `web/file-backup/suffix.txt` — 备份文件后缀变体集合（.bak、.swp等编辑器临时文件）
+- `web/file-backup/txt.txt` — TXT文本文件路径
+- `web/http/header-auth.txt` — 常见认证相关的HTTP请求头（Token、Authorization等）
+- `web/http/header-mimetypes.txt` — 完整的MIME类型（Content-Type）列表
+- `web/http/header-redteam.txt` — 红队工具和扫描器的User-Agent特征
+- `web/http/header-refer-ip.txt` — IP伪造相关的HTTP请求头（X-Forwarded-For等）
+- `web/http/header-refer.txt` — 常见HTTP请求头名称集合
+- `web/http/header-sessionid.txt` — 常见Session ID的Cookie名称
+- `web/http/header-spider.txt` — 主流搜索引擎爬虫的User-Agent
+- `web/http/methods.txt` — HTTP请求方法集合（含标准和非标准方法）
+- `web/http/proxifier-filter.txt` — Proxifier代理过滤规则域名列表
+- `web/http/top500-user-agent.txt` — 最常见的500个User-Agent字符串
+- `web/middleware/cas/pass.txt` — CAS系统默认密码
+- `web/middleware/cas/user.txt` — CAS系统默认用户名
+- `web/middleware/middleware-pass.txt` — 各类中间件的默认用户名密码对照表
+- `web/middleware/rabbitmq/pass.txt` — RabbitMQ常见密码
+- `web/middleware/rabbitmq/user.txt` — RabbitMQ常见用户名
+- `web/middleware/shiro/key.txt` — Shiro RememberMe加密密钥（AES Key）大字典
+- `web/middleware/spring/spring-configuration-metadata.txt` — Spring Boot配置属性名集合
+- `web/middleware/tomcat/basic.txt` — Tomcat Manager的用户名:密码组合对（Basic认证格式）
+- `web/middleware/tomcat/pass.txt` — Tomcat常见密码
+- `web/middleware/tomcat/tomcat.txt` — Tomcat敏感路径和管理接口
+- `web/middleware/tomcat/user.txt` — Tomcat常见用户名
+- `web/middleware/weblogic/pass.txt` — WebLogic控制台常见密码
+- `web/middleware/weblogic/user.txt` — WebLogic控制台常见用户名
+- `web/middleware/weblogic/weblogic.txt` — WebLogic敏感路径和管理接口集合
+- `web/middleware/zabbix/pass.txt` — Zabbix默认密码
+- `web/middleware/zabbix/user.txt` — Zabbix常见用户名
+- `web/service/druid/pass.txt` — Druid监控平台常见密码
+- `web/service/druid/user.txt` — Druid监控平台常见用户名
+- `web/service/jira/jira.txt` — Jira敏感接口和信息泄露路径
+- `web/service/phpmyadmin/pass.txt` — phpMyAdmin常见密码
+- `web/service/phpmyadmin/user.txt` — phpMyAdmin常见用户名
+- `web/service/xxljob/xxl-path.txt` — XXL-JOB管理平台常见部署路径
+- `web/upload/asp.txt` — ASP文件上传后缀绕过变体
+- `web/upload/content-type.txt` — Content-Type MIME类型集合
+- `web/upload/htaccess.txt` — .htaccess文件名大小写变体
+- `web/upload/jsp.txt` — JSP文件上传后缀绕过变体
+- `web/upload/php.txt` — PHP文件上传后缀绕过变体
+- `web/upload/upload-suffix.txt` — 通用文件上传后缀名集合
+- `web/webshell/dir.txt` — 常见Webshell文件路径大字典
+- `web/webshell/webshell-pass.txt` — Webshell连接密码超大字典

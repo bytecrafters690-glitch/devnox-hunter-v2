@@ -1,0 +1,42 @@
+ok  	github.com/Autumn-27/artex/advtool	(cached)
+ok  	github.com/Autumn-27/artex/agent	(cached)
+ok  	github.com/Autumn-27/artex/archivestore	(cached)
+ok  	github.com/Autumn-27/artex/attackgraph	(cached)
+ok  	github.com/Autumn-27/artex/bizlogic	(cached)
+ok  	github.com/Autumn-27/artex/browserengine	(cached)
+ok  	github.com/Autumn-27/artex/cmd/artex	(cached)
+?   	github.com/Autumn-27/artex/cmd/artex-archive-check	[no test files]
+ok  	github.com/Autumn-27/artex/config	(cached)
+ok  	github.com/Autumn-27/artex/covsched	(cached)
+ok  	github.com/Autumn-27/artex/cvekb	(cached)
+ok  	github.com/Autumn-27/artex/db	0.157s
+ok  	github.com/Autumn-27/artex/depscan	0.038s
+ok  	github.com/Autumn-27/artex/detection	0.222s
+ok  	github.com/Autumn-27/artex/diff	(cached)
+ok  	github.com/Autumn-27/artex/egress	3.240s
+?   	github.com/Autumn-27/artex/enrich	[no test files]
+ok  	github.com/Autumn-27/artex/evidence	0.010s
+ok  	github.com/Autumn-27/artex/guard	0.026s
+ok  	github.com/Autumn-27/artex/httpseq	0.006s
+ok  	github.com/Autumn-27/artex/intercept	3.670s
+ok  	github.com/Autumn-27/artex/internal/flags	0.005s
+ok  	github.com/Autumn-27/artex/knowledge	0.395s
+ok  	github.com/Autumn-27/artex/llmpool	0.059s
+ok  	github.com/Autumn-27/artex/llmrec	0.017s
+ok  	github.com/Autumn-27/artex/mcphttp	7.191s
+ok  	github.com/Autumn-27/artex/notify	0.243s
+ok  	github.com/Autumn-27/artex/postmortem	0.008s
+ok  	github.com/Autumn-27/artex/probe	(cached)
+ok  	github.com/Autumn-27/artex/recon	(cached)
+ok  	github.com/Autumn-27/artex/remediation	0.006s
+ok  	github.com/Autumn-27/artex/replay	(cached)
+ok  	github.com/Autumn-27/artex/report	0.009s
+ok  	github.com/Autumn-27/artex/secretscan	0.048s
+ok  	github.com/Autumn-27/artex/server	25.869s
+ok  	github.com/Autumn-27/artex/server/sched	(cached)
+ok  	github.com/Autumn-27/artex/sidequestion	0.327s
+ok  	github.com/Autumn-27/artex/strategy	0.015s
+ok  	github.com/Autumn-27/artex/traffic	41.804s
+ok  	github.com/Autumn-27/artex/traffic/rewrite	(cached)
+ok  	github.com/Autumn-27/artex/verification	(cached)
+EXIT=0
