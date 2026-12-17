@@ -1,0 +1,17 @@
+            t            | count 
+-------------------------+-------
+ intercept_rules         |    21
+ llm_records             |   506
+ mcp_tools_cache         |    25
+ notification_deliveries |     2
+ rsi_lessons             |     2
+ rsi_lesson_usage        |     4
+ execution_campaigns     |     1
+ attack_paths            |     2
+ strategy_decisions      |     3
+ detection_runs          |     2
+ remediation_records     |     1
+ remediation_retests     |     2
+ finding_retests         |     2
+(13 rows)
+

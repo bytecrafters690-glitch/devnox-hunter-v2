@@ -1,0 +1,23 @@
+# Step 5 host-aware scheduler — evidence
+# server/sched: per-host sem (cap 2), global budget (16), 429/503 penalty
+# backoff w/ Retry-After + jitter, per-host start spacing, deterministic
+# lock order, ctx-cancellable. ARTEX_SCHED_* env config.
+#
+# Unit tests (server/sched): 7 tests PASS — per-host cap, global budget,
+# penalty backoff, Retry-After honor, politeness spacing, concurrent cap.
+#
+# Wiring:
+#   engine.runIntent -> acquireIntentSlots(workCtx) after claim, before
+#   Execute; hosts from intent asset_ids -> asset domain/url/ip.
+#   traffic sink.Response -> sched.Shared().Observe(host,status,retryAfter)
+#   for EVERY proxied response.
+#
+# LIVE (post-redeploy):
+#   GET /api/sched/status -> {"count":2,"hosts":[
+#     {"host":"api.pdtm.sh","capacity":2,"in_flight":0,"strikes":0},
+#     {"host":"web.archive.org","capacity":2,"in_flight":0,"strikes":0}]}
+#   — real proxied responses from the recon pipeline's paramspider stage
+#   registered hosts in the shared scheduler. Observe path proven live.
+#
+# Honest gap: intent-level Acquire blocking not yet observed on a live
+# multi-intent task (unit-tested; fires on next real task run).

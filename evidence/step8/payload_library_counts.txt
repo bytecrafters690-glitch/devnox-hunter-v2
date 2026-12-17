@@ -1,0 +1,18 @@
+      class      | source | count 
+-----------------+--------+-------
+ auth_bypass     | seed   |     1
+ cmdi            | seed   |     1
+ crlf            | seed   |     1
+ graphql         | seed   |     1
+ hpp             | seed   |     1
+ jwt             | seed   |     1
+ lfi             | seed   |     1
+ mass_assignment | seed   |     1
+ open_redirect   | seed   |     1
+ sqli            | seed   |     2
+ ssrf            | seed   |     1
+ ssti            | seed   |     1
+ xss             | seed   |     1
+ xxe             | seed   |     1
+(14 rows)
+

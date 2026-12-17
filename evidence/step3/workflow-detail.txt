@@ -1,0 +1,28 @@
+         kind         | count 
+----------------------+-------
+ admission_accepted   |     1
+ approval_granted     |     1
+ approval_requested   |     2
+ campaign_cancelled   |     1
+ campaign_started     |     1
+ decision_generated   |     3
+ mode_selected        |     1
+ operation_dispatched |     1
+ operation_failed     |     1
+ operation_selected   |     3
+ strategy_reassessed  |     1
+(11 rows)
+
+ src_entity_id |  rel_type   | dst_entity_id | confidence 
+---------------+-------------+---------------+------------
+             1 | has_finding |             3 |          1
+             2 | contains    |             1 |          1
+             2 | has_finding |             3 |          1
+(3 rows)
+
+ id | finding_id |  status   |  verdict   |                                                                          left                                                                          
+----+------------+-----------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------
+  3 |        124 | completed | reproduced | Vulnerability #124 (xp_cmdshell RCE via SubmitFeedbackForm difficultPartsText) is still reproducible. All three injection payloads (file write, file r
+  2 |         78 | completed | reproduced | Reproduced: GET /web/database/manager still returns HTTP 200 to an unauthenticated visitor, rendering the full Odoo database management UI (database e
+(2 rows)
+

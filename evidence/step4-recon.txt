@@ -1,0 +1,35 @@
+# Step 4 deterministic recon runner — live evidence (task 52, defenceinvestorcell.gov.in)
+# POST /api/tasks/52/recon/run -> 202 {"status":"started","domains":["defenceinvestorcell.gov.in"]}
+# duplicate POST -> 409 "a recon pipeline is already running"
+#
+# Activity feed (worker=recon):
+#   "recon pipeline started on 1 in-scope domain(s)"
+#   "recon pipeline finished: subfinder=completed(2 rows) dnsx=completed(2 rows)
+#    naabu=completed(618 rows) httpx=completed | assets upserted:
+#    subdomains=2 ips=2 ports=618 services=0 endpoints=0"
+#   (earlier run: httpx=failed -> root-caused to 500-port probe explosion,
+#    fixed by web-port filter; stage errors now surfaced in summary)
+#
+# DB evidence:
+#   assets task_ids @> {52}: subdomain=2 (www, www7), ip=1 (164.100.252.243,
+#   open_ports JSONB populated), root_domain=1, service=1 (pre-existing)
+#
+# Honest caveats:
+#   - httpx completed with 0 live hosts: target did not answer HTTP probes
+#     (manual httpx probe agreed); katana/nuclei stages skipped (no hosts).
+#   - naabu reported 618 "open" ports incl. port 1,3,4 — almost certainly a
+#     SYN-ACK tarpitting firewall; treated as raw observations, not verified.
+#   - Pipeline is API-triggered; planner auto-seeding from graph is NOT yet wired.
+#   - Nuclei stage disabled (reconNucleiTags returns "") pending Step 14 policy.
+
+# --- completion run (post CA-fix build) ---
+# paramspider=completed(10 rows) — MITM CA export fixed python-requests TLS.
+# E2E fixture: scope root_domain=172.18.0.1.nip.io (local http.server:8000,
+# removed after verification) -> full chain wrote service+endpoint asset rows:
+#   "recon pipeline finished: ... httpx=completed(1 rows) katana=completed(1 rows)
+#    paramspider=completed | assets upserted: subdomains=2 ips=3 ports=992
+#    services=1 endpoints=1"
+#   assets: service http://172.18.0.1.nip.io:80 (502 via recorder proxy),
+#   endpoint GET same URL. Scope fixture deleted afterwards.
+# Auto-seed: maybeAutoRecon wired into engine start (goals.go), ARTEX_RECON_AUTOSTART=0 disables.
+# UI: 'Run recon' button on task Assets tab -> POST /tasks/{id}/recon/run.

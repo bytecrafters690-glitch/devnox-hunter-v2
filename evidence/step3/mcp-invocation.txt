@@ -1,0 +1,5 @@
+# MCP real tool invocation — playwright-mcp stdio JSON-RPC (inside artex container)
+# initialize -> protocolVersion 2024-11-05, serverInfo Playwright 1.64.0-alpha
+# tools/call browser_navigate http://127.0.0.1:8787/api/health ->
+#   "### Ran Playwright code / await page.goto(...) / Page URL: http://127.0.0.1:8787/api/health / Snapshot written"
+# NOTE: real MCP server + real Chromium. Navigated to local health endpoint only.

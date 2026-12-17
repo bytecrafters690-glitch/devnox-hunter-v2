@@ -1,0 +1,43 @@
+# Step 6 OOB correlator — evidence
+# db/migrations/0031_oob_interactions.sql + schema.sql mirror + db/oob.go
+# server/oob.go: public /oob/{token} sink (no JWT — caller is the target),
+#   authenticated GET/POST /api/tasks/{id}/oob/interactions (list + dns/smtp ingest)
+# agent: ToolSet.SetVerificationCallback + SetOOBBase; Worker.SetOOB and
+#   MainAgent.SetOOB wired in server/task_llm.go; verify_finding description
+#   advertises the live collection base when ARTEX_OOB_BASE_URL is set.
+#
+# Tests: db/oob_test.go TestOOBInteractionLifecycle PASS on real Postgres
+#   (throwaway pg container): record→hit→list→bind→task-scoped list.
+#   go build/vet/test green: db, agent, server, server/sched, verification.
+#
+# LIVE (devnox-hunter stack, ARTEX_OOB_BASE_URL=http://172.18.0.1:8797/oob):
+#   GET /oob/not-a-token            -> 404 (junk rejected pre-insert)
+#   GET /oob/artex-oob-0123...0123  -> 200 "ok", row kind=http source=172.18.0.1
+#   POST /api/tasks/52/oob/interactions {kind:dns} -> 202, row task_id=52
+#   GET  /api/tasks/52/oob/interactions -> 1 row (dns, bound)
+#   psql: 2 rows total; http row unbound (sink can't know owner — by design,
+#   BindOOBTokenTask attaches on checker hit).
+#
+# Honest gaps:
+#   - No live verify_finding oob probe run yet (needs an LLM-driven task);
+#     checker path is unit-tested at db layer + wired at compile time.
+#   - DNS/SMTP listeners not implemented — external collectors forward via
+#     the authenticated ingest endpoint (kind=dns|smtp).
+#   - Headless-XSS verifier and payload-class wiring (blind SSRF/XXE/SQLi/
+#     log4j templates) are later steps.
+
+# === LIVE VERIFY_FINDING OOB PROBE (job 8, finding 124, task 52) ===
+# Fixture: python http.server container oob-fixture @172.18.0.5:8899 on
+# devnox-hunter_default; simulates a blind target by fetching the `u` param.
+# Scope: temp ip rows 172.18.0.1/32, 172.18.0.5/32 (+nip.io subdomain) added
+# then DELETED after the run — task 52 scope restored.
+#
+# POST /api/tasks/52/findings/124/verify {probe:oob, approve_oob,
+#   approve_intrusive, baseline+test -> fixture /fetch?u=.../oob/{{token}}}
+# Result: state=confirmed poe=3 verification_status=verified (verification_id 26)
+# Fixture log: HIT /fetch?u=http://172.18.0.3:8787/oob/artex-oob-80d9...
+#   CB-> 200
+# oob_interactions: token row kind=http task_id=52 (auto-bound by checker)
+# First attempt (job 7) honestly failed inconclusive: nip.io DNS refused in
+# gluetun netns + host-published port unreachable from containers — rerun
+# with container fixture + IP literal succeeded. DNS/HTTP sink path proven.

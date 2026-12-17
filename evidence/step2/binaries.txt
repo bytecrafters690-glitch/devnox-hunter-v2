@@ -1,0 +1,13 @@
+# Step 2 binary verification — container devnox-hunter-artex-1 (image devnox-hunter:local, post-rebuild)
+# verified $(date -u) inside freshly recreated container — no hot-patches
+gau          gau version: 2.2.4
+gobuster     gobuster version 3.8.2
+amass        v5.1.3
+wpscan       3.8.28 (ruby gem)
+arjun        usage banner OK
+nikto        Nikto 2.6.1 (LW 2.5)  <- perl deps BAKED (libnet-ssleay-perl libio-socket-ssl-perl libxml-writer-perl libnet-dns-perl)
+paramspider  /usr/local/bin/paramspider -> /opt/paramspider/.venv/bin/paramspider
+gowitness    usage banner OK (v3.2.2, sha256-pinned fetch)
+dnsx         -h banner OK (v1.3.1)
+naabu        -h banner OK (v2.8.0)
+which: all 10 at /usr/local/bin/

@@ -1,0 +1,944 @@
+{
+  "upstream": {
+    "name": "Ghost Security Poltergeist",
+    "repo": "https://github.com/ghostsecurity/poltergeist",
+    "commit": "20d3fa3691e53ee034e9e209fccaa5e9df7916eb",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2026 Ghost Security",
+    "imported": "pattern data only (name/id/description/tags/regex/redact/entropy/refs); no test tokens, no source code, no Vectorscan"
+  },
+  "conversion": "Patterns carrying the upstream (?x) free-spacing flag are normalised exactly as upstream NormalizeExtendedRegex does: the flag is removed and whitespace and # comments outside character classes are dropped, while escapes and character classes are preserved. Patterns without (?x) are copied verbatim. Every pattern compiles with Go regexp (validated by secretscan tests).",
+  "rules": [
+    {
+      "name": "AWS Secret Access Key",
+      "id": "ghost.aws.1",
+      "description": "AWS secret access key variable declaration.",
+      "tags": [
+        "api",
+        "aws"
+      ],
+      "pattern": "\\b(?i)AWS_SECRET_ACCESS_KEY[\\W]{0,40}?((?i)[A-Z0-9+/=]{40})\\b",
+      "redact": [
+        4,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_identifiers.html#identifiers-unique-ids"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/aws.yaml"
+    },
+    {
+      "name": "AWS Session Token",
+      "id": "ghost.aws.2",
+      "description": "AWS session token variable declaration.",
+      "tags": [
+        "api",
+        "aws"
+      ],
+      "pattern": "\\b((?:AQoDYXdz|AgoJb3JpZ2luX2Vj|FQoDYXdz|FwoGZXIvYXdz|IQoJb3JpZ2luX2Vj)(?i)[A-Z0-9+/=]{100,})\\b",
+      "redact": [
+        4,
+        4
+      ],
+      "entropy": 5.5,
+      "refs": [
+        "https://medium.com/@TalBeerySec/revealing-the-inner-structure-of-aws-session-tokens-a6c76469cba7"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/aws.yaml"
+    },
+    {
+      "name": "AWS Bedrock API Key",
+      "id": "ghost.aws.3",
+      "description": "AWS Bedrock API Key",
+      "tags": [
+        "api",
+        "aws",
+        "bedrock"
+      ],
+      "pattern": "\\b(ABSK(?i)[A-Z0-9]{110,112}={0,2})\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 4.7,
+      "refs": [
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/api-keys.html"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/aws.yaml"
+    },
+    {
+      "name": "AWS CloudWatch Logs API Key",
+      "id": "ghost.aws.4",
+      "description": "AWS CloudWatch Logs API Key",
+      "tags": [
+        "api",
+        "aws",
+        "cloudwatch",
+        "logs"
+      ],
+      "pattern": "\\b(ACWL(?i)[A-Z0-9]{110,112}={0,2})\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 4.7,
+      "refs": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_bedrock_cloudwatchlogs.html"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/aws.yaml"
+    },
+    {
+      "name": "AWS Mantle API Key",
+      "id": "ghost.aws.5",
+      "description": "AWS Mantle API Key",
+      "tags": [
+        "api",
+        "aws",
+        "mantle"
+      ],
+      "pattern": "\\b(AEAA(?i)[A-Z0-9]{110,112}={0,2})\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 4.7,
+      "refs": [
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/api-keys-generate.html"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/aws.yaml"
+    },
+    {
+      "name": "GitHub PAT (classic)",
+      "id": "ghost.github.1",
+      "description": "GitHub Personal Access Token (classic)",
+      "tags": [
+        "api",
+        "github",
+        "pat"
+      ],
+      "pattern": "\\b(ghp_(?i:[A-Z0-9]{36}))\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 3.5,
+      "refs": [
+        "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/github.yaml"
+    },
+    {
+      "name": "GitHub OAuth Access Token",
+      "id": "ghost.github.2",
+      "description": "GitHub OAuth Access Token",
+      "tags": [
+        "api",
+        "github",
+        "oauth"
+      ],
+      "pattern": "\\b(gho_(?i:[A-Z0-9]{36}))\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 3.5,
+      "refs": [
+        "https://github.blog/engineering/behind-githubs-new-authentication-token-formats/"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/github.yaml"
+    },
+    {
+      "name": "GitHub App Token",
+      "id": "ghost.github.3",
+      "description": "GitHub App Token (user, server, or refresh token)",
+      "tags": [
+        "api",
+        "github",
+        "ghu",
+        "ghs",
+        "ghr"
+      ],
+      "pattern": "\\b((?:ghu|ghs|ghr)_(?i:[A-Z0-9]{36}))\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 3.5,
+      "refs": [
+        "https://github.blog/engineering/behind-githubs-new-authentication-token-formats/"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/github.yaml"
+    },
+    {
+      "name": "GitHub OAuth Client Secret",
+      "id": "ghost.github.4",
+      "description": "GitHub OAuth Client Secret",
+      "tags": [
+        "api",
+        "github",
+        "oauth"
+      ],
+      "pattern": "\\b(?i)(?:GITHUB.*SECRET)[\\W]{0,40}?([A-Z0-9]{40})\\b",
+      "redact": [
+        4,
+        4
+      ],
+      "entropy": 3.1,
+      "refs": [
+        "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#creating-multiple-tokens-for-oauth-apps"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/github.yaml"
+    },
+    {
+      "name": "GitHub PAT (fine-grained)",
+      "id": "ghost.github.5",
+      "description": "GitHub Personal Access Token (fine-grained)",
+      "tags": [
+        "api",
+        "github",
+        "pat"
+      ],
+      "pattern": "\\b(github_pat_(?i)[A-Z0-9]{22}_[A-Z0-9]{59})\\b",
+      "redact": [
+        15,
+        4
+      ],
+      "entropy": 4.5,
+      "refs": [
+        "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/github.yaml"
+    },
+    {
+      "name": "GitLab Access Token",
+      "id": "ghost.gitlab.1",
+      "description": "GitLab access token.",
+      "tags": [
+        "api",
+        "gitlab",
+        "pat",
+        "token"
+      ],
+      "pattern": "\\b(glpat-(?i)[A-Z0-9-=_\\.]{36,})\\b",
+      "redact": [
+        9,
+        4
+      ],
+      "entropy": 4.5,
+      "refs": [
+        "https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html",
+        "https://docs.gitlab.com/security/tokens/"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/gitlab.yaml"
+    },
+    {
+      "name": "GitLab Feed Token",
+      "id": "ghost.gitlab.2",
+      "description": "GitLab feed token.",
+      "tags": [
+        "api",
+        "gitlab",
+        "feed",
+        "token"
+      ],
+      "pattern": "\\b(glft-(?i)[A-Z0-9-_]{20,})\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 3.5,
+      "refs": [
+        "https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html",
+        "https://docs.gitlab.com/security/tokens/"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/gitlab.yaml"
+    },
+    {
+      "name": "GitLab Incoming Email Token",
+      "id": "ghost.gitlab.3",
+      "description": "GitLab incoming email token.",
+      "tags": [
+        "api",
+        "gitlab",
+        "email",
+        "token"
+      ],
+      "pattern": "\\b(glimt-(?i)[A-Z0-9-_]{20,})\\b",
+      "redact": [
+        9,
+        4
+      ],
+      "entropy": 3.5,
+      "refs": [
+        "https://docs.gitlab.com/security/tokens/"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/gitlab.yaml"
+    },
+    {
+      "name": "GitLab Application Secret",
+      "id": "ghost.gitlab.4",
+      "description": "GitLab application secret.",
+      "tags": [
+        "api",
+        "gitlab",
+        "app",
+        "secret"
+      ],
+      "pattern": "\\b(gloas-(?i)[A-F0-9]{64})\\b",
+      "redact": [
+        9,
+        4
+      ],
+      "entropy": 3.5,
+      "refs": [
+        "https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/gitlab.yaml"
+    },
+    {
+      "name": "GitLab Deploy Token",
+      "id": "ghost.gitlab.5",
+      "description": "GitLab deploy token.",
+      "tags": [
+        "api",
+        "gitlab",
+        "deploy",
+        "token"
+      ],
+      "pattern": "\\b(gldt-(?i)[A-Z0-9-_]{20,})\\b",
+      "redact": [
+        4,
+        4
+      ],
+      "entropy": 3.5,
+      "refs": [
+        "https://docs.gitlab.com/user/project/deploy_tokens/#create-a-deploy-token",
+        "https://docs.gitlab.com/security/tokens/"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/gitlab.yaml"
+    },
+    {
+      "name": "Slack Bot Token",
+      "id": "ghost.slack.1",
+      "description": "Slack bot token.",
+      "tags": [
+        "api",
+        "slack",
+        "bot"
+      ],
+      "pattern": "\\b(xoxb-[0-9]{10,13}-[0-9]{10,13}(?i)[A-Z0-9-]*)\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 3.5,
+      "refs": [
+        "https://docs.slack.dev/authentication/tokens"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/slack.yaml"
+    },
+    {
+      "name": "Slack User Token",
+      "id": "ghost.slack.2",
+      "description": "Slack user token.",
+      "tags": [
+        "api",
+        "slack"
+      ],
+      "pattern": "\\b(xoxp-[0-9]{10,13}-[0-9]{10,13}(?i)[A-Z0-9-]*)\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 3.5,
+      "refs": [
+        "https://docs.slack.dev/authentication/tokens"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/slack.yaml"
+    },
+    {
+      "name": "Slack App Token",
+      "id": "ghost.slack.3",
+      "description": "Slack app-level token.",
+      "tags": [
+        "api",
+        "slack"
+      ],
+      "pattern": "\\b(xapp-[0-9]{1,3}-[A-Z0-9]{10,15}-[A-Z0-9]{10,15}-(?i)[A-Z0-9]{10,})\\b",
+      "redact": [
+        10,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://docs.slack.dev/authentication/tokens"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/slack.yaml"
+    },
+    {
+      "name": "Slack Config Token",
+      "id": "ghost.slack.4",
+      "description": "Slack config token.",
+      "tags": [
+        "api",
+        "slack"
+      ],
+      "pattern": "\\b(xoxe\\.xox[bp]-[0-9]{1,3}-(?i)[\\w-]{50,})\\b",
+      "redact": [
+        15,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://docs.slack.dev/authentication/tokens"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/slack.yaml"
+    },
+    {
+      "name": "Slack Refresh Token",
+      "id": "ghost.slack.5",
+      "description": "Slack refresh token.",
+      "tags": [
+        "api",
+        "slack"
+      ],
+      "pattern": "\\b(xoxe-[0-9]{0,3}-[\\w-]{50,})\\b",
+      "redact": [
+        10,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://docs.slack.dev/authentication/tokens"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/slack.yaml"
+    },
+    {
+      "name": "Slack Service Webhook Secret",
+      "id": "ghost.slack.6",
+      "description": "Slack service webhook secret.",
+      "tags": [
+        "api",
+        "slack"
+      ],
+      "pattern": "\\b((?i:https://hooks\\.slack\\.com/services/)T[A-Z0-9]{8,12}/B[A-Z0-9]{8,12}/(?i)[a-z0-9]{22,25})\\b",
+      "redact": [
+        36,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://docs.slack.dev/authentication/tokens"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/slack.yaml"
+    },
+    {
+      "name": "Slack Workflow Webhook Secret",
+      "id": "ghost.slack.7",
+      "description": "Slack workflow webhook secret.",
+      "tags": [
+        "api",
+        "slack"
+      ],
+      "pattern": "\\b((?i:https://hooks\\.slack\\.com/workflows/)T[A-Z0-9]{8,12}/A[A-Z0-9]{8,12}/(?i)[a-z0-9]{22,25})\\b",
+      "redact": [
+        37,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://docs.slack.dev/authentication/tokens"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/slack.yaml"
+    },
+    {
+      "name": "Stripe Legacy API Key",
+      "id": "ghost.stripe.1",
+      "description": "Stripe legacy API key.",
+      "tags": [
+        "api",
+        "stripe"
+      ],
+      "pattern": "\\b([sr]k_live_(?i)[A-Z0-9]{24})\\b",
+      "redact": [
+        11,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://docs.stripe.com/api/authentication"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/stripe.yaml"
+    },
+    {
+      "name": "Stripe API Key",
+      "id": "ghost.stripe.2",
+      "description": "Stripe API key.",
+      "tags": [
+        "api",
+        "stripe"
+      ],
+      "pattern": "\\b([sr]k_live_(?i)[A-Z0-9]{25,250})\\b",
+      "redact": [
+        11,
+        4
+      ],
+      "entropy": 5.1,
+      "refs": [
+        "https://stripe.com/docs/api/authentication"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/stripe.yaml"
+    },
+    {
+      "name": "Stripe Webhook Secret",
+      "id": "ghost.stripe.3",
+      "description": "Stripe Webhook key.",
+      "tags": [
+        "api",
+        "stripe",
+        "webhook"
+      ],
+      "pattern": "\\b(whsec_(?i)[A-Z0-9]{32})\\b",
+      "redact": [
+        10,
+        4
+      ],
+      "entropy": 4.5,
+      "refs": [
+        "https://stripe.com/docs/api/authentication"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/stripe.yaml"
+    },
+    {
+      "name": "Google Cloud API Key",
+      "id": "ghost.google.1",
+      "description": "Google Cloud API key.",
+      "tags": [
+        "api",
+        "google"
+      ],
+      "pattern": "\\b(AIza(?i)[A-Z0-9_-]{35})\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 4.5,
+      "refs": [
+        "https://cloud.google.com/docs/authentication/api-keys"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/google.yaml"
+    },
+    {
+      "name": "Google Cloud OAuth Client Secret",
+      "id": "ghost.google.2",
+      "description": "Google Cloud OAuth Client Secret.",
+      "tags": [
+        "api",
+        "google",
+        "oauth"
+      ],
+      "pattern": "\\b(GOCSPX-(?i)[A-Z0-9_-]{28})\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 4.3,
+      "refs": [
+        "https://cloud.google.com/docs/authentication/api-keys"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/google.yaml"
+    },
+    {
+      "name": "OpenAI API Key",
+      "id": "ghost.openai.1",
+      "description": "Matches an OpenAI API key.",
+      "tags": [
+        "api",
+        "openai"
+      ],
+      "pattern": "\\b(sk-(?:proj|svcacct|None)-(?i)[A-Z0-9_-]{74}T3BlbkFJ[A-Z0-9_-]{74})\\b",
+      "redact": [
+        13,
+        4
+      ],
+      "entropy": 5.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/openai.yaml"
+    },
+    {
+      "name": "OpenAI Admin API Key",
+      "id": "ghost.openai.2",
+      "description": "Matches an OpenAI admin API key.",
+      "tags": [
+        "api",
+        "openai",
+        "admin"
+      ],
+      "pattern": "\\b(sk-admin-(?i)[A-Z0-9_-]{58}T3BlbkFJ[A-Z0-9_-]{58})\\b",
+      "redact": [
+        13,
+        4
+      ],
+      "entropy": 5.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/openai.yaml"
+    },
+    {
+      "name": "OpenAI Legacy API Key",
+      "id": "ghost.openai.3",
+      "description": "Matches an OpenAI legacy API key.",
+      "tags": [
+        "api",
+        "openai",
+        "legacy"
+      ],
+      "pattern": "\\b(sk-(?i)[A-Z0-9]{20}T3BlbkFJ[A-Z0-9]{20})\\b",
+      "redact": [
+        6,
+        4
+      ],
+      "entropy": 5.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/openai.yaml"
+    },
+    {
+      "name": "Anthropic API Key",
+      "id": "ghost.anthropic.1",
+      "description": "Anthropic API key.",
+      "tags": [
+        "api",
+        "anthropic"
+      ],
+      "pattern": "\\b(sk-ant-api\\d{2}-(?i)[A-Z0-9_-]{86}-(?i)[A-Z0-9_]{6}AA)\\b",
+      "redact": [
+        16,
+        4
+      ],
+      "entropy": 5.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/anthropic.yaml"
+    },
+    {
+      "name": "Anthropic Admin API Key",
+      "id": "ghost.anthropic.2",
+      "description": "Anthropic admin API key.",
+      "tags": [
+        "api",
+        "anthropic",
+        "admin"
+      ],
+      "pattern": "\\b(sk-ant-admin\\d{2}-(?i)[A-Z0-9_-]{86}-(?i)[A-Z0-9_]{6}AA)\\b",
+      "redact": [
+        18,
+        4
+      ],
+      "entropy": 5.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/anthropic.yaml"
+    },
+    {
+      "name": "Sendgrid API Key",
+      "id": "ghost.sendgrid.1",
+      "description": "Sendgrid API key.",
+      "tags": [
+        "api",
+        "sendgrid"
+      ],
+      "pattern": "\\b(SG\\.(?i)[A-Z0-9_-]{22}\\.[A-Z0-9_-]{43})\\b",
+      "redact": [
+        7,
+        4
+      ],
+      "entropy": 4.75,
+      "refs": [
+        "https://docs.sendgrid.com/api-reference/api-keys/create-api-keys"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/sendgrid.yaml"
+    },
+    {
+      "name": "NPM Legacy Token",
+      "id": "ghost.npm.1",
+      "description": "NPM legacy token.",
+      "tags": [
+        "api",
+        "npm",
+        "legacy"
+      ],
+      "pattern": "\\b((?i)npm\\w*token\\w*[\\W]{0,40}?[A-F0-9]{8}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{12})\\b",
+      "redact": [
+        16,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://docs.npmjs.com/about-access-tokens"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/npm.yaml"
+    },
+    {
+      "name": "NPM Access Token",
+      "id": "ghost.npm.2",
+      "description": "NPM access token.",
+      "tags": [
+        "api",
+        "npm",
+        "token"
+      ],
+      "pattern": "\\b(npm_(?i)[A-Z0-9]{36})\\b",
+      "redact": [
+        8,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://docs.npmjs.com/about-access-tokens"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/npm.yaml"
+    },
+    {
+      "name": "PyPI API Key",
+      "id": "ghost.pypi.1",
+      "description": "PyPI API key.",
+      "tags": [
+        "api",
+        "pypi"
+      ],
+      "pattern": "\\b((?:pypi-AgEIcHlwaS5vcmcCJD)(?i)[A-Z0-9-_]{50,})\\b",
+      "redact": [
+        9,
+        4
+      ],
+      "entropy": 4.5,
+      "refs": [
+        "https://pypi.org/project/pypi-token/"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/pypi.yaml"
+    },
+    {
+      "name": "Telegram Bot Token",
+      "id": "ghost.telegram.1",
+      "description": "Telegram Bot Token",
+      "tags": [
+        "api",
+        "telegram",
+        "bot"
+      ],
+      "pattern": "\\b([0-9]{10}\\:(?i)[A-Z0-9_-]{35})\\b",
+      "redact": [
+        4,
+        4
+      ],
+      "entropy": 4.5,
+      "refs": [
+        "https://core.telegram.org/bots/features#botfather"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/telegram.yaml"
+    },
+    {
+      "name": "PostgreSQL Senstive Connection String",
+      "id": "ghost.postgres.1",
+      "description": "PostgreSQL connection string with credentials.",
+      "tags": [
+        "api",
+        "postgres",
+        "postgresql"
+      ],
+      "pattern": "\\b((?i)(?:postgres|postgis|postgresql)://[^\\s:@]+:[^\\s@]+@[^:\\s]+[:]?\\d{0,5}(?:/[^\\s\"]+)?)\\b",
+      "redact": [
+        24,
+        8
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://www.postgresql.org/docs/current/libpq-connect.html#LIBPQ-CONNSTRING"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/postgres.yaml"
+    },
+    {
+      "name": "MySQL Senstive Connection String",
+      "id": "ghost.mysql.1",
+      "description": "MySQL connection string with credentials.",
+      "tags": [
+        "api",
+        "mysql"
+      ],
+      "pattern": "\\b((?i)(?:mysql|mysqldb)://[^\\s:@]+:[^\\s@]+@[^:\\s]+[:]?\\d{0,5}(?:/[^\\s\"]+)?)\\b",
+      "redact": [
+        20,
+        8
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://dev.mysql.com/doc/refman/8.0/en/connecting.html"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/mysql.yaml"
+    },
+    {
+      "name": "Generic Token",
+      "id": "ghost.generic.1",
+      "description": "Generic token variable declaration.",
+      "tags": [
+        "generic",
+        "token"
+      ],
+      "pattern": "\\b((?i)(?:\\w*token\\w*)[\\W]{0,40}?(?i)[A-Z0-9_-]{32,})\\b",
+      "redact": [
+        15,
+        4
+      ],
+      "entropy": 3.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/generic.yaml"
+    },
+    {
+      "name": "Generic Secret",
+      "id": "ghost.generic.2",
+      "description": "Generic secret variable declaration.",
+      "tags": [
+        "generic",
+        "secret"
+      ],
+      "pattern": "\\b((?i)(?:\\w*secret\\w*)[\\W]{0,40}?(?i)[A-Z0-9_-]{32,})\\b",
+      "redact": [
+        16,
+        4
+      ],
+      "entropy": 3.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/generic.yaml"
+    },
+    {
+      "name": "Generic Password",
+      "id": "ghost.generic.3",
+      "description": "Generic password variable declaration.",
+      "tags": [
+        "generic",
+        "password"
+      ],
+      "pattern": "\\b((?i)(?:\\w*password\\w*)[\\W]{0,40}?(?i)[A-Z0-9_-]{24,})\\b",
+      "redact": [
+        4,
+        4
+      ],
+      "entropy": 3.5,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/generic.yaml"
+    },
+    {
+      "name": "Sensitive JWT",
+      "id": "ghost.generic.4",
+      "description": "Sensitive JWT variable declaration.",
+      "tags": [
+        "generic",
+        "jwt"
+      ],
+      "pattern": "\\b((?i)(?:\\w*(?:token|secret|key)\\w*)[\\W]{0,40}?eyJ(?i:[A-Z0-9_-]{32,})\\.eyJ(?i:[A-Z0-9_-]{32,})\\.(?i:[A-Z0-9_-]{8,}))\\b",
+      "redact": [
+        18,
+        4
+      ],
+      "entropy": 5.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/generic.yaml"
+    },
+    {
+      "name": "Certificate Private Key",
+      "id": "ghost.cert.1",
+      "description": "Matches a full private key on a single line.",
+      "tags": [
+        "cert",
+        "private",
+        "key"
+      ],
+      "pattern": "(-----BEGIN (?:RSA |DSA |EC )?PRIVATE KEY-----[^\\r\\n]*?-----END (?:RSA |DSA |EC )?PRIVATE KEY-----)",
+      "redact": [
+        27,
+        25
+      ],
+      "entropy": 5.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/cert.yaml"
+    },
+    {
+      "name": "Certificate Private Key",
+      "id": "ghost.cert.2",
+      "description": "Matches the beginning of a multi-line private key.",
+      "tags": [
+        "cert",
+        "private",
+        "key"
+      ],
+      "pattern": "(-----BEGIN (?:RSA |DSA |EC )?PRIVATE KEY-----\\r?\\n?$)",
+      "redact": [
+        10,
+        8
+      ],
+      "entropy": 2.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/cert.yaml"
+    },
+    {
+      "name": "SSH Private Key",
+      "id": "ghost.ssh.1",
+      "description": "Matches an SSH private key on a single line.",
+      "tags": [
+        "ssh",
+        "private",
+        "key"
+      ],
+      "pattern": "(-----BEGIN (?:SSH2 |OPENSSH |ENCRYPTED )PRIVATE KEY-----[^\\r\\n]*?-----END (?:SSH2 |OPENSSH |ENCRYPTED )PRIVATE KEY-----)",
+      "redact": [
+        27,
+        25
+      ],
+      "entropy": 5.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/ssh.yaml"
+    },
+    {
+      "name": "SSH Private Key",
+      "id": "ghost.ssh.2",
+      "description": "Matches the beginning of a multi-line SSH private key.",
+      "tags": [
+        "ssh",
+        "private",
+        "key"
+      ],
+      "pattern": "(-----BEGIN (?:SSH2 |OPENSSH |ENCRYPTED )PRIVATE KEY-----\\r?\\n?$)",
+      "redact": [
+        10,
+        8
+      ],
+      "entropy": 2.1,
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/ssh.yaml"
+    },
+    {
+      "name": "Twilio API Key",
+      "id": "ghost.twilio.1",
+      "description": "Twilio API key or.",
+      "tags": [
+        "api",
+        "twilio",
+        "key"
+      ],
+      "pattern": "\\b((?i)twilio\\w*(?:key|token)\\w*[\\W]{0,40}?[A-Z0-9]{32})\\b",
+      "redact": [
+        12,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://www.twilio.com/docs/iam/keys/api-keys"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/twilio.yaml"
+    },
+    {
+      "name": "Mailgun API Key",
+      "id": "ghost.mailgun.1",
+      "description": "Mailgun API key.",
+      "tags": [
+        "api",
+        "mailgun"
+      ],
+      "pattern": "\\b((?i)mailgun\\w*(?:token|key|secret)\\w*[\\W]{0,40}?[A-F0-9]{32}-[A-F0-9]{8}-[A-F0-9]{8})\\b",
+      "redact": [
+        12,
+        4
+      ],
+      "entropy": 4.1,
+      "refs": [
+        "https://help.mailgun.com/hc/en-us/articles/203380100-Where-can-I-find-my-API-keys-and-SMTP-credentials"
+      ],
+      "source": "ghostsecurity/poltergeist@20d3fa3691e53ee034e9e209fccaa5e9df7916eb pkg/rules/mailgun.yaml"
+    }
+  ]
+}
