@@ -1,0 +1,218 @@
+{
+  "version": "2026.11.21-1",
+  "source": "DEVNOX HUNTER curated corpus; reviewed by hand from the vendor and NVD advisories named in each entry. No exploit code, no downloaded PoCs, no automatic updates.",
+  "entries": [
+    {
+      "cve": "CVE-2021-41773",
+      "title": "Apache HTTP Server 2.4.49 path traversal and file disclosure",
+      "severity": "high",
+      "product": {
+        "key": "apache_http_server",
+        "name": "Apache HTTP Server",
+        "aliases": ["apache http server", "apache/", "httpd"]
+      },
+      "affected": [{"introduced": "2.4.49", "fixed": "2.4.50"}],
+      "affected_note": "Only 2.4.49 is affected by this CVE; 2.4.50 fixed it incompletely (CVE-2021-42013) and 2.4.51 is fully fixed.",
+      "related": ["CVE-2021-42013"],
+      "check": {
+        "probe": "differential",
+        "method": "GET",
+        "path": "/cgi-bin/.%2e/.%2e/.%2e/.%2e/etc/passwd",
+        "proof_contains": "root:x:0:0",
+        "intrusive": true,
+        "expected": "Confirmed needs the test response to contain root:x:0:0 while the baseline does not. It requires mod_cgi/mod_cgid and an aliased path under the document root; a 404 or the normal homepage is not proof either way. The check reads one world-readable system file once and changes nothing; it needs explicit operator approval (approve_intrusive) and the target gate."
+      },
+      "remediation": "Upgrade to Apache HTTP Server 2.4.51 or later. 2.4.50 does not fully fix CVE-2021-41773. Confirm that the default Require all denied applies to aliased directories and that mod_cgi is disabled where it is not needed.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-41773",
+        "https://httpd.apache.org/security/vulnerabilities_24.html"
+      ]
+    },
+    {
+      "cve": "CVE-2021-42013",
+      "title": "Apache HTTP Server 2.4.50 path traversal (bypass of the 2.4.49 fix)",
+      "severity": "critical",
+      "product": {
+        "key": "apache_http_server",
+        "name": "Apache HTTP Server",
+        "aliases": ["apache http server", "apache/", "httpd"]
+      },
+      "affected": [{"introduced": "2.4.50", "fixed": "2.4.51"}],
+      "affected_note": "This is the incomplete-fix bypass; 2.4.49 is covered by CVE-2021-41773 and 2.4.51 fixes both.",
+      "related": ["CVE-2021-41773"],
+      "check": {
+        "probe": "differential",
+        "method": "GET",
+        "path": "/cgi-bin/.%%32%65/.%%32%65/.%%32%65/.%%32%65/etc/passwd",
+        "proof_contains": "root:x:0:0",
+        "intrusive": true,
+        "expected": "Confirmed needs the test response to contain root:x:0:0 while the baseline does not. Same prerequisites and limitations as CVE-2021-41773: mod_cgi/mod_cgid and an aliased path. Read-only, one request pair, requires approve_intrusive and the target gate."
+      },
+      "remediation": "Upgrade to Apache HTTP Server 2.4.51 or later and verify the patched build, not just the branch version.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-42013",
+        "https://httpd.apache.org/security/vulnerabilities_24.html"
+      ]
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "title": "Apache Log4j 2 remote code execution via JNDI lookup (Log4Shell)",
+      "severity": "critical",
+      "product": {
+        "key": "log4j_core",
+        "name": "Apache Log4j 2",
+        "aliases": ["log4j-core", "log4j/", "log4j 2", "log4j"]
+      },
+      "affected": [{"introduced": "2.0.0", "fixed": "2.15.0"}],
+      "affected_note": "2.0-beta9 through 2.14.1 are affected. 2.15.0 fixes this CVE but not CVE-2021-45046; 2.16.0 and later are the safe targets. Log4j 1.x is not this issue.",
+      "check": {
+        "probe": "oob",
+        "method": "GET",
+        "header": "User-Agent",
+        "payload": "${jndi:ldap://{{token}}/artex}",
+        "oob": true,
+        "intrusive": true,
+        "expected": "Confirmed needs the OOB token to reach the deployment's collection endpoint after the test request, which proves the target evaluated the lookup. It needs a configured collection endpoint and explicit approve_oob and approve_intrusive. The payload goes in User-Agent; if the application does not log that header, a different logged field (path, parameter, form field) can be used instead, with a new verification run. An absent callback is inconclusive, never a rejection."
+      },
+      "manual_review": "Fingerprinting Log4j from outside is unreliable. The strongest evidence is a recorded dependency finding (CVE-2021-44228 or its aliases) from dependency_scan or ingest_sarif on the checked-out project.",
+      "remediation": "Upgrade log4j-core to 2.17.1, 2.12.4 or 2.3.2 (the supported fixed lines) or later. In 2.10-2.14.1 only, log4j2.formatMsgNoLookups=true removes the lookup path; it is not a substitute for upgrading and does not cover every route on older versions.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-44228",
+        "https://logging.apache.org/log4j/2.x/security.html"
+      ]
+    },
+    {
+      "cve": "CVE-2017-5638",
+      "title": "Apache Struts 2 remote code execution via the Jakarta multipart Content-Type",
+      "severity": "critical",
+      "product": {
+        "key": "struts2",
+        "name": "Apache Struts 2",
+        "aliases": ["struts2", "apache struts", "struts/"]
+      },
+      "affected": [
+        {"introduced": "2.3.5", "fixed": "2.3.32"},
+        {"introduced": "2.5.0", "fixed": "2.5.10.1"}
+      ],
+      "affected_note": "Struts 2.3.5 through 2.3.31 and 2.5 through 2.5.10.1.",
+      "manual_review": "Remote code execution: there is no non-destructive automated probe. Verifying it requires an OGNL payload that executes on the target, which this platform does not send. Confirm the version from a banner, a dependency scan or the build; treat an exposed vulnerable instance as compromised until reviewed.",
+      "remediation": "Upgrade to Struts 2.3.32, 2.5.10.1 or later; current supported releases are preferred. Review server logs around the exposure window for multipart Content-Type requests.",
+      "references": ["https://nvd.nist.gov/vuln/detail/CVE-2017-5638"]
+    },
+    {
+      "cve": "CVE-2022-22965",
+      "title": "Spring Framework data-binding remote code execution (Spring4Shell)",
+      "severity": "critical",
+      "product": {
+        "key": "spring_framework",
+        "name": "Spring Framework",
+        "aliases": ["spring framework", "spring-core", "spring-webmvc", "spring/"]
+      },
+      "affected": [
+        {"introduced": "5.2.0", "fixed": "5.2.20"},
+        {"introduced": "5.3.0", "fixed": "5.3.18"}
+      ],
+      "affected_note": "Requires JDK 9 or later and a WAR deployment on Tomcat with data binding to a plain object; Spring Boot executable JAR deployments are not affected in the originally published way.",
+      "manual_review": "Remote code execution through data binding: no non-destructive automated probe exists and the original exploitation writes a file to the web root. Check the Spring version and the deployment shape (WAR on Tomcat, JDK 9+) instead of sending a payload.",
+      "remediation": "Upgrade to Spring Framework 5.3.18 or 5.2.20 or later (Spring Boot 2.6.6 / 2.5.12). If upgrading is not immediately possible, follow the vendor workaround for the deployment shape.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-22965",
+        "https://spring.io/security/cve-2022-22965"
+      ]
+    },
+    {
+      "cve": "CVE-2022-26134",
+      "title": "Atlassian Confluence OGNL injection remote code execution",
+      "severity": "critical",
+      "product": {
+        "key": "confluence",
+        "name": "Atlassian Confluence Server and Data Center",
+        "aliases": ["confluence"]
+      },
+      "affected_note": "All supported versions before the fixed releases 7.4.17, 7.13.7, 7.14.3, 7.15.2, 7.16.4, 7.17.4 and 7.18.1 (7.18.1 also fixed 7.18.0). The advisory lists the branch-by-branch fixes; compare the version against your branch, not a single linear range.",
+      "manual_review": "Unauthenticated OGNL injection leading to code execution: no non-destructive automated probe exists. Confirm the version from the login page footer, headers or a dependency scan; do not send exploit payloads.",
+      "remediation": "Upgrade to the fixed release for your branch (7.4.17, 7.13.7, 7.14.3, 7.15.2, 7.16.4, 7.17.4, 7.18.1 or later). If that is impossible, apply the vendor's WAF rules and isolate the instance.",
+      "references": ["https://nvd.nist.gov/vuln/detail/CVE-2022-26134"]
+    },
+    {
+      "cve": "CVE-2024-6387",
+      "title": "OpenSSH server race condition in the signal handler (regreSSHion)",
+      "severity": "high",
+      "product": {
+        "key": "openssh",
+        "name": "OpenSSH server",
+        "aliases": ["openssh", "open ssh"]
+      },
+      "affected": [{"introduced": "8.5p1", "fixed": "9.8p1"}],
+      "affected_note": "8.5p1 through 9.7p1 on glibc-based Linux. Versions before 4.4p1 are also affected through a different path. OpenBSD's own sshd and systems using non-glibc libcs may not be exploitable in the published way.",
+      "manual_review": "A race condition exploited over many connection attempts: probing it means sending that traffic, which this platform will not do. Confirm the server banner version (for example ssh -G host) and the platform; treat an affected glibc build as urgent regardless of any test.",
+      "remediation": "Upgrade OpenSSH to 9.8p1 or later. If a backport is required, confirm the distributor's patch actually contains the fix; limiting MaxStartups or rate limiting are mitigations, not fixes.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-6387",
+        "https://www.openssh.com/txt/release-9.8"
+      ]
+    },
+    {
+      "cve": "CVE-2023-42793",
+      "title": "JetBrains TeamCity authentication bypass leading to remote code execution",
+      "severity": "critical",
+      "product": {
+        "key": "teamcity",
+        "name": "JetBrains TeamCity",
+        "aliases": ["teamcity"]
+      },
+      "affected_note": "TeamCity 2017.1 through 2023.05.3; fixed in 2023.05.4. Confirm the exact build from the server's version page or a dependency scan.",
+      "manual_review": "An authentication bypass on a CI server: a safe probe would still be an unauthorized request against a privileged endpoint, so no automated check is offered. Confirm the build and whether the server is reachable from untrusted networks; rotate CI credentials if it was.",
+      "remediation": "Upgrade to TeamCity 2023.05.4 or later. If upgrading is delayed, follow the vendor's security patch plugin guidance. Rotate tokens stored in TeamCity and review the audit log around the exposure window.",
+      "references": ["https://nvd.nist.gov/vuln/detail/CVE-2023-42793"]
+    },
+    {
+      "cve": "CVE-2019-19781",
+      "title": "Citrix ADC and Gateway directory traversal leading to code execution",
+      "severity": "critical",
+      "product": {
+        "key": "citrix_adc",
+        "name": "Citrix ADC and Citrix Gateway",
+        "aliases": ["citrix adc", "netscaler", "citrix gateway"]
+      },
+      "affected_note": "Builds before the January 2020 fixed releases; the advisory lists the fixed build per branch (10.5, 11.1, 12.0, 12.1 and 13.0). Compare against the branch table.",
+      "manual_review": "Path traversal that can lead to code execution. A file read of a non-sensitive portal path could be checked manually; this corpus does not automate it because the reachable paths include configuration and credentials. Confirm the build and treat an affected, internet-facing appliance as compromised.",
+      "remediation": "Upgrade to the fixed build for your branch and apply the vendor's mitigation if the upgrade is staged. Rotate credentials and review the appliance for unexpected NetScaler files or scheduled tasks.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2019-19781",
+        "https://support.citrix.com/article/CTX267027"
+      ]
+    },
+    {
+      "cve": "CVE-2018-13379",
+      "title": "Fortinet FortiOS SSL-VPN path traversal credential disclosure",
+      "severity": "critical",
+      "product": {
+        "key": "fortios",
+        "name": "Fortinet FortiOS",
+        "aliases": ["fortios", "fortigate", "fortinet fortios"]
+      },
+      "affected_note": "FortiOS 5.4.1 through 5.4.12, 5.6.0 through 5.6.7 and 6.0.0 through 6.0.4; fixed in 5.4.13, 5.6.8 and 6.0.5. FortiProxy has a related issue.",
+      "manual_review": "The traversal reads sslvpn_websession files, which contain session data and credentials; reading them is disclosure, so this corpus does not automate the check. Confirm the build and whether SSL-VPN is exposed. Treat exposed vulnerable appliances as having leaked credentials.",
+      "remediation": "Upgrade to 5.4.13, 5.6.8, 6.0.5 or later, then reset every SSL-VPN user's credentials and active sessions. Patch alone does not undo the leak.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2018-13379",
+        "https://www.fortiguard.com/psirt/FG-IR-18-384"
+      ]
+    },
+    {
+      "cve": "CVE-2020-5902",
+      "title": "F5 BIG-IP TMUI remote code execution",
+      "severity": "critical",
+      "product": {
+        "key": "f5_bigip",
+        "name": "F5 BIG-IP",
+        "aliases": ["big-ip", "bigip", "f5 big-ip"]
+      },
+      "affected_note": "BIG-IP 15.0.0 through 15.1.0.3 and the corresponding older supported branches before the June 2020 fixed builds; see the vendor advisory for your branch (11.6.x, 12.1.x, 13.1.x, 14.1.x, 15.1.x).",
+      "manual_review": "Unauthenticated command execution through the TMUI management interface. No non-destructive automated probe is offered: the published exploitation runs commands on the appliance. Confirm the version and whether the management interface is reachable; restrict it to a management network regardless.",
+      "remediation": "Upgrade to the fixed build for your branch and restrict TMUI access to trusted management networks. Rotate appliance credentials and review the configuration for unauthorized changes.",
+      "references": ["https://nvd.nist.gov/vuln/detail/CVE-2020-5902"]
+    }
+  ]
+}
