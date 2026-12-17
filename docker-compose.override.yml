@@ -1,0 +1,32 @@
+services:
+  gluetun:
+    # The app ports move here: artex shares gluetun's network namespace, so the
+    # published ports must live on the namespace owner.
+    ports:
+      - "127.0.0.1:8797:8787"
+      - "127.0.0.1:8798:8788"
+  artex:
+    build:
+      context: .
+      dockerfile: Dockerfile.local
+      args:
+        ARTEX_VERSION: ${ARTEX_VERSION:-dev}
+      network: host
+    network_mode: "service:gluetun"
+    ports: !override []
+    depends_on:
+      gluetun:
+        condition: service_healthy
+    # The published ports only reach a listener bound to 0.0.0.0 inside the
+    # container; the app's default is loopback. Traffic arrives via the Docker
+    # gateway (covered by ARTEX_TRUSTED_PROXIES) so the untrusted-boundary logic
+    # still applies. The proxy (8788) stays loopback by design.
+    command: ["-addr", "0.0.0.0:8787"]
+    environment:
+      # RSI lessons: shadow mode selects + logs what would be injected, without
+      # changing planner/worker prompts. Flip to "inject" to append the block.
+      ARTEX_RSI_LESSONS: ${ARTEX_RSI_LESSONS:-shadow}
+      # OOB collection base embedded in blind-verification payloads. Must be a
+      # URL the TARGET can reach (public DNS in production). Empty disables OOB
+      # probes (verify_finding reports not_tested).
+      ARTEX_OOB_BASE_URL: ${ARTEX_OOB_BASE_URL:-}

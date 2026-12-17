@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DEVNOX HUNTER — Connection Problem</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: "Inter", "Segoe UI", system-ui, sans-serif; background: #0b1220; color: #e6edf3;
+         min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+  .card { width: 100%; max-width: 520px; background: #101a2e; border: 1px solid #1e2c47; border-radius: 12px; padding: 36px; }
+  .brand { font-size: 13px; letter-spacing: 3px; color: #2dd4bf; font-weight: 700; }
+  h1 { font-size: 24px; margin: 10px 0 8px; }
+  p { color: #93a4bd; font-size: 14px; line-height: 1.6; }
+  .detail { margin: 18px 0; padding: 12px 14px; background: #0b1220; border: 1px solid #26395c;
+            border-radius: 8px; font-size: 13px; color: #fda4af; word-break: break-word; }
+  .row { display: flex; gap: 10px; margin-top: 8px; }
+  button { flex: 1; padding: 13px; border-radius: 8px; border: 1px solid #26395c; background: transparent;
+           color: #e6edf3; font-size: 14px; font-weight: 600; cursor: pointer; }
+  button.primary { background: #0d9488; border-color: #0d9488; color: #fff; }
+  button.primary:hover { background: #0f766e; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">DEVNOX // HUNTER</div>
+    <h1>Cannot reach your server</h1>
+    <p>The DEVNOX HUNTER backend did not respond. It may be offline, restarting, or the
+       address may be wrong. Your data is on the server — nothing is lost.</p>
+    <div class="detail" id="detail"></div>
+    <div class="row">
+      <button id="settings">Server settings</button>
+      <button id="retry" class="primary">Retry connection</button>
+    </div>
+  </div>
+<script>
+  const q = new URLSearchParams(location.search);
+  const url = q.get('url');
+  document.getElementById('detail').textContent =
+    (url ? url + ' — ' : '') + (q.get('message') || 'Connection failed.');
+  document.getElementById('retry').onclick = () => window.devnox.connect();
+  document.getElementById('settings').onclick = () => window.devnox.openSettings();
+</script>
+</body>
+</html>

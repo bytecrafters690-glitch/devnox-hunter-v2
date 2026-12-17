@@ -1,0 +1,63 @@
+{
+  "author": "DevNox Solutions",
+  "build": {
+    "appId": "com.devnoxsolutions.hunter",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "category": "Network",
+      "icon": "build/icon.png",
+      "maintainer": "DevNox Solutions",
+      "target": [
+        "AppImage",
+        "deb"
+      ]
+    },
+    "nsis": {
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "oneClick": false,
+      "shortcutName": "DEVNOX HUNTER"
+    },
+    "productName": "DEVNOX HUNTER",
+    "publish": [
+      {
+        "provider": "generic",
+        "url": "https://updates.example.com/devnox-hunter/"
+      }
+    ],
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        "nsis"
+      ]
+    }
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  },
+  "description": "DEVNOX HUNTER desktop client \u2014 connects to your hosted DEVNOX HUNTER backend",
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "license": "UNLICENSED",
+  "main": "src/main.js",
+  "name": "devnox-hunter-desktop",
+  "private": true,
+  "scripts": {
+    "dist": "electron-builder",
+    "dist:linux": "electron-builder --linux AppImage deb",
+    "dist:win": "electron-builder --win nsis",
+    "pack": "electron-builder --dir",
+    "start": "electron ."
+  },
+  "version": "1.0.0",
+  "homepage": "https://example.com/devnox-hunter"
+}

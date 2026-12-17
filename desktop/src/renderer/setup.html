@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DEVNOX HUNTER — Server Settings</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: "Inter", "Segoe UI", system-ui, sans-serif; background: #0b1220; color: #e6edf3;
+         min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+  .card { width: 100%; max-width: 520px; background: #101a2e; border: 1px solid #1e2c47; border-radius: 12px; padding: 36px; }
+  .brand { font-size: 13px; letter-spacing: 3px; color: #2dd4bf; font-weight: 700; }
+  h1 { font-size: 26px; margin: 10px 0 6px; font-weight: 700; }
+  p.sub { color: #93a4bd; font-size: 14px; line-height: 1.55; margin-bottom: 26px; }
+  label { display: block; font-size: 12px; letter-spacing: 1.2px; color: #93a4bd; margin: 18px 0 7px; font-weight: 600; }
+  input { width: 100%; padding: 12px 14px; background: #0b1220; border: 1px solid #26395c; border-radius: 8px;
+          color: #e6edf3; font-size: 15px; outline: none; }
+  input:focus { border-color: #2dd4bf; }
+  .hint { font-size: 12px; color: #6b7d99; margin-top: 6px; }
+  .row { display: flex; gap: 10px; margin-top: 26px; }
+  button { flex: 1; padding: 13px; border-radius: 8px; border: 1px solid #26395c; background: transparent;
+           color: #e6edf3; font-size: 14px; font-weight: 600; cursor: pointer; }
+  button.primary { background: #0d9488; border-color: #0d9488; color: #fff; }
+  button.primary:hover { background: #0f766e; }
+  button:disabled { opacity: .5; cursor: default; }
+  #status { margin-top: 18px; font-size: 13.5px; line-height: 1.5; display: none; padding: 12px 14px; border-radius: 8px; }
+  #status.ok { display: block; background: #0a2e2a; border: 1px solid #115e59; color: #5eead4; }
+  #status.err { display: block; background: #33151b; border: 1px solid #7f1d2d; color: #fda4af; }
+  #status.warn { display: block; background: #2e2708; border: 1px solid #713f12; color: #fde68a; }
+  .foot { margin-top: 24px; font-size: 12px; color: #5b6b85; display: flex; justify-content: space-between; }
+  .foot a { color: #2dd4bf; cursor: pointer; text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">DEVNOX // HUNTER</div>
+    <h1>Connect to your server</h1>
+    <p class="sub">Enter the address of your hosted DEVNOX HUNTER backend. The app loads the
+      interface directly from that server, so frontend updates you deploy there reach every
+      installed app immediately.</p>
+
+    <label for="backend">BACKEND ADDRESS</label>
+    <input id="backend" type="text" placeholder="https://hunter.yourcompany.com" spellcheck="false">
+    <div class="hint">Use HTTPS in production. Example: https://hunter.yourcompany.com</div>
+
+    <label for="feed">UPDATE FEED ADDRESS (OPTIONAL)</label>
+    <input id="feed" type="text" placeholder="https://updates.yourcompany.com/devnox-hunter" spellcheck="false">
+    <div class="hint">Where desktop app updates are published. Leave empty to use the built-in feed.</div>
+
+    <div class="row">
+      <button id="test">Test connection</button>
+      <button id="save" class="primary">Save and connect</button>
+    </div>
+    <div id="status"></div>
+    <div class="foot"><span id="ver"></span><a id="upd">Check for app updates</a></div>
+  </div>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const status = (cls, msg) => { const s = $('status'); s.className = cls; s.textContent = msg; };
+  (async () => {
+    const s = await window.devnox.getSettings();
+    $('backend').value = s.backendUrl || '';
+    $('feed').value = s.updateFeedUrl || '';
+    $('ver').textContent = 'Desktop app v' + (await window.devnox.appVersion());
+  })();
+  $('test').onclick = async () => {
+    $('test').disabled = true; status('warn', 'Testing connection…');
+    const r = await window.devnox.testConnection($('backend').value);
+    $('test').disabled = false;
+    if (r.ok && r.warning) status('warn', 'Server reachable (HTTP ' + r.status + '). ' + r.warning);
+    else if (r.ok) status('ok', 'Server reachable (HTTP ' + r.status + '). You can save and connect.');
+    else status('err', r.error);
+  };
+  $('save').onclick = async () => {
+    $('save').disabled = true; status('warn', 'Saving and connecting…');
+    await window.devnox.saveSettings({ backendUrl: $('backend').value, updateFeedUrl: $('feed').value });
+    await window.devnox.connect();
+  };
+  $('upd').onclick = () => window.devnox.checkForUpdates();
+  window.devnox.onUpdateEvent((u) => {
+    if (u.status === 'available') status('ok', 'Update v' + u.version + ' is available — see the update dialog.');
+    else if (u.status === 'downloading') status('warn', 'Downloading update… ' + u.percent + '%');
+    else if (u.status === 'downloaded') status('ok', 'Update v' + u.version + ' downloaded. Restart to install.');
+    else if (u.status === 'up-to-date') status('ok', 'The desktop app is up to date (v' + u.version + ').');
+    else if (u.status === 'error') status('err', 'Update check failed: ' + u.error);
+  });
+</script>
+</body>
+</html>
