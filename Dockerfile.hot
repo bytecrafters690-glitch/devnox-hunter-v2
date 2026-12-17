@@ -1,0 +1,2 @@
+FROM devnox-hunter:local
+COPY artex-bin /app/artex
