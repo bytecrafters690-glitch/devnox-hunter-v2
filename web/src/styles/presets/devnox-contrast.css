@@ -1,0 +1,33 @@
+/*
+label: DEVNOX Contrast
+value: contrast
+*/
+
+/* DEVNOX Contrast: same ink/teal identity with stronger borders and text
+   contrast for bright rooms and projectors. */
+:root[data-theme-preset="contrast"] {
+  --background: oklch(0.99 0.002 235);
+  --foreground: oklch(0.14 0.03 250);
+  --card-foreground: oklch(0.14 0.03 250);
+  --popover-foreground: oklch(0.14 0.03 250);
+  --primary: oklch(0.44 0.085 192);
+  --muted-foreground: oklch(0.36 0.03 250);
+  --border: oklch(0.78 0.015 240);
+  --input: oklch(0.72 0.015 240);
+  --ring: oklch(0.5 0.1 192);
+}
+
+.dark:root[data-theme-preset="contrast"] {
+  --background: oklch(0.12 0.02 252);
+  --foreground: oklch(0.98 0.005 240);
+  --card: oklch(0.17 0.025 252);
+  --card-foreground: oklch(0.98 0.005 240);
+  --popover: oklch(0.19 0.025 252);
+  --popover-foreground: oklch(0.98 0.005 240);
+  --primary: oklch(0.8 0.11 190);
+  --muted-foreground: oklch(0.82 0.015 245);
+  --border: oklch(1 0 0 / 22%);
+  --input: oklch(1 0 0 / 30%);
+  --ring: oklch(0.8 0.11 190);
+  --sidebar: oklch(0.09 0.02 252);
+}
