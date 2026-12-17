@@ -39,8 +39,8 @@ applied automatically at startup — there is no manual migration step.
 ### Option 1 — Docker (simplest, only Docker required)
 
 ```bash
-git clone https://github.com/bytecrafters690-glitch/DEVNOX-HUNTER.git
-cd DEVNOX-HUNTER
+git clone https://github.com/bytecrafters690-glitch/devnox-hunter-v2.git
+cd devnox-hunter-v2
 cp .env.example .env               # set POSTGRES_PASSWORD (and optionally an LLM key)
 docker compose up -d --build
 docker compose logs artex | grep "Setup token"
@@ -52,8 +52,8 @@ image. No Go, Node.js or local database setup needed.
 ### Option 2 — Guided install script
 
 ```bash
-git clone https://github.com/bytecrafters690-glitch/DEVNOX-HUNTER.git
-cd DEVNOX-HUNTER
+git clone https://github.com/bytecrafters690-glitch/devnox-hunter-v2.git
+cd devnox-hunter-v2
 ./install.sh
 ```
 
@@ -64,8 +64,8 @@ Re-run is safe: it preserves `./data`, `./keys`, `./skills` and the Postgres vol
 ### Option 3 — Manual build from source (PostgreSQL and Node.js required)
 
 ```bash
-git clone https://github.com/bytecrafters690-glitch/DEVNOX-HUNTER.git
-cd DEVNOX-HUNTER
+git clone https://github.com/bytecrafters690-glitch/devnox-hunter-v2.git
+cd devnox-hunter-v2
 cp config.example.json config.json        # set the database connection
 cd web && npm ci && npm run build:static && cd ..
 mkdir -p server/webui/dist && cp -r web/out/. server/webui/dist/
@@ -100,7 +100,6 @@ exposing the application beyond loopback.
 - [Contributing](#contributing)
 - [License and disclaimer](#license-and-disclaimer)
 - [Documentation index](#documentation-index)
-- [Screenshots](#screenshots)
 
 ---
 
@@ -508,8 +507,8 @@ Detailed evidence per tool: [docs/upgrade/DEVNOX_TOOL_INTEGRATION_MATRIX.md](doc
 ### 1. Clone and install dependencies
 
 ```bash
-git clone https://github.com/bytecrafters690-glitch/DEVNOX-HUNTER.git
-cd DEVNOX-HUNTER
+git clone https://github.com/bytecrafters690-glitch/devnox-hunter-v2.git
+cd devnox-hunter-v2
 go mod download
 cd web && npm ci && cd ..
 ```
@@ -955,6 +954,47 @@ cd web && npx tsc --noEmit && node scripts/check-i18n.mjs && npm run build && cd
 
 ---
 
+---
+
+## Desktop applications (Windows & Linux)
+
+DEVNOX HUNTER ships with Electron desktop shells for **Windows** (NSIS installer) and
+**Linux** (AppImage / .deb) in [`desktop/`](desktop/README.md).
+
+- The desktop app does not bundle the frontend. On first launch you enter your hosted
+  DEVNOX HUNTER backend address, test the connection, and the app loads the interface
+  directly from your server — install it on any PC and it connects to your backend.
+- **Frontend/backend updates are instant:** deploy a new version on the backend and every
+  installed desktop app picks it up on next load, with no reinstall.
+- **Shell updates are built in:** the app checks for a new desktop version at launch and
+  every 6 hours, shows an "Update available" prompt with download progress, and installs
+  on restart (electron-updater). The update feed is a configurable HTTPS location you host.
+- If the backend is unreachable the app shows a clear error screen with retry instead of a
+  blank page. Only the configured backend origin is loaded; external links open in the
+  system browser.
+- Host the backend over **HTTPS with a valid certificate** before connecting desktop
+  clients. Linux auto-update works from the AppImage build (not the .deb).
+
+Build locally with `npm run dist:linux` / `npm run dist:win` inside `desktop/`, or use the
+GitHub Actions desktop-build workflow. See [`desktop/README.md`](desktop/README.md) for the
+full setup, update-feed and release procedure.
+
+## Account and testing modules in this line
+
+In addition to the core platform above, this codebase includes:
+
+- **Account flows:** user registration, login, forgot-password and password-reset
+  (`server/auth_reset.go`), plus the first-run setup claim flow.
+- **Business-logic testing** module and API (`server/business_logic_api.go`).
+- **Out-of-band (OOB) interactions** support (`server/oob.go`) for blind vulnerability
+  confirmation.
+- **Payload library** API (`server/payload_api.go`) with bundled sample payloads.
+- **260 bundled security skills** under `skills/` and **305 wordlist files** under
+  `wordlists/`, used by the agent and tool modules.
+
+Only test systems you own or are explicitly authorised to assess. See
+[Security and responsible use](#security-and-responsible-use) and [SECURITY.md](SECURITY.md).
+
 ## License and disclaimer
 
 This repository is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**; the
@@ -1021,53 +1061,3 @@ explicitly cites it.
 
 ---
 
-## Screenshots
-
-| Tasks | Findings |
-| :---: | :---: |
-| ![Tasks](screenshots/tasks.png) | ![Findings](screenshots/findings.png) |
-
-| Task execution: sessions and tool calls | Exploration graph |
-| :---: | :---: |
-| ![Execution](screenshots/sessions.png) | ![Exploration graph](screenshots/graph.png) |
-
-| Asset coverage graph | Traffic recording |
-| :---: | :---: |
-| ![Asset coverage graph](screenshots/assets_test.png) | ![Traffic](screenshots/traffic.png) |
-
-| Human-in-the-loop chat | Interception approvals |
-| :---: | :---: |
-| ![Chat](screenshots/chat.png) | ![Interception](screenshots/intercept.png) |
-
-<details>
-<summary>More screenshots (assets, agents, LLM, logs, upgrade views)</summary>
-
-| Assets | Agent management |
-| :---: | :---: |
-| ![Assets](screenshots/assets.png) | ![Agent](screenshots/agents.png) |
-
-| LLM configuration | Backend logs |
-| :---: | :---: |
-| ![LLM](screenshots/llm.png) | ![Logs](screenshots/logs.png) |
-
-| Attack graph | Verification |
-| :---: | :---: |
-| ![Attack graph](screenshots/ui-integration-attack-graph.png) | ![Verification](screenshots/ui-integration-verification.png) |
-
-| Fix planner | Secret intelligence |
-| :---: | :---: |
-| ![Fix planner](screenshots/ui-integration-fix-planner.png) | ![Secret intelligence](screenshots/ui-integration-secrets.png) |
-
-| CVE knowledge | |
-| :---: | :---: |
-| ![CVE knowledge](screenshots/ui-integration-cve-knowledge.png) | |
-
-</details>
-
----
-
-<div align="center">
-
-**DEVNOX HUNTER** · Autonomous assessment with an audit trail · AGPL-3.0
-
-</div>
