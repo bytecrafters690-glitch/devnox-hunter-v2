@@ -1,0 +1,665 @@
+id	product	vendor	severity	cve	title	path
+1PANEL-FILE-READ	1panel	FIT2CLOUD	HIGH		1Panel - 任意文件读取（路径遍历）	web/1panel/1PANEL-FILE-READ.md
+ANHENG-GATEWAY-RCE	anheng	Anheng (安恒)	CRITICAL		安恒明御安全网关 aaa_portal_auth_local_submit 远程命令执行漏洞	network/anheng/ANHENG-GATEWAY-RCE.md
+ANYTHINGLLM-RCE	anythingllm	Mintplex Labs	CRITICAL		AnythingLLM 多个远程代码执行漏洞	ai/anythingllm/ANYTHINGLLM-RCE.md
+APEREO-CAS-4.1-RCE	apereo-cas	Apereo	CRITICAL		Apereo CAS 4.1 反序列化命令执行漏洞	web/apereo-cas/APEREO-CAS-4.1-RCE.md
+APIGW-CONTENT-TYPE-BYPASS	aws-apigateway	Amazon	HIGH		API Gateway 请求验证绕过 — Content-Type 欺骗	cloud/aws-apigateway/APIGW-CONTENT-TYPE-BYPASS.md
+APISIX-CVE-2022-29266	apisix	Apache	HIGH		Apache APISIX JWT密钥泄露 (CVE-2022-29266)	middleware/apisix/APISIX-CVE-2022-29266.md
+APISIX-DEFAULT-KEY-RCE	apisix	Apache	CRITICAL		Apache APISIX 默认密钥与Dashboard远程代码执行	middleware/apisix/APISIX-DEFAULT-KEY-RCE.md
+ARIA2-RCE	aria2	aria2	CRITICAL		Aria2 RPC 任意文件写入漏洞	middleware/aria2/ARIA2-RCE.md
+BROWSER-USE-PICKLE-RCE	browser-use	browser-use	CRITICAL		browser-use WebUI Pickle 反序列化远程代码执行漏洞	ai/browser-use/BROWSER-USE-PICKLE-RCE.md
+BUDIBASE-UNAUTH-RCE	budibase	Budibase	CRITICAL		Budibase 未授权 Webhook RCE	web/budibase/BUDIBASE-UNAUTH-RCE.md
+CELERY-CELERY3_REDIS_UNAUTH	celery	Celery	CRITICAL		Celery Redis未授权访问+Pickle反序列化漏洞	middleware/celery/CELERY-CELERY3_REDIS_UNAUTH.md
+CHANJET-TPLUS-RCE	yongyou	畅捷通	CRITICAL		畅捷通 T+ SQL注入/文件上传 RCE (QVD-2023-13615)	web/yongyou/CHANJET-TPLUS-RCE.md
+CLICKHOUSE-UNAUTH	clickhouse	ClickHouse Inc	HIGH		ClickHouse HTTP API 未授权访问漏洞	middleware/clickhouse/CLICKHOUSE-UNAUTH.md
+CNVD-2018-04757	finereport	帆软软件	HIGH		帆软FineReport V8 任意文件读取	web/finereport/CNVD-2018-04757.md
+CNVD-2018-24942	thinkphp	ThinkPHP	CRITICAL		ThinkPHP 5.x 远程代码执行	web/thinkphp/CNVD-2018-24942.md
+CNVD-2019-19299	seeyon-oa	北京致远互联	CRITICAL		致远OA A8 htmlofficeservlet 任意文件上传导致远程代码执行（CNVD-2019-19299）	web/seeyon-oa/CNVD-2019-19299.md
+CNVD-2019-34895	tongda-oa	北京通达信科	CRITICAL		通达OA 前台文件上传+文件包含 RCE	web/tongda-oa/CNVD-2019-34895.md
+CNVD-2020-26585	showdoc	ShowDoc	CRITICAL		ShowDoc 前台任意文件上传漏洞（CNVD-2020-26585）	middleware/showdoc/CNVD-2020-26585.md
+CNVD-2020-62256	leagsoft	深圳市联软科技股份有限公司	HIGH		联软入网身份认证系统任意文件上传漏洞（CNVD-2020-62256）	web/leagsoft/CNVD-2020-62256.md
+CNVD-2020-62422	seeyon-oa	北京致远互联	HIGH		致远OA webmail.do 任意文件下载	web/seeyon-oa/CNVD-2020-62422.md
+CNVD-2021-01603	weaver-oa	泛微网络	CRITICAL		泛微OA E-Bridge 任意文件上传漏洞	web/weaver-oa/CNVD-2021-01603.md
+CNVD-2021-01627	yongyou	用友	CRITICAL		用友 NC BshServlet 远程代码执行漏洞	web/yongyou/CNVD-2021-01627.md
+CNVD-2021-33202	weaver-oa	泛微网络	HIGH		泛微OA LoginSSO.jsp SQL注入漏洞	web/weaver-oa/CNVD-2021-33202.md
+CNVD-2022-10270	sunlogin	上海贝锐信息科技	CRITICAL		向日葵远程控制软件 远程命令执行漏洞	web/sunlogin/CNVD-2022-10270.md
+CNVD-2022-44615	vite	Vite	MEDIUM		Vite开发服务器任意文件读取漏洞（CNVD-2022-44615）	middleware/vite/CNVD-2022-44615.md
+CNVD-2023-27598	solr	Apache	CRITICAL		Apache Solr ConfigSets API 未授权上传导致远程代码执行	middleware/solr/CNVD-2023-27598.md
+CNVD-2024-15077	aj-report	AJ-Report	CRITICAL		AJ-Report 认证绕过与远程代码执行漏洞 (CNVD-2024-15077)	web/aj-report/CNVD-2024-15077.md
+CNVD-2024-25489	leagsoft	深圳市联软科技股份有限公司	HIGH		联软安全数据交换系统 poserver.zz 任意文件读取漏洞（CNVD-2024-25489）	web/leagsoft/CNVD-2024-25489.md
+COREMAIL-INFO-LEAK	coremail	Coremail	MEDIUM		Coremail 邮件系统配置信息泄露漏洞	web/coremail/COREMAIL-INFO-LEAK.md
+CVE-2010-2861	coldfusion	Adobe	CRITICAL	cve	Adobe ColdFusion 目录穿越文件读取漏洞 (CVE-2010-2861)	middleware/coldfusion/CVE-2010-2861.md
+CVE-2010-3863	shiro	Apache	HIGH	cve	Apache Shiro 认证绕过漏洞（CVE-2010-3863）	middleware/shiro/CVE-2010-3863.md
+CVE-2012-1823	php	PHP	CRITICAL	cve	PHP-CGI 远程代码执行漏洞（CVE-2012-1823）	middleware/php/CVE-2012-1823.md
+CVE-2012-2122	mysql	Oracle	HIGH	cve	Mysql 身份认证绕过漏洞（CVE-2012-2122）	middleware/mysql/CVE-2012-2122.md
+CVE-2013-4547	nginx	Nginx	CRITICAL	cve	Nginx 文件名逻辑漏洞（CVE-2013-4547）	middleware/nginx/CVE-2013-4547.md
+CVE-2014-0160	openssl	OpenSSL	CRITICAL	cve	OpenSSL 心脏出血内存泄露漏洞（CVE-2014-0160）	middleware/openssl/CVE-2014-0160.md
+CVE-2014-3120	elasticsearch	Elastic	CRITICAL	cve	Elasticsearch MVEL 脚本引擎远程代码执行（CVE-2014-3120）	middleware/elasticsearch/CVE-2014-3120.md
+CVE-2014-3704	drupal	Drupal	CRITICAL	cve	Drupal Drupalgeddon SQL注入漏洞 (CVE-2014-3704)	web/drupal/CVE-2014-3704.md
+CVE-2014-4210	weblogic	Oracle	HIGH	cve	WebLogic SSRF 漏洞 (uddiexplorer)	middleware/weblogic/CVE-2014-4210.md
+CVE-2014-6271	bash	GNU	CRITICAL	cve	Bash Shellshock 远程命令注入漏洞 (CVE-2014-6271)	middleware/bash/CVE-2014-6271.md
+CVE-2015-1427	elasticsearch	Elastic	CRITICAL	cve	Elasticsearch Groovy 沙盒绕过远程代码执行漏洞	middleware/elasticsearch/CVE-2015-1427.md
+CVE-2015-2208	phpmoadmin	phpMoAdmin	CRITICAL	cve	phpMoAdmin 远程代码执行（CVE-2015-2208）	web/phpmoadmin/CVE-2015-2208.md
+CVE-2015-3337	elasticsearch	Elastic	HIGH	cve	Elasticsearch 目录穿越任意文件读取漏洞	middleware/elasticsearch/CVE-2015-3337.md
+CVE-2015-5254	activemq	Apache	CRITICAL	cve	Apache ActiveMQ 反序列化漏洞 (CVE-2015-5254)	middleware/activemq/CVE-2015-5254.md
+CVE-2015-8103	jenkins	Jenkins	CRITICAL	cve	Jenkins CLI 反序列化远程代码执行漏洞 (CVE-2015-8103)	middleware/jenkins/CVE-2015-8103.md
+CVE-2015-8399	confluence	Atlassian	MEDIUM	cve	Confluence 任意文件读取（CVE-2015-8399）	middleware/confluence/CVE-2015-8399.md
+CVE-2015-8562	joomla	Joomla	CRITICAL	cve	Joomla 反序列化RCE漏洞 (CVE-2015-8562)	web/joomla/CVE-2015-8562.md
+CVE-2016-0792	jenkins	Jenkins	CRITICAL	cve	Jenkins XStream Groovy 反序列化漏洞 (CVE-2016-0792)	middleware/jenkins/CVE-2016-0792.md
+CVE-2016-10033	wordpress	WordPress	CRITICAL	cve	WordPress PHPMailer 远程代码执行（CVE-2016-10033）	web/wordpress/CVE-2016-10033.md
+CVE-2016-10134	zabbix	Zabbix	HIGH	cve	Zabbix latest.php SQL注入漏洞（CVE-2016-10134）	middleware/zabbix/CVE-2016-10134.md
+CVE-2016-3088	activemq	Apache	CRITICAL	cve	Apache ActiveMQ 任意文件写入漏洞 (CVE-2016-3088)	middleware/activemq/CVE-2016-3088.md
+CVE-2016-3510	weblogic	Oracle	CRITICAL	cve	WebLogic T3 反序列化漏洞	middleware/weblogic/CVE-2016-3510.md
+CVE-2016-3714	imagemagick	ImageMagick	CRITICAL	cve	ImageMagick Imagetragick 命令注入漏洞 (CVE-2016-3714)	middleware/imagemagick/CVE-2016-3714.md
+CVE-2016-4437	shiro	Apache	CRITICAL	cve	Apache Shiro 1.2.4 反序列化漏洞（CVE-2016-4437）	middleware/shiro/CVE-2016-4437.md
+CVE-2016-4977	spring	Spring	CRITICAL	cve	Spring Security OAuth2 远程命令执行漏洞（CVE-2016-4977）	middleware/spring/CVE-2016-4977.md
+CVE-2016-5385	cgi	Various	MEDIUM	cve	CGI环境变量注入漏洞 (HTTPoxy - CVE-2016-5385)	middleware/cgi/CVE-2016-5385.md
+CVE-2016-5734	phpmyadmin	phpMyAdmin	CRITICAL	cve	phpMyAdmin 4.0.x—4.6.2 远程代码执行漏洞（CVE-2016-5734）	middleware/phpmyadmin/CVE-2016-5734.md
+CVE-2016-9086	gitlab	GitLab	MEDIUM	cve	GitLab 任意文件读取漏洞 (CVE-2016-9086)	middleware/gitlab/CVE-2016-9086.md
+CVE-2016-9565	nagios	Nagios	CRITICAL	cve	Nagios Core RSS 注入远程代码执行（CVE-2016-9565）	middleware/nagios/CVE-2016-9565.md
+CVE-2017-1000028	glassfish	Oracle	MEDIUM	cve	GlassFish 任意文件读取漏洞	middleware/glassfish/CVE-2017-1000028.md
+CVE-2017-1000353	jenkins	Jenkins	CRITICAL	cve	Jenkins CLI 远程代码执行漏洞 (CVE-2017-1000353)	middleware/jenkins/CVE-2017-1000353.md
+CVE-2017-10271	weblogic	Oracle	CRITICAL	cve	Weblogic wls-wsat XMLDecoder 反序列化漏洞（CVE-2017-10271）	middleware/weblogic/CVE-2017-10271.md
+CVE-2017-11610	supervisor	Supervisord	CRITICAL	cve	Supervisord XML-RPC 远程命令执行漏洞（CVE-2017-11610）	middleware/supervisor/CVE-2017-11610.md
+CVE-2017-12149	jboss	Red Hat	CRITICAL	cve	JBoss 5.x/6.x HttpInvoker 反序列化RCE漏洞 (CVE-2017-12149)	middleware/jboss/CVE-2017-12149.md
+CVE-2017-12615	tomcat	Apache	CRITICAL	cve	Apache Tomcat PUT 方法任意文件写入	middleware/tomcat/CVE-2017-12615.md
+CVE-2017-12617	tomcat	Apache	CRITICAL	cve	Apache Tomcat JSP Upload Bypass 远程代码执行漏洞	middleware/tomcat/CVE-2017-12617.md
+CVE-2017-12629-RCE	solr	Apache	CRITICAL	cve	Apache Solr 远程命令执行漏洞（CVE-2017-12629）	middleware/solr/CVE-2017-12629-RCE.md
+CVE-2017-12629-XXE	solr	Apache	HIGH	cve	Apache Solr XML外部实体注入漏洞（CVE-2017-12629）	middleware/solr/CVE-2017-12629-XXE.md
+CVE-2017-12635	couchdb	Apache	HIGH	cve	CouchDB 垂直权限绕过漏洞 (CVE-2017-12635)	middleware/couchdb/CVE-2017-12635.md
+CVE-2017-12636	couchdb	Apache	CRITICAL	cve	CouchDB 任意命令执行漏洞 (CVE-2017-12636)	middleware/couchdb/CVE-2017-12636.md
+CVE-2017-12794	django	Django	MEDIUM	cve	Django调试页面XSS漏洞 (CVE-2017-12794)	middleware/django/CVE-2017-12794.md
+CVE-2017-14849	node	Node.js	MEDIUM	cve	Node.js 8.5.0 目录穿越漏洞（CVE-2017-14849）	middleware/node/CVE-2017-14849.md
+CVE-2017-15709	activemq	Apache	MEDIUM	cve	Apache ActiveMQ 信息泄露（CVE-2017-15709）	middleware/activemq/CVE-2017-15709.md
+CVE-2017-15715	httpd	Apache	CRITICAL	cve	Apache HTTPD 换行符解析漏洞 (CVE-2017-15715)	middleware/httpd/CVE-2017-15715.md
+CVE-2017-16082	node	node-postgres	CRITICAL	cve	node-postgres 代码执行漏洞（CVE-2017-16082）	middleware/node/CVE-2017-16082.md
+CVE-2017-17215	huawei	Huawei	CRITICAL	cve	华为 HG532 远程命令执行（CVE-2017-17215）	network/huawei/CVE-2017-17215.md
+CVE-2017-17405	ruby	Ruby	CRITICAL	cve	Ruby Net::FTP 模块命令注入漏洞（CVE-2017-17405）	middleware/ruby/CVE-2017-17405.md
+CVE-2017-17562	goahead	GoAhead	CRITICAL	cve	GoAhead 远程命令执行漏洞 (CVE-2017-17562)	middleware/goahead/CVE-2017-17562.md
+CVE-2017-2824	zabbix	Zabbix	CRITICAL	cve	Zabbix Server Active Proxy Trapper 命令注入漏洞（CVE-2017-2824）	middleware/zabbix/CVE-2017-2824.md
+CVE-2017-3066	coldfusion	Adobe	CRITICAL	cve	Adobe ColdFusion 反序列化漏洞 (CVE-2017-3066)	middleware/coldfusion/CVE-2017-3066.md
+CVE-2017-3248	weblogic	Oracle	CRITICAL	cve	WebLogic T3 协议反序列化远程代码执行（CVE-2017-3248）	middleware/weblogic/CVE-2017-3248.md
+CVE-2017-4971	spring	Spring	CRITICAL	cve	Spring WebFlow 远程代码执行漏洞（CVE-2017-4971）	middleware/spring/CVE-2017-4971.md
+CVE-2017-5223	phpmailer	PHPMailer	MEDIUM	cve	PHPMailer 任意文件读取漏洞（CVE-2017-5223）	middleware/phpmailer/CVE-2017-5223.md
+CVE-2017-5645	log4j	Apache	CRITICAL	cve	Apache Log4j TCP Server 反序列化RCE漏洞 (CVE-2017-5645)	middleware/log4j/CVE-2017-5645.md
+CVE-2017-5941	nodejs	Node.js	CRITICAL	cve	Node.js node-serialize 反序列化远程代码执行（CVE-2017-5941）	middleware/nodejs/CVE-2017-5941.md
+CVE-2017-6920	drupal	Drupal	CRITICAL	cve	Drupal PECL YAML反序列化RCE漏洞 (CVE-2017-6920)	web/drupal/CVE-2017-6920.md
+CVE-2017-7494	samba	Samba	CRITICAL	cve	Samba 远程命令执行漏洞（CVE-2017-7494）	middleware/samba/CVE-2017-7494.md
+CVE-2017-7504	jboss	Red Hat	CRITICAL	cve	JBoss 4.x JBossMQ JMS 反序列化RCE漏洞 (CVE-2017-7504)	middleware/jboss/CVE-2017-7504.md
+CVE-2017-7525	jackson	FasterXML	CRITICAL	cve	Jackson-databind 反序列化RCE漏洞 (CVE-2017-7525)	middleware/jackson/CVE-2017-7525.md
+CVE-2017-7529	nginx	Nginx	MEDIUM	cve	Nginx越界读取缓存漏洞（CVE-2017-7529）	middleware/nginx/CVE-2017-7529.md
+CVE-2017-8046	spring	Spring	CRITICAL	cve	Spring Data Rest 远程命令执行漏洞（CVE-2017-8046）	middleware/spring/CVE-2017-8046.md
+CVE-2017-8386	git	Git	CRITICAL	cve	GIT-SHELL 沙盒绕过命令执行漏洞 (CVE-2017-8386)	middleware/git/CVE-2017-8386.md
+CVE-2017-8917	joomla	Joomla	HIGH	cve	Joomla 3.7.0 com_fields SQL注入漏洞 (CVE-2017-8917)	web/joomla/CVE-2017-8917.md
+CVE-2017-9506	jira	Atlassian	MEDIUM	cve	Jira OAuth 插件 SSRF（CVE-2017-9506）	middleware/jira/CVE-2017-9506.md
+CVE-2017-9841	phpunit	phpunit	CRITICAL	cve	phpunit 远程代码执行漏洞（CVE-2017-9841）	middleware/phpunit/CVE-2017-9841.md
+CVE-2018-1000533	gitlist	GitList	CRITICAL	cve	GitList 0.6.0 命令注入RCE漏洞 (CVE-2018-1000533)	middleware/gitlist/CVE-2018-1000533.md
+CVE-2018-1000861	jenkins	Jenkins	CRITICAL	cve	Jenkins - Groovy元编程无认证RCE	middleware/jenkins/CVE-2018-1000861.md
+CVE-2018-10054	h2database	H2 Database	CRITICAL	cve	H2 Database Web Console认证RCE漏洞 (CVE-2018-10054)	middleware/h2database/CVE-2018-10054.md
+CVE-2018-1058	postgres	PostgreSQL	HIGH	cve	PostgreSQL 提权漏洞（CVE-2018-1058）	middleware/postgres/CVE-2018-1058.md
+CVE-2018-10933	libssh	libssh	CRITICAL	cve	libssh 服务端权限认证绕过漏洞 (CVE-2018-10933)	middleware/libssh/CVE-2018-10933.md
+CVE-2018-12613	phpmyadmin	phpMyAdmin	HIGH	cve	phpmyadmin 4.8.1 远程文件包含漏洞（CVE-2018-12613）	middleware/phpmyadmin/CVE-2018-12613.md
+CVE-2018-12678	portainer	Portainer	CRITICAL	cve	Portainer - CRLF注入Request Splitting SSRF至RCE	middleware/portainer/CVE-2018-12678.md
+CVE-2018-1270	spring	Spring	CRITICAL	cve	Spring Messaging 远程命令执行漏洞（CVE-2018-1270）	middleware/spring/CVE-2018-1270.md
+CVE-2018-1273	spring	Spring	CRITICAL	cve	Spring Data Commons 远程命令执行漏洞（CVE-2018-1273）	middleware/spring/CVE-2018-1273.md
+CVE-2018-1297	jmeter	Apache	CRITICAL	cve	Apache JMeter RMI 反序列化RCE漏洞 (CVE-2018-1297)	middleware/jmeter/CVE-2018-1297.md
+CVE-2018-14399	phpcms	PHPCMS	CRITICAL	cve	PHPCMS 9.6.0 前台任意文件上传漏洞（CVE-2018-14399）	web/phpcms/CVE-2018-14399.md
+CVE-2018-14574	django	Django	MEDIUM	cve	Django CommonMiddleware任意URL跳转漏洞 (CVE-2018-14574)	middleware/django/CVE-2018-14574.md
+CVE-2018-15473	openssh	OpenSSH	MEDIUM	cve	OpenSSH 用户名枚举漏洞（CVE-2018-15473）	middleware/openssh/CVE-2018-15473.md
+CVE-2018-16341	nuxeo	Nuxeo	CRITICAL	cve	Nuxeo Platform SSTI 远程代码执行（CVE-2018-16341）	middleware/nuxeo/CVE-2018-16341.md
+CVE-2018-16509	ghostscript	Artifex	CRITICAL	cve	GhostScript 沙箱绕过命令执行漏洞 (CVE-2018-16509)	middleware/ghostscript/CVE-2018-16509.md
+CVE-2018-17246	kibana	Elastic	MEDIUM	cve	Kibana Local File Inclusion漏洞 (CVE-2018-17246)	middleware/kibana/CVE-2018-17246.md
+CVE-2018-18778	mini_httpd	mini_httpd	MEDIUM	cve	mini_httpd 任意文件读取漏洞（CVE-2018-18778）	middleware/mini_httpd/CVE-2018-18778.md
+CVE-2018-18925	gogs	Gogs	HIGH	cve	Gogs 任意用户登录漏洞 (CVE-2018-18925)	middleware/gogs/CVE-2018-18925.md
+CVE-2018-19475	ghostscript	Artifex	CRITICAL	cve	GhostScript 沙箱绕过命令执行漏洞 (CVE-2018-19475)	middleware/ghostscript/CVE-2018-19475.md
+CVE-2018-19518	php	PHP	HIGH	cve	PHP IMAP 远程命令执行漏洞（CVE-2018-19518）	middleware/php/CVE-2018-19518.md
+CVE-2018-2628	weblogic	Oracle	CRITICAL	cve	Weblogic WLS Core Components 反序列化命令执行漏洞（CVE-2018-2628）	middleware/weblogic/CVE-2018-2628.md
+CVE-2018-2893	weblogic	Oracle	CRITICAL	cve	WebLogic T3 反序列化绕过远程代码执行（CVE-2018-2893）	middleware/weblogic/CVE-2018-2893.md
+CVE-2018-2894	weblogic	Oracle	CRITICAL	cve	Weblogic 任意文件上传漏洞（CVE-2018-2894）	middleware/weblogic/CVE-2018-2894.md
+CVE-2018-3245	weblogic	Oracle	CRITICAL	cve	WebLogic T3 反序列化绕过远程代码执行（CVE-2018-3245）	middleware/weblogic/CVE-2018-3245.md
+CVE-2018-3760	rails	Ruby on Rails	MEDIUM	cve	Ruby On Rails 路径穿越漏洞（CVE-2018-3760）	middleware/rails/CVE-2018-3760.md
+CVE-2018-7490	uwsgi	uWSGI	MEDIUM	cve	uWSGI PHP目录穿越漏洞（CVE-2018-7490）	middleware/uwsgi/CVE-2018-7490.md
+CVE-2018-7600	drupal	Drupal	CRITICAL	cve	Drupal Drupalgeddon 2 RCE漏洞 (CVE-2018-7600)	web/drupal/CVE-2018-7600.md
+CVE-2018-7602	drupal	Drupal	CRITICAL	cve	Drupal Drupalgeddon 3 RCE漏洞 (CVE-2018-7602)	web/drupal/CVE-2018-7602.md
+CVE-2018-8033	ofbiz	Apache	HIGH	cve	Apache OFBiz XXE 漏洞（CVE-2018-8033）	middleware/ofbiz/CVE-2018-8033.md
+CVE-2018-8715	appweb	Embedthis	HIGH	cve	AppWeb 认证绕过漏洞 (CVE-2018-8715)	middleware/appweb/CVE-2018-8715.md
+CVE-2019-0193	solr	Apache	CRITICAL	cve	Apache Solr DataImportHandler 远程命令执行漏洞（CVE-2019-0193）	middleware/solr/CVE-2019-0193.md
+CVE-2019-0232	tomcat	Apache	HIGH	cve	Apache Tomcat Windows CGI 远程代码执行 (CVE-2019-0232)	middleware/tomcat/CVE-2019-0232.md
+CVE-2019-10027	phpcms	PHPCMS	MEDIUM	cve	PHPCMS 9.6.x 个人信息邮箱字段跨站脚本漏洞（CVE-2019-10027）	web/phpcms/CVE-2019-10027.md
+CVE-2019-1003000	jenkins	Jenkins	HIGH	cve	Jenkins Groovy 沙盒绕过远程代码执行漏洞 (CVE-2019-1003000)	middleware/jenkins/CVE-2019-1003000.md
+CVE-2019-10758	mongo-express	mongo-express	CRITICAL	cve	Mongo Express 远程代码执行漏洞（CVE-2019-10758）	middleware/mongo-express/CVE-2019-10758.md
+CVE-2019-11043	php	PHP	CRITICAL	cve	PHP-FPM 远程代码执行漏洞（CVE-2019-11043）	middleware/php/CVE-2019-11043.md
+CVE-2019-11580	crowd	Atlassian	CRITICAL	cve	Atlassian Crowd pdkinstall 远程代码执行（CVE-2019-11580）	middleware/crowd/CVE-2019-11580.md
+CVE-2019-11581	jira	Atlassian	CRITICAL	cve	Atlassian Jira 模板注入RCE漏洞 (CVE-2019-11581)	middleware/jira/CVE-2019-11581.md
+CVE-2019-12409	solr	Apache	CRITICAL	cve	Apache Solr JMX 服务远程代码执行漏洞	middleware/solr/CVE-2019-12409.md
+CVE-2019-12725	zeroshell	ZeroShell	CRITICAL	cve	ZeroShell 3.9.0 远程命令执行漏洞	network/zeroshell/CVE-2019-12725.md
+CVE-2019-14234	django	Django	HIGH	cve	Django JSONField/HStoreField SQL注入漏洞 (CVE-2019-14234)	middleware/django/CVE-2019-14234.md
+CVE-2019-15107	webmin	Webmin	CRITICAL	cve	Webmin 远程命令执行漏洞（CVE-2019-15107）	middleware/webmin/CVE-2019-15107.md
+CVE-2019-16097	harbor	VMware/Harbor	MEDIUM	cve	Harbor - 普通用户创建管理员权限提升	middleware/harbor/CVE-2019-16097.md
+CVE-2019-16278	nostromo	nazgul	CRITICAL	cve	Nostromo nhttpd 目录遍历远程代码执行（CVE-2019-16278）	middleware/nostromo/CVE-2019-16278.md
+CVE-2019-16759	vbulletin	MH Sub I	CRITICAL	cve	vBulletin 预授权远程代码执行（CVE-2019-16759）	web/vbulletin/CVE-2019-16759.md
+CVE-2019-17558	solr	Apache	CRITICAL	cve	Apache Solr Velocity 模板注入远程代码执行漏洞（CVE-2019-17558）	middleware/solr/CVE-2019-17558.md
+CVE-2019-17564	dubbo	Apache	CRITICAL	cve	Apache Dubbo HTTP 协议反序列化 RCE (CVE-2019-17564)	middleware/dubbo/CVE-2019-17564.md
+CVE-2019-19781	citrix	Citrix	CRITICAL	cve	Citrix ADC/NetScaler Gateway 远程代码执行漏洞	network/citrix/CVE-2019-19781.md
+CVE-2019-20933	influxdb	InfluxData	HIGH	cve	InfluxDB JWT 认证绕过漏洞 (CVE-2019-20933)	middleware/influxdb/CVE-2019-20933.md
+CVE-2019-2725	weblogic	Oracle	CRITICAL	cve	WebLogic XMLDecoder 反序列化远程代码执行漏洞	middleware/weblogic/CVE-2019-2725.md
+CVE-2019-2729	weblogic	Oracle	CRITICAL	cve	WebLogic XMLDecoder 反序列化远程代码执行（CVE-2019-2729）	middleware/weblogic/CVE-2019-2729.md
+CVE-2019-3396	confluence	Atlassian	CRITICAL	cve	Atlassian Confluence 路径穿越+SSTI漏洞 (CVE-2019-3396)	middleware/confluence/CVE-2019-3396.md
+CVE-2019-3403	jira	Atlassian	MEDIUM	cve	Jira 用户名枚举信息泄露（CVE-2019-3403）	middleware/jira/CVE-2019-3403.md
+CVE-2019-3799	spring	VMware/Pivotal	HIGH	cve	Spring Cloud Config 目录遍历漏洞 (CVE-2019-3799)	middleware/spring/CVE-2019-3799.md
+CVE-2019-5418	rails	Ruby on Rails	MEDIUM	cve	Ruby on Rails 路径穿越与任意文件读取漏洞（CVE-2019-5418）	middleware/rails/CVE-2019-5418.md
+CVE-2019-5420	rails	Ruby on Rails	CRITICAL	cve	Ruby on Rails 开发模式远程代码执行（CVE-2019-5420）	middleware/rails/CVE-2019-5420.md
+CVE-2019-5475	nexus	Sonatype	CRITICAL	cve	Sonatype Nexus Repository Manager 远程命令执行漏洞（CVE-2019-5475）	middleware/nexus/CVE-2019-5475.md
+CVE-2019-6116	ghostscript	Artifex	CRITICAL	cve	GhostScript 沙箱绕过命令执行漏洞 (CVE-2019-6116)	middleware/ghostscript/CVE-2019-6116.md
+CVE-2019-6339	drupal	Drupal	CRITICAL	cve	Drupal PHAR反序列化RCE漏洞 (CVE-2019-6339)	web/drupal/CVE-2019-6339.md
+CVE-2019-6340	drupal	Drupal	CRITICAL	cve	Drupal 8 REST 反序列化远程代码执行（CVE-2019-6340）	web/drupal/CVE-2019-6340.md
+CVE-2019-7238	nexus	Sonatype	CRITICAL	cve	Nexus Repository Manager 3 远程命令执行漏洞（CVE-2019-7238）	middleware/nexus/CVE-2019-7238.md
+CVE-2019-7609	kibana	Elastic	CRITICAL	cve	Kibana 原型链污染RCE漏洞 (CVE-2019-7609)	middleware/kibana/CVE-2019-7609.md
+CVE-2019-8442	jira	Atlassian	HIGH	cve	Jira 未授权敏感信息泄露（CVE-2019-8442）	middleware/jira/CVE-2019-8442.md
+CVE-2019-8451	jira	Atlassian	HIGH	cve	Jira SSRF 漏洞（CVE-2019-8451）	middleware/jira/CVE-2019-8451.md
+CVE-2019-9053	cmsms	CMS Made Simple	HIGH	cve	CMS Made Simple SQL注入漏洞 (CVE-2019-9053)	web/cmsms/CVE-2019-9053.md
+CVE-2019-9193	postgres	PostgreSQL	CRITICAL	cve	PostgreSQL 高权限命令执行漏洞（CVE-2019-9193）	middleware/postgres/CVE-2019-9193.md
+CVE-2019-9733	artifactory	JFrog	CRITICAL	cve	JFrog Artifactory 认证绕过（CVE-2019-9733）	middleware/artifactory/CVE-2019-9733.md
+CVE-2020-10199	nexus	Sonatype	CRITICAL	cve	Nexus Repository Manager 3 远程命令执行漏洞（CVE-2020-10199）	middleware/nexus/CVE-2020-10199.md
+CVE-2020-10204	nexus	Sonatype	CRITICAL	cve	Nexus Repository Manager 3 远程命令执行漏洞（CVE-2020-10204）	middleware/nexus/CVE-2020-10204.md
+CVE-2020-11110	grafana	Grafana Labs	MEDIUM	cve	Grafana Snapshot 存储型XSS漏洞 (CVE-2020-11110)	middleware/grafana/CVE-2020-11110.md
+CVE-2020-11444	nexus	Sonatype	HIGH	cve	Nexus Repository Manager 3 权限提升（CVE-2020-11444）	middleware/nexus/CVE-2020-11444.md
+CVE-2020-11651	saltstack	SaltStack	CRITICAL	cve	SaltStack 信息泄露导致权限提升漏洞（CVE-2020-11651）	middleware/saltstack/CVE-2020-11651.md
+CVE-2020-11652	saltstack	SaltStack	HIGH	cve	SaltStack 任意文件读写漏洞（CVE-2020-11652）	middleware/saltstack/CVE-2020-11652.md
+CVE-2020-11710	kong	Kong Inc	CRITICAL	cve	Kong - Admin API 未授权访问	middleware/kong/CVE-2020-11710.md
+CVE-2020-11738	wordpress	WordPress	HIGH	cve	WordPress Duplicator 插件任意文件读取漏洞	web/wordpress/CVE-2020-11738.md
+CVE-2020-11800	zabbix	Zabbix	CRITICAL	cve	Zabbix Server Active Proxy Trapper 命令注入漏洞修复绕过（CVE-2020-11800）	middleware/zabbix/CVE-2020-11800.md
+CVE-2020-11978	airflow	Apache	CRITICAL	cve	Apache Airflow 示例DAG命令注入漏洞 (CVE-2020-11978)	middleware/airflow/CVE-2020-11978.md
+CVE-2020-11981	airflow	Apache	CRITICAL	cve	Apache Airflow Celery 消息中间件命令执行 (CVE-2020-11981)	middleware/airflow/CVE-2020-11981.md
+CVE-2020-11989	shiro	Apache	HIGH	cve	Apache Shiro 权限绕过漏洞（CVE-2020-11989）	middleware/shiro/CVE-2020-11989.md
+CVE-2020-11996	tomcat	Apache	HIGH	cve	Apache Tomcat HTTP/2 DoS 漏洞（CVE-2020-11996）	middleware/tomcat/CVE-2020-11996.md
+CVE-2020-13925	kylin	Apache	CRITICAL	cve	Apache Kylin 远程命令执行（CVE-2020-13925）	middleware/kylin/CVE-2020-13925.md
+CVE-2020-13933	shiro	Apache	HIGH	cve	Apache Shiro 认证绕过漏洞	middleware/shiro/CVE-2020-13933.md
+CVE-2020-13942	unomi	Apache	CRITICAL	cve	Apache Unomi 表达式注入远程代码执行漏洞（CVE-2020-13942）	middleware/unomi/CVE-2020-13942.md
+CVE-2020-13945	apisix	Apache	CRITICAL	cve	Apache APISIX 默认API Token远程Lua代码执行 (CVE-2020-13945)	middleware/apisix/CVE-2020-13945.md
+CVE-2020-13957	solr	Apache	CRITICAL	cve	Apache Solr ConfigSet API 未授权上传远程代码执行漏洞	middleware/solr/CVE-2020-13957.md
+CVE-2020-14181	jira	Atlassian	MEDIUM	cve	Jira 用户名枚举漏洞（CVE-2020-14181）	middleware/jira/CVE-2020-14181.md
+CVE-2020-14750	weblogic	Oracle	CRITICAL	cve	WebLogic 管理控制台认证绕过（CVE-2020-14750）	middleware/weblogic/CVE-2020-14750.md
+CVE-2020-14756	weblogic	Oracle	CRITICAL	cve	WebLogic Coherence 反序列化远程代码执行漏洞	middleware/weblogic/CVE-2020-14756.md
+CVE-2020-14825	weblogic	Oracle	CRITICAL	cve	WebLogic T3/IIOP 反序列化远程代码执行（CVE-2020-14825）	middleware/weblogic/CVE-2020-14825.md
+CVE-2020-14882	weblogic	Oracle	CRITICAL	cve	Weblogic 管理控制台未授权远程命令执行漏洞（CVE-2020-14882）	middleware/weblogic/CVE-2020-14882.md
+CVE-2020-14883	weblogic	Oracle	HIGH	cve	WebLogic 管理控制台后台远程代码执行（CVE-2020-14883）	middleware/weblogic/CVE-2020-14883.md
+CVE-2020-15906	tikiwiki	Tiki Wiki	CRITICAL	cve	Tiki Wiki CMS Groupware 认证绕过漏洞（CVE-2020-15906）	middleware/tikiwiki/CVE-2020-15906.md
+CVE-2020-16846	saltstack	SaltStack	CRITICAL	cve	SaltStack 命令注入漏洞（CVE-2020-16846）	middleware/saltstack/CVE-2020-16846.md
+CVE-2020-17518	flink	Apache	CRITICAL	cve	Apache Flink 任意文件写入漏洞 (CVE-2020-17518)	middleware/flink/CVE-2020-17518.md
+CVE-2020-17519	flink	Apache	MEDIUM	cve	Apache Flink jobmanager/logs 路径穿越漏洞 (CVE-2020-17519)	middleware/flink/CVE-2020-17519.md
+CVE-2020-17526	airflow	Apache	HIGH	cve	Apache Airflow 默认密钥权限绕过 (CVE-2020-17526)	middleware/airflow/CVE-2020-17526.md
+CVE-2020-1938	tomcat	Apache	CRITICAL	cve	Apache Tomcat AJP 文件包含漏洞（CVE-2020-1938）	middleware/tomcat/CVE-2020-1938.md
+CVE-2020-1947	shardingsphere	Apache	CRITICAL	cve	Apache ShardingSphere SnakeYAML 反序列化远程代码执行（CVE-2020-1947）	middleware/shardingsphere/CVE-2020-1947.md
+CVE-2020-1948	dubbo	Apache	CRITICAL	cve	Apache Dubbo Hessian 反序列化远程代码执行漏洞	middleware/dubbo/CVE-2020-1948.md
+CVE-2020-1957	shiro	Apache	CRITICAL	cve	Apache Shiro 认证绕过	middleware/shiro/CVE-2020-1957.md
+CVE-2020-21224	inspur	浪潮	CRITICAL	cve	浪潮 ClusterEngine V4.0 远程命令执行漏洞	middleware/inspur/CVE-2020-21224.md
+CVE-2020-25213	wordpress	WordPress	CRITICAL	cve	WordPress File Manager 插件未授权文件上传 RCE	web/wordpress/CVE-2020-25213.md
+CVE-2020-2551	weblogic	Oracle	CRITICAL	cve	WebLogic IIOP 协议反序列化远程代码执行（CVE-2020-2551）	middleware/weblogic/CVE-2020-2551.md
+CVE-2020-25540	thinkadmin	ThinkAdmin	HIGH	cve	ThinkAdmin 目录遍历漏洞（CVE-2020-25540）	web/thinkadmin/CVE-2020-25540.md
+CVE-2020-2555	weblogic	Oracle	CRITICAL	cve	WebLogic Coherence 反序列化远程代码执行（CVE-2020-2555）	middleware/weblogic/CVE-2020-2555.md
+CVE-2020-26258	xstream	XStream	HIGH	cve	XStream SSRF 漏洞（CVE-2020-26258）	middleware/xstream/CVE-2020-26258.md
+CVE-2020-26259	xstream	XStream	HIGH	cve	XStream 任意文件删除漏洞（CVE-2020-26259）	middleware/xstream/CVE-2020-26259.md
+CVE-2020-26413	gitlab	GitLab	MEDIUM	cve	GitLab GraphQL 用户邮箱信息泄露漏洞 (CVE-2020-26413)	middleware/gitlab/CVE-2020-26413.md
+CVE-2020-27986	sonarqube	SonarSource	HIGH	cve	SonarQube API 敏感信息泄露漏洞	middleware/sonarqube/CVE-2020-27986.md
+CVE-2020-2883	weblogic	Oracle	CRITICAL	cve	WebLogic Coherence 反序列化绕过远程代码执行（CVE-2020-2883）	middleware/weblogic/CVE-2020-2883.md
+CVE-2020-29599	imagemagick	ImageMagick	CRITICAL	cve	ImageMagick PDF密码位置命令注入漏洞 (CVE-2020-29599)	middleware/imagemagick/CVE-2020-29599.md
+CVE-2020-3331	cisco	Cisco	CRITICAL	cve	Cisco RV110W/RV215W 缓冲区溢出远程代码执行（CVE-2020-3331）	network/cisco/CVE-2020-3331.md
+CVE-2020-3452	cisco	Cisco	HIGH	cve	Cisco ASA/FTD 任意文件读取漏洞	network/cisco/CVE-2020-3452.md
+CVE-2020-35476	opentsdb	OpenTSDB	CRITICAL	cve	OpenTSDB 命令注入漏洞（CVE-2020-35476）	middleware/opentsdb/CVE-2020-35476.md
+CVE-2020-35606	webmin	Webmin	CRITICAL	cve	Webmin 远程命令执行（CVE-2020-35606）	web/webmin/CVE-2020-35606.md
+CVE-2020-35728	jackson	FasterXML	CRITICAL	cve	Jackson-databind 反序列化远程代码执行（CVE-2020-35728）	middleware/jackson/CVE-2020-35728.md
+CVE-2020-5398	spring	VMware	HIGH	cve	Spring Framework RFD 反射型文件下载（CVE-2020-5398）	middleware/spring/CVE-2020-5398.md
+CVE-2020-5410	spring	VMware	HIGH	cve	Spring Cloud Config Server 目录遍历（CVE-2020-5410）	middleware/spring/CVE-2020-5410.md
+CVE-2020-5504	phpmyadmin	phpMyAdmin	HIGH	cve	phpMyAdmin SQL 注入远程代码执行（CVE-2020-5504）	web/phpmyadmin/CVE-2020-5504.md
+CVE-2020-5902	f5-bigip	F5 Networks	CRITICAL	cve	F5 BIG-IP TMUI 远程代码执行漏洞	middleware/f5-bigip/CVE-2020-5902.md
+CVE-2020-7012	kibana	Elastic	CRITICAL	cve	Kibana upgrade-assistant 原型链污染RCE漏洞 (CVE-2020-7012)	middleware/kibana/CVE-2020-7012.md
+CVE-2020-7247	opensmtpd	OpenBSD	CRITICAL	cve	OpenSMTPD 远程命令执行漏洞 (CVE-2020-7247)	middleware/opensmtpd/CVE-2020-7247.md
+CVE-2020-7961	liferay-portal	Liferay	CRITICAL	cve	Liferay Portal CE 反序列化RCE漏洞 (CVE-2020-7961)	middleware/liferay-portal/CVE-2020-7961.md
+CVE-2020-8840	jackson	FasterXML	CRITICAL	cve	Jackson-databind 反序列化远程代码执行（CVE-2020-8840）	middleware/jackson/CVE-2020-8840.md
+CVE-2020-9402	django	Django	HIGH	cve	Django GIS SQL注入漏洞 (CVE-2020-9402)	middleware/django/CVE-2020-9402.md
+CVE-2020-9480	spark	Apache	CRITICAL	cve	Apache Spark 远程代码执行漏洞（CVE-2020-9480）	middleware/spark/CVE-2020-9480.md
+CVE-2020-9483	skywalking	Apache	HIGH	cve	Apache SkyWalking SQL 注入（CVE-2020-9483）	middleware/skywalking/CVE-2020-9483.md
+CVE-2020-9484	tomcat	Apache	HIGH	cve	Apache Tomcat Session 反序列化远程代码执行（CVE-2020-9484）	middleware/tomcat/CVE-2020-9484.md
+CVE-2020-9496	ofbiz	Apache	CRITICAL	cve	Apache OfBiz 反序列化命令执行漏洞（CVE-2020-9496）	middleware/ofbiz/CVE-2020-9496.md
+CVE-2021-1497	cisco	Cisco	CRITICAL	cve	Cisco HyperFlex HX 远程命令执行漏洞	network/cisco/CVE-2021-1497.md
+CVE-2021-21087	coldfusion	Adobe	MEDIUM	cve	Adobe ColdFusion XSS 漏洞（CVE-2021-21087）	middleware/coldfusion/CVE-2021-21087.md
+CVE-2021-2109	weblogic	Oracle	CRITICAL	cve	WebLogic LDAP 远程代码执行漏洞	middleware/weblogic/CVE-2021-2109.md
+CVE-2021-21234	spring-boot	Spring	HIGH	cve	Spring Boot Actuator Logview 目录遍历漏洞	middleware/spring-boot/CVE-2021-21234.md
+CVE-2021-21287	minio	MinIO	HIGH	cve	MinIO SSRF 漏洞 (CVE-2021-21287)	middleware/minio/CVE-2021-21287.md
+CVE-2021-21311	adminer	Adminer	HIGH	cve	Adminer ElasticSearch/ClickHouse SSRF漏洞 (CVE-2021-21311)	web/adminer/CVE-2021-21311.md
+CVE-2021-21315	nodejs	Node.js	HIGH	cve	Node.js systeminformation 命令注入（CVE-2021-21315）	middleware/nodejs/CVE-2021-21315.md
+CVE-2021-21351	xstream	XStream	CRITICAL	cve	XStream 反序列化命令执行漏洞（CVE-2021-21351）	middleware/xstream/CVE-2021-21351.md
+CVE-2021-21972	vcenter	VMware	CRITICAL	cve	VMware vCenter Server 远程代码执行漏洞 (CVE-2021-21972)	middleware/vcenter/CVE-2021-21972.md
+CVE-2021-21973	vcenter	VMware	MEDIUM	cve	VMware vCenter Server SSRF 漏洞 (CVE-2021-21973)	middleware/vcenter/CVE-2021-21973.md
+CVE-2021-21975	vmware	VMware	HIGH	cve	VMware vRealize Operations Manager SSRF 漏洞	middleware/vmware/CVE-2021-21975.md
+CVE-2021-21978	vmware	VMware	CRITICAL	cve	VMware View Planner 未授权远程代码执行漏洞	middleware/vmware/CVE-2021-21978.md
+CVE-2021-22005	vcenter	VMware	CRITICAL	cve	VMware vCenter Server Analytics 任意文件上传 RCE (CVE-2021-22005)	middleware/vcenter/CVE-2021-22005.md
+CVE-2021-22205	gitlab	GitLab	CRITICAL	cve	GitLab 远程命令执行漏洞 (CVE-2021-22205)	middleware/gitlab/CVE-2021-22205.md
+CVE-2021-22214	gitlab	GitLab	HIGH	cve	GitLab CI Lint API 未授权 SSRF 漏洞	middleware/gitlab/CVE-2021-22214.md
+CVE-2021-22911	rocketchat	Rocket.Chat	HIGH	cve	Rocket Chat 前台 NoSQL 盲注漏洞（CVE-2021-22911）	middleware/rocketchat/CVE-2021-22911.md
+CVE-2021-22986	f5-bigip	F5 Networks	CRITICAL	cve	F5 BIG-IP iControl REST 未授权远程代码执行漏洞	middleware/f5-bigip/CVE-2021-22986.md
+CVE-2021-23017	nginx	Nginx	HIGH	cve	Nginx DNS Resolver Off-by-One 堆溢出（CVE-2021-23017）	middleware/nginx/CVE-2021-23017.md
+CVE-2021-2394	weblogic	Oracle	CRITICAL	cve	WebLogic 二次反序列化漏洞	middleware/weblogic/CVE-2021-2394.md
+CVE-2021-25281	saltstack	SaltStack	CRITICAL	cve	SaltStack salt-api 未授权远程代码执行漏洞	middleware/saltstack/CVE-2021-25281.md
+CVE-2021-25646	apache-druid	Apache	CRITICAL	cve	Apache Druid 任意JavaScript代码执行漏洞 (CVE-2021-25646)	web/apache-druid/CVE-2021-25646.md
+CVE-2021-26084	confluence	Atlassian	CRITICAL	cve	Atlassian Confluence OGNL表达式注入漏洞 (CVE-2021-26084)	middleware/confluence/CVE-2021-26084.md
+CVE-2021-26120	cmsms	CMS Made Simple	CRITICAL	cve	CMS Made Simple Smarty SSTI代码执行漏洞 (CVE-2021-26120)	web/cmsms/CVE-2021-26120.md
+CVE-2021-26295	ofbiz	Apache	CRITICAL	cve	Apache OFBiz RMI 反序列化远程代码执行漏洞	middleware/ofbiz/CVE-2021-26295.md
+CVE-2021-26855	exchange	Microsoft	CRITICAL	cve	Microsoft Exchange ProxyLogon SSRF 漏洞	middleware/exchange/CVE-2021-26855.md
+CVE-2021-27065	exchange	Microsoft	CRITICAL	cve	Microsoft Exchange ProxyLogon 任意文件写入 RCE	middleware/exchange/CVE-2021-27065.md
+CVE-2021-27905	solr	Apache	HIGH	cve	Apache Solr Replication Handler SSRF 漏洞	middleware/solr/CVE-2021-27905.md
+CVE-2021-28073	ntopng	ntopng	HIGH	cve	ntopng权限绕过漏洞（CVE-2021-28073）	network/ntopng/CVE-2021-28073.md
+CVE-2021-28164	jetty	Eclipse	MEDIUM	cve	Jetty %2e 路径穿越敏感信息泄露漏洞 (CVE-2021-28164)	middleware/jetty/CVE-2021-28164.md
+CVE-2021-28169	jetty	Eclipse	MEDIUM	cve	Jetty ConcatServlet/WelcomeFilter 多重解码敏感信息泄露 (CVE-2021-28169)	middleware/jetty/CVE-2021-28169.md
+CVE-2021-29200	ofbiz	Apache	CRITICAL	cve	Apache OFBiz RMI 反序列化绕过远程代码执行漏洞	middleware/ofbiz/CVE-2021-29200.md
+CVE-2021-29441	nacos	Alibaba	CRITICAL	cve	Nacos - User-Agent Authentication Bypass	middleware/nacos/CVE-2021-29441.md
+CVE-2021-29442	nacos	Alibaba	HIGH	cve	Nacos - Derby SQL Unauthenticated Access	middleware/nacos/CVE-2021-29442.md
+CVE-2021-29505	xstream	XStream	CRITICAL	cve	XStream 反序列化命令执行漏洞（CVE-2021-29505）	middleware/xstream/CVE-2021-29505.md
+CVE-2021-30128	ofbiz	Apache	CRITICAL	cve	Apache OFBiz 反序列化远程代码执行漏洞	middleware/ofbiz/CVE-2021-30128.md
+CVE-2021-3019	lanproxy	ffay	HIGH	cve	Lanproxy 目录遍历任意文件读取（CVE-2021-3019）	web/lanproxy/CVE-2021-3019.md
+CVE-2021-3129	laravel	Laravel	CRITICAL	cve	Laravel Ignition 代码执行漏洞 (CVE-2021-3129)	middleware/laravel/CVE-2021-3129.md
+CVE-2021-31607	saltstack	SaltStack	MEDIUM	cve	SaltStack Minion Snapper 命令注入漏洞	middleware/saltstack/CVE-2021-31607.md
+CVE-2021-31760	webmin	Webmin	HIGH	cve	Webmin CSRF 到远程代码执行（CVE-2021-31760）	web/webmin/CVE-2021-31760.md
+CVE-2021-34371	neo4j	Neo4j	CRITICAL	cve	Neo4j Shell Server 反序列化漏洞（CVE-2021-34371）	middleware/neo4j/CVE-2021-34371.md
+CVE-2021-34429	jetty	Eclipse	MEDIUM	cve	Jetty %2e 路径穿越绕过敏感信息泄露漏洞 (CVE-2021-34429)	middleware/jetty/CVE-2021-34429.md
+CVE-2021-35042	django	Django	HIGH	cve	Django QuerySet.order_by() SQL注入漏洞 (CVE-2021-35042)	middleware/django/CVE-2021-35042.md
+CVE-2021-35464	openam	ForgeRock	CRITICAL	cve	ForgeRock OpenAM Java 反序列化远程代码执行（CVE-2021-35464）	middleware/openam/CVE-2021-35464.md
+CVE-2021-36260	hikvision	Hikvision	CRITICAL	cve	海康威视摄像头命令注入漏洞	network/hikvision/CVE-2021-36260.md
+CVE-2021-36749	apache-druid	Apache	HIGH	cve	Apache Druid LoadData HTTP InputSource 任意文件读取漏洞	web/apache-druid/CVE-2021-36749.md
+CVE-2021-39226	grafana	Grafana Labs	CRITICAL	cve	Grafana Snapshot 未授权访问/删除漏洞 (CVE-2021-39226)	middleware/grafana/CVE-2021-39226.md
+CVE-2021-4034	polkit	Red Hat	CRITICAL	cve	Polkit `pkexec` 权限提升漏洞（CVE-2021-4034）	middleware/polkit/CVE-2021-4034.md
+CVE-2021-40438	httpd	Apache	HIGH	cve	Apache HTTP Server mod_proxy SSRF漏洞 (CVE-2021-40438)	middleware/httpd/CVE-2021-40438.md
+CVE-2021-40822	geoserver	OSGeo	HIGH	cve	GeoServer 未授权SSRF漏洞 (CVE-2021-40822)	middleware/geoserver/CVE-2021-40822.md
+CVE-2021-41174	grafana	Grafana Labs	MEDIUM	cve	Grafana AngularJS 表达式注入 XSS 漏洞（CVE-2021-41174）	middleware/grafana/CVE-2021-41174.md
+CVE-2021-41277	metabase	Metabase	MEDIUM	cve	Metabase 任意文件读取漏洞 (CVE-2021-41277)	web/metabase/CVE-2021-41277.md
+CVE-2021-41773	httpd	Apache	MEDIUM	cve	Apache HTTP Server 2.4.49 路径穿越漏洞 (CVE-2021-41773)	middleware/httpd/CVE-2021-41773.md
+CVE-2021-42013	httpd	Apache	CRITICAL	cve	Apache HTTP Server 2.4.50 路径穿越漏洞 (CVE-2021-42013)	middleware/httpd/CVE-2021-42013.md
+CVE-2021-42192	konga	pantsel	HIGH	cve	Konga - 普通用户权限提升至管理员	middleware/konga/CVE-2021-42192.md
+CVE-2021-42342	goahead	GoAhead	CRITICAL	cve	GoAhead 环境变量注入RCE漏洞 (CVE-2021-42342)	middleware/goahead/CVE-2021-42342.md
+CVE-2021-42392	h2database	H2 Database	CRITICAL	cve	H2 Database Web Console未授权JNDI注入RCE漏洞 (CVE-2021-42392)	middleware/h2database/CVE-2021-42392.md
+CVE-2021-43008	adminer	Adminer	HIGH	cve	Adminer 远程文件读取漏洞 (CVE-2021-43008)	web/adminer/CVE-2021-43008.md
+CVE-2021-43798	grafana	Grafana Labs	MEDIUM	cve	Grafana 8.x 插件模块目录穿越漏洞 (CVE-2021-43798)	middleware/grafana/CVE-2021-43798.md
+CVE-2021-44228	log4j	Apache	CRITICAL	cve	Apache Log4j2 RCE (Log4Shell)	middleware/log4j/CVE-2021-44228.md
+CVE-2021-45232	apisix	Apache	CRITICAL	cve	Apache APISIX Dashboard API权限绕过导致RCE (CVE-2021-45232)	middleware/apisix/CVE-2021-45232.md
+CVE-2021-45788	metersphere	MeterSphere	HIGH	cve	MeterSphere v1.15.4 认证用户SQL注入漏洞（CVE-2021-45788）	middleware/metersphere/CVE-2021-45788.md
+CVE-2022-0543	redis	Redis	CRITICAL	cve	Redis Lua沙盒绕过命令执行（CVE-2022-0543）	middleware/redis/CVE-2022-0543.md
+CVE-2022-0778	openssl	OpenSSL	MEDIUM	cve	OpenSSL无限循环DOS漏洞（CVE-2022-0778）	middleware/openssl/CVE-2022-0778.md
+CVE-2022-1119	wordpress	WordPress	HIGH	cve	WordPress Simple File List 插件任意文件读取漏洞	web/wordpress/CVE-2022-1119.md
+CVE-2022-1388	f5-bigip	F5 Networks	CRITICAL	cve	F5 BIG-IP iControl REST 认证绕过远程代码执行漏洞	middleware/f5-bigip/CVE-2022-1388.md
+CVE-2022-21371	weblogic	Oracle	HIGH	cve	WebLogic 本地文件包含漏洞	middleware/weblogic/CVE-2022-21371.md
+CVE-2022-22947	spring	VMware/Spring	CRITICAL	cve	Spring Cloud Gateway Actuator SpEL 代码注入远程代码执行漏洞 CVE-2022-22947	web/spring/CVE-2022-22947.md
+CVE-2022-22954	vmware	VMware	CRITICAL	cve	VMware Workspace ONE Access SSTI 远程代码执行漏洞	middleware/vmware/CVE-2022-22954.md
+CVE-2022-22963	spring	Spring	CRITICAL	cve	Spring Cloud Function SpEL表达式命令注入（CVE-2022-22963）	middleware/spring/CVE-2022-22963.md
+CVE-2022-22965	spring	Spring	CRITICAL	cve	Spring4Shell — Spring Framework ClassLoader RCE (CVE-2022-22965)	middleware/spring/CVE-2022-22965.md
+CVE-2022-22978	spring	Spring	HIGH	cve	Spring Security RegexRequestMatcher 认证绕过漏洞（CVE-2022-22978）	middleware/spring/CVE-2022-22978.md
+CVE-2022-23131	zabbix	Zabbix	CRITICAL	cve	Zabbix SAML SSO 认证绕过漏洞	middleware/zabbix/CVE-2022-23131.md
+CVE-2022-23221	h2database	H2 Database	CRITICAL	cve	H2 Database Web Console JDBC攻击RCE漏洞 (CVE-2022-23221)	middleware/h2database/CVE-2022-23221.md
+CVE-2022-24706	couchdb	Apache	CRITICAL	cve	CouchDB Erlang分布式协议代码执行漏洞 (CVE-2022-24706)	middleware/couchdb/CVE-2022-24706.md
+CVE-2022-24816	geoserver	OSGeo	CRITICAL	cve	GeoServer JAI-EXT Jiffle代码注入RCE漏洞 (CVE-2022-24816)	middleware/geoserver/CVE-2022-24816.md
+CVE-2022-25845	fastjson	Alibaba	HIGH	cve	Fastjson <1.2.83 反序列化漏洞	middleware/fastjson/CVE-2022-25845.md
+CVE-2022-26134	confluence	Atlassian	CRITICAL	cve	Atlassian Confluence OGNL远程代码执行漏洞 (CVE-2022-26134)	middleware/confluence/CVE-2022-26134.md
+CVE-2022-26135	jira	Atlassian	HIGH	cve	Atlassian Jira Mobile Plugin SSRF 漏洞 (CVE-2022-26135)	middleware/jira/CVE-2022-26135.md
+CVE-2022-29165	argocd	Argoproj	HIGH	cve	ArgoCD - SSO认证绕过	middleware/argocd/CVE-2022-29165.md
+CVE-2022-29464	wso2	WSO2	CRITICAL	cve	WSO2 任意文件上传远程代码执行漏洞	middleware/wso2/CVE-2022-29464.md
+CVE-2022-31137	roxy-wi	Roxy-WI	CRITICAL	cve	Roxy-WI options.py 远程命令执行漏洞	middleware/roxy-wi/CVE-2022-31137.md
+CVE-2022-32275	grafana	Grafana Labs	HIGH	cve	Grafana Snapshot 文件读取漏洞 (CVE-2022-32275)	middleware/grafana/CVE-2022-32275.md
+CVE-2022-33891	spark	Apache	CRITICAL	cve	Apache Spark doAs 远程命令执行漏洞 (CVE-2022-33891)	middleware/spark/CVE-2022-33891.md
+CVE-2022-34265	django	Django	HIGH	cve	Django Trunc/Extract SQL注入漏洞 (CVE-2022-34265)	middleware/django/CVE-2022-34265.md
+CVE-2022-35914	glpi	GLPI Project	CRITICAL	cve	GLPI htmLawed 远程命令执行漏洞	web/glpi/CVE-2022-35914.md
+CVE-2022-40684	fortinet	Fortinet	CRITICAL	cve	Fortinet FortiOS 认证绕过远程命令执行漏洞	network/fortinet/CVE-2022-40684.md
+CVE-2022-40734	laravel	UniSharp	HIGH	cve	Laravel Filemanager 任意文件读取漏洞 (CVE-2022-40734)	middleware/laravel/CVE-2022-40734.md
+CVE-2022-41678	activemq	Apache	HIGH	cve	Apache ActiveMQ Jolokia 后台远程代码执行漏洞 (CVE-2022-41678)	middleware/activemq/CVE-2022-41678.md
+CVE-2022-4223	pgadmin	pgAdmin	CRITICAL	cve	pgAdmin <= 6.16 无授权远程命令执行漏洞（CVE-2022-4223）	middleware/pgadmin/CVE-2022-4223.md
+CVE-2022-43183	xxl-job	XXL-JOB	HIGH	cve	XXL-JOB SSRF 漏洞泄露 accessToken 导致 RCE (CVE-2022-43183)	web/xxl-job/CVE-2022-43183.md
+CVE-2022-44268	imagemagick	ImageMagick	MEDIUM	cve	ImageMagick 任意文件读取漏洞 (CVE-2022-44268)	middleware/imagemagick/CVE-2022-44268.md
+CVE-2022-46169	cacti	Cacti	CRITICAL	cve	Cacti remote_agent.php 命令注入漏洞 (CVE-2022-46169)	web/cacti/CVE-2022-46169.md
+CVE-2022-46463	harbor	VMware/Harbor	HIGH	cve	Harbor - 未授权API访问与私有镜像泄露	middleware/harbor/CVE-2022-46463.md
+CVE-2023-1454	jimureport	JeecgBoot	HIGH	cve	JeecgBoot 积木报表 qurestSql 接口 apiSelectId 参数 SQL 注入漏洞 CVE-2023-1454	middleware/jimureport/CVE-2023-1454.md
+CVE-2023-21839	weblogic	Oracle	CRITICAL	cve	WebLogic 未授权远程代码执行漏洞（CVE-2023-21839）	middleware/weblogic/CVE-2023-21839.md
+CVE-2023-22515	confluence	Atlassian	CRITICAL	cve	Atlassian Confluence 属性覆盖权限绕过漏洞 (CVE-2023-22515)	middleware/confluence/CVE-2023-22515.md
+CVE-2023-22527	confluence	Atlassian	CRITICAL	cve	Atlassian Confluence OGNL模板注入RCE漏洞 (CVE-2023-22527)	middleware/confluence/CVE-2023-22527.md
+CVE-2023-23752	joomla	Joomla	HIGH	cve	Joomla 权限绕过漏洞 (CVE-2023-23752)	web/joomla/CVE-2023-23752.md
+CVE-2023-25157	geoserver	OSGeo	HIGH	cve	GeoServer OGC Filter SQL注入漏洞 (CVE-2023-25157)	middleware/geoserver/CVE-2023-25157.md
+CVE-2023-25194	kafka	Apache	CRITICAL	cve	Apache Kafka Clients JNDI注入RCE漏洞 (CVE-2023-25194)	middleware/kafka/CVE-2023-25194.md
+CVE-2023-25826	opentsdb	OpenTSDB	CRITICAL	cve	OpenTSDB 命令注入漏洞（CVE-2023-25826）	middleware/opentsdb/CVE-2023-25826.md
+CVE-2023-26360	coldfusion	Adobe	CRITICAL	cve	Adobe ColdFusion 不安全反序列化漏洞 (CVE-2023-26360)	middleware/coldfusion/CVE-2023-26360.md
+CVE-2023-27524	superset	Apache	CRITICAL	cve	Apache Superset 硬编码JWT密钥导致认证绕过漏洞（CVE-2023-27524）	middleware/superset/CVE-2023-27524.md
+CVE-2023-28432	minio	MinIO	MEDIUM	cve	MinIO集群模式信息泄露漏洞（CVE-2023-28432）	middleware/minio/CVE-2023-28432.md
+CVE-2023-28434	minio	MinIO	HIGH	cve	MinIO PostPolicyBucket 元数据校验绕过导致越权对象写入（CVE-2023-28434）	middleware/minio/CVE-2023-28434.md
+CVE-2023-2901	nfine	NFine	MEDIUM	cve	NFine快速开发平台 User/GetGridJson 未授权访问漏洞（CVE-2023-2901）	web/nfine/CVE-2023-2901.md
+CVE-2023-2902	nfine	NFine	MEDIUM	cve	NFine快速开发平台 Organize/GetTreeGridJson 未授权访问漏洞（CVE-2023-2902）	web/nfine/CVE-2023-2902.md
+CVE-2023-2903	nfine	NFine	MEDIUM	cve	NFine快速开发平台 Role/GetGridJson 未授权访问漏洞（CVE-2023-2903）	web/nfine/CVE-2023-2903.md
+CVE-2023-29300	coldfusion	Adobe	CRITICAL	cve	Adobe ColdFusion XML反序列化命令执行漏洞 (CVE-2023-29300)	middleware/coldfusion/CVE-2023-29300.md
+CVE-2023-32315	openfire	Ignite Realtime	HIGH	cve	Openfire管理后台认证绕过漏洞（CVE-2023-32315）	middleware/openfire/CVE-2023-32315.md
+CVE-2023-33246	rocketmq	Apache	CRITICAL	cve	Apache RocketMQ Broker 远程命令执行漏洞（CVE-2023-33246）	middleware/rocketmq/CVE-2023-33246.md
+CVE-2023-34050	spring	Broadcom/Pivotal	CRITICAL	cve	Spring AMQP 反序列化远程代码执行（CVE-2023-34050）	middleware/spring/CVE-2023-34050.md
+CVE-2023-37582	rocketmq	Apache	CRITICAL	cve	Apache RocketMQ NameServer 任意文件写入漏洞（CVE-2023-37582）	middleware/rocketmq/CVE-2023-37582.md
+CVE-2023-37941	superset	Apache	CRITICAL	cve	Apache Superset Python Pickle 反序列化导致远程代码执行（CVE-2023-37941）	middleware/superset/CVE-2023-37941.md
+CVE-2023-38633	librsvg	GNOME	MEDIUM	cve	librsvg XInclude 文件包含漏洞 (CVE-2023-38633)	middleware/librsvg/CVE-2023-38633.md
+CVE-2023-38646	metabase	Metabase	CRITICAL	cve	Metabase 未授权JDBC远程代码执行漏洞 (CVE-2023-38646)	web/metabase/CVE-2023-38646.md
+CVE-2023-39361	cacti	Cacti	CRITICAL	cve	Cacti graph_view.php SQL注入导致RCE漏洞 (CVE-2023-39361)	web/cacti/CVE-2023-39361.md
+CVE-2023-41892	craftcms	CraftCMS	CRITICAL	cve	CraftCMS ConditionsController 远程代码执行漏洞 (CVE-2023-41892)	web/craftcms/CVE-2023-41892.md
+CVE-2023-42793	teamcity	JetBrains	CRITICAL	cve	JetBrains TeamCity 认证绕过导致远程命令执行漏洞（CVE-2023-42793）	middleware/teamcity/CVE-2023-42793.md
+CVE-2023-42820	jumpserver	Jumpserver	HIGH	cve	Jumpserver 随机数种子泄露导致账户劫持漏洞 (CVE-2023-42820)	middleware/jumpserver/CVE-2023-42820.md
+CVE-2023-4450	jimureport	JeecgBoot	CRITICAL	cve	JeecgBoot JimuReport FreeMarker SSTI命令执行漏洞 (CVE-2023-4450)	middleware/jimureport/CVE-2023-4450.md
+CVE-2023-46604	activemq	Apache	CRITICAL	cve	Apache ActiveMQ OpenWire 协议反序列化命令执行漏洞 (CVE-2023-46604)	middleware/activemq/CVE-2023-46604.md
+CVE-2023-49070	ofbiz	Apache	CRITICAL	cve	Apache OfBiz 反序列化命令执行漏洞（CVE-2023-49070）	middleware/ofbiz/CVE-2023-49070.md
+CVE-2023-49103	owncloud	ownCloud	HIGH	cve	ownCloud graphapi信息泄露漏洞（CVE-2023-49103）	middleware/owncloud/CVE-2023-49103.md
+CVE-2023-4966	citrix	Citrix	CRITICAL	cve	Citrix NetScaler ADC/Gateway 信息泄露漏洞（Citrix Bleed）	network/citrix/CVE-2023-4966.md
+CVE-2023-5002	pgadmin	pgAdmin	CRITICAL	cve	pgAdmin <= 7.6 后台远程命令执行漏洞（CVE-2023-5002）	middleware/pgadmin/CVE-2023-5002.md
+CVE-2023-51449	gradio	Gradio	MEDIUM	cve	Gradio 目录穿越任意文件读取漏洞 (CVE-2023-51449)	middleware/gradio/CVE-2023-51449.md
+CVE-2023-51467	ofbiz	Apache	CRITICAL	cve	Apache OFBiz 鉴权绕过导致命令执行（CVE-2023-51467）	middleware/ofbiz/CVE-2023-51467.md
+CVE-2024-1561	gradio	Gradio	MEDIUM	cve	Gradio component_server 任意文件读取漏洞 (CVE-2024-1561)	middleware/gradio/CVE-2024-1561.md
+CVE-2024-23334	python	aiohttp	MEDIUM	cve	aiohttp 目录遍历漏洞（CVE-2024-23334）	middleware/python/CVE-2024-23334.md
+CVE-2024-23897	jenkins	Jenkins	CRITICAL	cve	Jenkins - CLI任意文件读取	middleware/jenkins/CVE-2024-23897.md
+CVE-2024-23898	jenkins	Jenkins	HIGH	cve	Jenkins - WebSocket CLI跨站劫持(CSWSH)	middleware/jenkins/CVE-2024-23898.md
+CVE-2024-27198	teamcity	JetBrains	HIGH	cve	JetBrains TeamCity 认证绕过漏洞（CVE-2024-27198）	middleware/teamcity/CVE-2024-27198.md
+CVE-2024-27348	hugegraph	Apache	CRITICAL	cve	Apache HugeGraph Gremlin API远程代码执行漏洞 (CVE-2024-27348)	middleware/hugegraph/CVE-2024-27348.md
+CVE-2024-28752	apache-cxf	Apache	HIGH	cve	Apache CXF Aegis DataBinding SSRF漏洞 (CVE-2024-28752)	web/apache-cxf/CVE-2024-28752.md
+CVE-2024-29296	portainer	Portainer	MEDIUM	cve	Portainer - 基于响应时间差的用户枚举	middleware/portainer/CVE-2024-29296.md
+CVE-2024-2961	php	PHP/GNU	HIGH	cve	PHP利用GNU C Iconv将文件读取变成RCE（CVE-2024-2961）	middleware/php/CVE-2024-2961.md
+CVE-2024-31989	argocd	Argoproj	CRITICAL	cve	ArgoCD - Redis未授权缓存投毒导致K8s集群接管	middleware/argocd/CVE-2024-31989.md
+CVE-2024-36104	ofbiz	Apache	CRITICAL	cve	Apache OFBiz 目录遍历致代码执行漏洞 (CVE-2024-36104)	middleware/ofbiz/CVE-2024-36104.md
+CVE-2024-36401	geoserver	OSGeo	CRITICAL	cve	GeoServer 属性名表达式RCE漏洞 (CVE-2024-36401)	middleware/geoserver/CVE-2024-36401.md
+CVE-2024-38819	spring	VMware/Pivotal	HIGH	cve	Spring Framework WebMvc.fn/WebFlux.fn 目录遍历漏洞 (CVE-2024-38819)	middleware/spring/CVE-2024-38819.md
+CVE-2024-38856	ofbiz	Apache	CRITICAL	cve	Apache OFBiz 身份验证绕过导致远程代码执行 (CVE-2024-38856)	middleware/ofbiz/CVE-2024-38856.md
+CVE-2024-39719	ollama	Ollama	HIGH	cve	Ollama api/create 文件存在性泄露漏洞	ai/ollama/CVE-2024-39719.md
+CVE-2024-39722	ollama	Ollama	HIGH	cve	Ollama api/push 路径遍历信息泄露漏洞	ai/ollama/CVE-2024-39722.md
+CVE-2024-39907	1panel	FIT2CLOUD	HIGH	cve	1Panel - 后台 orderBy SQL 注入任意文件写入	web/1panel/CVE-2024-39907.md
+CVE-2024-39911	1panel	FIT2CLOUD	CRITICAL	cve	1Panel - 前台 User-Agent SQL 注入写 Webshell	web/1panel/CVE-2024-39911.md
+CVE-2024-42323	hertzbeat	Apache	CRITICAL	cve	Apache HertzBeat SnakeYaml反序列化RCE漏洞 (CVE-2024-42323)	middleware/hertzbeat/CVE-2024-42323.md
+CVE-2024-43441	hugegraph	Apache	CRITICAL	cve	Apache HugeGraph JWT Token硬编码权限绕过漏洞 (CVE-2024-43441)	middleware/hugegraph/CVE-2024-43441.md
+CVE-2024-4367	pdfjs	Mozilla	HIGH	cve	PDF.js 任意JavaScript代码执行（CVE-2024-4367）	middleware/pdfjs/CVE-2024-4367.md
+CVE-2024-44893	jimureport	JeecgBoot	CRITICAL	cve	JimuReport dict/list 权限提升漏洞 (CVE-2024-44893)	middleware/jimureport/CVE-2024-44893.md
+CVE-2024-45195	ofbiz	Apache	CRITICAL	cve	Apache OFBiz 身份验证绕过导致远程代码执行（CVE-2024-45195）	middleware/ofbiz/CVE-2024-45195.md
+CVE-2024-45216	solr	Apache	CRITICAL	cve	Apache Solr 认证绕过漏洞	middleware/solr/CVE-2024-45216.md
+CVE-2024-45436	ollama	Ollama	CRITICAL	cve	Ollama extractFromZipFile 目录穿越远程代码执行漏洞	ai/ollama/CVE-2024-45436.md
+CVE-2024-45507	ofbiz	Apache	CRITICAL	cve	Apache OFBiz SSRF 和远程代码执行漏洞（CVE-2024-45507）	middleware/ofbiz/CVE-2024-45507.md
+CVE-2024-4577	php	PHP Group	CRITICAL	cve	PHP CGI Windows 平台远程代码执行漏洞 (CVE-2024-4577)	middleware/php/CVE-2024-4577.md
+CVE-2024-47176	cups-browsed	OpenPrinting	CRITICAL	cve	CUPS cups-browsed 链式漏洞：未授权远程命令执行（CVE-2024-47176 + CVE-2024-47175 + CVE-2024-47076）	web/cups-browsed/CVE-2024-47176.md
+CVE-2024-48307	jeecgboot	JeecgBoot（北京国炬信息技术有限公司）	CRITICAL	cve	JeecgBoot onlDragDatasetHead getTotalData 未授权 SQL 注入漏洞（CVE-2024-48307）	web/jeecgboot/CVE-2024-48307.md
+CVE-2024-4956	nexus	Sonatype	HIGH	cve	Nexus Repository Manager 3 未授权目录穿越漏洞（CVE-2024-4956）	middleware/nexus/CVE-2024-4956.md
+CVE-2024-56145	craftcms	CraftCMS	CRITICAL	cve	CraftCMS register_argc_argv 远程代码执行漏洞 (CVE-2024-56145)	web/craftcms/CVE-2024-56145.md
+CVE-2024-9264	grafana	Grafana Labs	CRITICAL	cve	Grafana SQL Expressions 远程代码执行漏洞 (CVE-2024-9264)	middleware/grafana/CVE-2024-9264.md
+CVE-2025-1087	kong-insomnia	Kong Inc	CRITICAL	cve	Kong Insomnia - Nunjucks 模板注入 RCE	middleware/kong-insomnia/CVE-2025-1087.md
+CVE-2025-13780	pgadmin	pgAdmin	CRITICAL	cve	pgAdmin4 <= 9.10 后台Restore工具命令注入漏洞（CVE-2025-13780）	middleware/pgadmin/CVE-2025-13780.md
+CVE-2025-1974	ingress-nginx	Kubernetes	CRITICAL	cve	Kubernetes Ingress-NGINX Admission Controller 未授权 RCE (IngressNightmare)	middleware/ingress-nginx/CVE-2025-1974.md
+CVE-2025-24367	cacti	Cacti	HIGH	cve	Cacti RRDTool参数注入导致RCE漏洞 (CVE-2025-24367)	web/cacti/CVE-2025-24367.md
+CVE-2025-24813	tomcat	Apache	CRITICAL	cve	Tomcat 远程代码执行漏洞（CVE-2025-24813）	middleware/tomcat/CVE-2025-24813.md
+CVE-2025-25295	label-studio	HumanSignal	HIGH	cve	Label Studio SDK 路径遍历任意文件读取漏洞	ai/label-studio/CVE-2025-25295.md
+CVE-2025-2945	pgadmin	pgAdmin	CRITICAL	cve	pgAdmin4 <= 9.1 后台远程代码执行漏洞 (CVE-2025-2945)	middleware/pgadmin/CVE-2025-2945.md
+CVE-2025-29927	next.js	Vercel	CRITICAL	cve	Next.js 中间件鉴权绕过漏洞 (CVE-2025-29927)	middleware/next.js/CVE-2025-29927.md
+CVE-2025-30208	vite	Vite	MEDIUM	cve	Vite开发服务器任意文件读取漏洞绕过（CVE-2025-30208）	middleware/vite/CVE-2025-30208.md
+CVE-2025-32432	craftcms	CraftCMS	CRITICAL	cve	CraftCMS Yii类注入远程代码执行漏洞 (CVE-2025-32432)	web/craftcms/CVE-2025-32432.md
+CVE-2025-32433	erlang-otp	Ericsson	CRITICAL	cve	Erlang/OTP SSH 未授权远程代码执行漏洞	middleware/erlang-otp/CVE-2025-32433.md
+CVE-2025-3248	langflow	Langflow	CRITICAL	cve	Langflow validate/code API 未授权RCE漏洞 (CVE-2025-3248)	ai/langflow/CVE-2025-3248.md
+CVE-2025-4123	grafana	Grafana Labs	HIGH	cve	Grafana /public 路径穿越+开放重定向 SSRF/XSS（CVE-2025-4123）	middleware/grafana/CVE-2025-4123.md
+CVE-2025-54068	livewire	Livewire	CRITICAL	cve	Livewire 组件属性水合RCE漏洞 (CVE-2025-54068)	middleware/livewire/CVE-2025-54068.md
+CVE-2025-54424	1panel	FIT2CLOUD	CRITICAL	cve	1Panel - 客户端证书绕过 WebSocket 终端 RCE	web/1panel/CVE-2025-54424.md
+CVE-2025-55182	react	React	CRITICAL	cve	React Server Components Flight 协议反序列化代码执行（CVE-2025-55182）	middleware/react/CVE-2025-55182.md
+CVE-2025-56520	dify	LangGenius	MEDIUM	cve	Dify - SSRF via RemoteFileUploadApi	ai/dify/CVE-2025-56520.md
+CVE-2025-58360	geoserver	OSGeo	CRITICAL	cve	GeoServer WMS SLD_BODY XXE任意文件读取/SSRF漏洞 (CVE-2025-58360)	middleware/geoserver/CVE-2025-58360.md
+CVE-2025-67303	comfyui	ComfyUI	CRITICAL	cve	ComfyUI-Manager - 配置文件未授权读写导致RCE	ai/comfyui/CVE-2025-67303.md
+CVE-2025-68477	langflow	Langflow AI	HIGH	cve	Langflow API Request 组件服务端请求伪造漏洞	ai/langflow/CVE-2025-68477.md
+CVE-2025-68613	n8n	n8n	CRITICAL	cve	n8n表达式沙箱逃逸至RCE漏洞（CVE-2025-68613）	middleware/n8n/CVE-2025-68613.md
+CVE-2026-21858	n8n	n8n	CRITICAL	cve	n8n Content-Type混淆任意文件读取至RCE漏洞（CVE-2026-21858）	middleware/n8n/CVE-2026-21858.md
+CVE-2026-22777	comfyui	ComfyUI	HIGH	cve	ComfyUI-Manager - CRLF注入降级安全级别导致RCE	ai/comfyui/CVE-2026-22777.md
+CVE-2026-22812	opencode	Anomaly	CRITICAL	cve	OpenCode HTTP 服务未授权远程代码执行漏洞	ai/opencode/CVE-2026-22812.md
+CVE-2026-24061	inetutils	GNU	CRITICAL	cve	GNU InetUtils telnetd 参数注入认证绕过漏洞 (CVE-2026-24061)	middleware/inetutils/CVE-2026-24061.md
+CVE-2026-25887	chartbrew	Chartbrew	CRITICAL	cve	Chartbrew MongoDB查询远程代码执行漏洞 (CVE-2026-25887)	web/chartbrew/CVE-2026-25887.md
+CVE-2026-27944	nginx-ui	0xJacky	CRITICAL	cve	Nginx UI 未授权备份下载与密钥泄露 (CVE-2026-27944)	middleware/nginx-ui/CVE-2026-27944.md
+CVE-2026-27966	langflow	Langflow AI	CRITICAL	cve	Langflow CSV Agent 远程代码执行漏洞	ai/langflow/CVE-2026-27966.md
+CVE-2026-31816	budibase	Budibase	HIGH	cve	Budibase Webhook查询参数认证绕过漏洞 (CVE-2026-31816)	web/budibase/CVE-2026-31816.md
+CVE-2026-33032	nginx-ui	0xJacky	CRITICAL	cve	Nginx UI 未授权 MCP 配置接管 (CVE-2026-33032)	middleware/nginx-ui/CVE-2026-33032.md
+CVE-2026-4404	harbor	VMware/Harbor	CRITICAL	cve	Harbor - 硬编码默认管理员凭据	middleware/harbor/CVE-2026-4404.md
+CVE-2026-5616	jeecgboot	JeecgBoot（北京国炬信息技术有限公司）	HIGH	cve	JeecgBoot AI 聊天模块 /airag/chat/send 未授权工具调用漏洞（CVE-2026-5616）	web/jeecgboot/CVE-2026-5616.md
+CVE-2026-58377	jeecgboot	JeecgBoot（北京国炬信息技术有限公司）	HIGH	cve	JeecgBoot OpenAPI 凭证管理端点缺失授权漏洞（CVE-2026-58377）	web/jeecgboot/CVE-2026-58377.md
+DAHUA-SMART-PARK-UPLOAD	dahua	Dahua (大华)	CRITICAL		大华智慧园区综合管理平台 user_save.action 未授权用户创建及文件上传漏洞	network/dahua/DAHUA-SMART-PARK-UPLOAD.md
+DEDECMS-5.8-SHOWMSG-RCE	dedecms	DedeCMS	CRITICAL		DedeCMS 5.8.1 ShowMsg 模板注入远程命令执行漏洞	web/dedecms/DEDECMS-5.8-SHOWMSG-RCE.md
+DIFY-RSC-DESER-RCE	dify	LangGenius	CRITICAL		Dify 控制台 React Server Components 反序列化 RCE（CVE-2025-55182）	ai/dify/DIFY-RSC-DESER-RCE.md
+DIFY-SSRF-RCE	dify	LangGenius	CRITICAL		Dify SSRF + 沙箱逃逸远程代码执行漏洞	ai/dify/DIFY-SSRF-RCE.md
+DISCUZ-DOWNREMOTEIMG-SSRF	discuz	Discuz	HIGH		Discuz! X2/X3 前台 downremoteimg 远程图片下载 SSRF 漏洞	web/discuz/DISCUZ-DOWNREMOTEIMG-SSRF.md
+DISCUZ-WOOYUN-2010-080723	discuz	Discuz	CRITICAL		Discuz 7.x/6.x 全局变量防御绕过导致RCE漏洞	web/discuz/DISCUZ-WOOYUN-2010-080723.md
+DISCUZ-X3.4-ARBITRARY-FILE-DELETION	discuz	Discuz	MEDIUM		Discuz!X 任意文件删除漏洞	web/discuz/DISCUZ-X3.4-ARBITRARY-FILE-DELETION.md
+DNS-DNS-ZONE-TRANSFER	dns	BIND	MEDIUM		DNS 域传送漏洞	network/dns/DNS-DNS-ZONE-TRANSFER.md
+DOCKER-PRIVILEGED-ESCAPE	docker	Docker	CRITICAL		Docker 特权容器逃逸	middleware/docker/DOCKER-PRIVILEGED-ESCAPE.md
+DOCKER-PROCFS-ESCAPE	docker	Docker	HIGH		Docker 挂载宿主机 procfs 逃逸	middleware/docker/DOCKER-PROCFS-ESCAPE.md
+DOCKER-SOCKET-ESCAPE	docker	Docker	CRITICAL		Docker Socket 挂载逃逸	middleware/docker/DOCKER-SOCKET-ESCAPE.md
+DOCKER-UNAUTHORIZED-RCE	docker	Docker	CRITICAL		Docker Remote API 未授权访问导致RCE	middleware/docker/DOCKER-UNAUTHORIZED-RCE.md
+ECSHOP-SQLi-RCE	ecshop	ECShop	CRITICAL		ECShop 2.x/3.x SQL注入导致任意代码执行漏洞	web/ecshop/ECSHOP-SQLi-RCE.md
+EPOINT-INFO-LEAK	epoint-oa	新点软件	MEDIUM		新点OA ExcelExport 用户信息泄露漏洞	web/epoint-oa/EPOINT-INFO-LEAK.md
+ES-UNAUTH	elasticsearch	Elastic	HIGH		Elasticsearch 未授权访问漏洞	middleware/elasticsearch/ES-UNAUTH.md
+ESAFENET-DATAIMPORT-RCE	esafenet	亿赛通	CRITICAL		亿赛通电子文档安全管理系统 Solr dataimport 远程命令执行漏洞	web/esafenet/ESAFENET-DATAIMPORT-RCE.md
+EYOU-MONI-RCE	eyou	亿邮	CRITICAL		亿邮电子邮件系统 moni_detail.do 远程命令执行漏洞	web/eyou/EYOU-MONI-RCE.md
+FASTJSON-1.2.47-RCE	fastjson	Alibaba	CRITICAL		Fastjson 1.2.47 远程命令执行漏洞	middleware/fastjson/FASTJSON-1.2.47-RCE.md
+FINEREPORT-CHANNEL-RCE	finereport	帆软软件	CRITICAL		帆软FineReport channel 远程命令执行	web/finereport/FINEREPORT-CHANNEL-RCE.md
+FINEREPORT-DIRECTORY-TRAVERSAL	finereport	帆软软件	HIGH		帆软FineReport 目录遍历任意文件读取漏洞	web/finereport/FINEREPORT-DIRECTORY-TRAVERSAL.md
+FINEREPORT-RCE	finereport	帆软软件	CRITICAL		帆软FineReport V9 后台远程代码执行	web/finereport/FINEREPORT-RCE.md
+FINEREPORT-SSRF	finereport	帆软软件	HIGH		帆软FineReport SSRF 漏洞	web/finereport/FINEREPORT-SSRF.md
+FINEREPORT-V9-UPLOAD	finereport	帆软软件	CRITICAL		帆软FineReport V9 任意文件覆盖上传	web/finereport/FINEREPORT-V9-UPLOAD.md
+FLASK-SSTI	flask	Pallets	CRITICAL		Flask Jinja2 服务端模板注入漏洞 (SSTI)	middleware/flask/FLASK-SSTI.md
+FLOWISE-AUTH-BYPASS-RCE	flowise	FlowiseAI	CRITICAL		Flowise 认证绕过与远程代码执行漏洞	ai/flowise/FLOWISE-AUTH-BYPASS-RCE.md
+FUELCMS-1.4-RCE	fuelcms	Fuel CMS	CRITICAL		Fuel CMS 1.4.1 远程代码执行漏洞	web/fuelcms/FUELCMS-1.4-RCE.md
+Fastjson-RCE-1.2.24	fastjson	Alibaba	CRITICAL		Fastjson 1.2.24 反序列化 RCE	middleware/fastjson/Fastjson-RCE-1.2.24.md
+GITEA-1.4-RCE	gitea	Gitea	CRITICAL		Gitea 1.4.0 目录穿越命令执行漏洞	middleware/gitea/GITEA-1.4-RCE.md
+GOGS-LFS-OVERWRITE	gogs	gogs	CRITICAL		Gogs LFS 对象跨仓库覆写与符号链接 RCE	middleware/gogs/GOGS-LFS-OVERWRITE.md
+GRAFANA-ADMIN-SSRF	grafana	Grafana Labs	HIGH		Grafana 管理后台SSRF漏洞	middleware/grafana/GRAFANA-ADMIN-SSRF.md
+H3C-SECPATH-LOGIN	h3c	H3C	CRITICAL		H3C SecPath 堡垒机 任意用户登录漏洞	network/h3c/H3C-SECPATH-LOGIN.md
+H3C-SECPATH-RCE	h3c	H3C	CRITICAL		H3C SecPath 堡垒机 data_provider.php 远程命令执行漏洞	network/h3c/H3C-SECPATH-RCE.md
+HADOOP-UNAUTHORIZED-YARN	hadoop	Apache	CRITICAL		Hadoop YARN ResourceManager 未授权RCE漏洞	middleware/hadoop/HADOOP-UNAUTHORIZED-YARN.md
+HEXIN-UPLOAD-RCE	hexin	和信创天	CRITICAL		和信创天云桌面系统 upload_file.php 任意文件上传 RCE	web/hexin/HEXIN-UPLOAD-RCE.md
+HONGFAN-FILE-READ	hongfan-oa	红帆科技	HIGH		红帆OA ioffice ioFileExport.aspx 任意文件读取漏洞	web/hongfan-oa/HONGFAN-FILE-READ.md
+HTTPD-APACHE_PARSING_VULNERABILITY	httpd	Apache	CRITICAL		Apache HTTP Server 多后缀解析漏洞	middleware/httpd/HTTPD-APACHE_PARSING_VULNERABILITY.md
+HTTPD-MOD-STATUS	httpd	Apache	MEDIUM		Apache mod_status 信息泄露	middleware/httpd/HTTPD-MOD-STATUS.md
+HTTPD-SSI-RCE	httpd	Apache	CRITICAL		Apache HTTP Server SSI 远程命令执行漏洞	middleware/httpd/HTTPD-SSI-RCE.md
+HUATIAN-SQLI	huatian-oa	华天动力	HIGH		华天动力OA 8000 workFlowService SQL注入漏洞	web/huatian-oa/HUATIAN-SQLI.md
+HUIJIETONG-FILE-READ	huijietong	会捷通	HIGH		会捷通云视讯 fileDownload 任意文件读取漏洞	web/huijietong/HUIJIETONG-FILE-READ.md
+IIS-PARSING-VULNERABILITY	iis	Microsoft	HIGH		IIS 解析漏洞	middleware/iis/IIS-PARSING-VULNERABILITY.md
+IIS-SHORT-FILENAME	iis	Microsoft	MEDIUM		IIS 短文件名枚举漏洞	middleware/iis/IIS-SHORT-FILENAME.md
+IIS-WEBDAV-PUT	iis	Microsoft	CRITICAL		IIS WebDAV PUT+MOVE 文件上传漏洞	middleware/iis/IIS-WEBDAV-PUT.md
+IMO-MULTI-RCE	imo	imo	CRITICAL		imo 云办公室多接口远程命令执行漏洞	web/imo/IMO-MULTI-RCE.md
+JAVA-RMI-CODEBASE	java	Oracle	CRITICAL		Java RMI Codebase 远程代码执行漏洞	middleware/java/JAVA-RMI-CODEBASE.md
+JAVA-RMI-REGISTRY-BIND-DESERIALIZATION	java	Oracle	CRITICAL		Java RMI Registry 反序列化命令执行漏洞	middleware/java/JAVA-RMI-REGISTRY-BIND-DESERIALIZATION.md
+JAVA-RMI-REGISTRY-BIND-DESERIALIZATION-BYPASS	java	Oracle	CRITICAL		Java RMI Registry 反序列化绕过漏洞	middleware/java/JAVA-RMI-REGISTRY-BIND-DESERIALIZATION-BYPASS.md
+JBOSS-JMXCONSOLE-UNAUTH	jboss	Red Hat	CRITICAL		JBoss JMX Console 未授权访问 WAR 部署	middleware/jboss/JBOSS-JMXCONSOLE-UNAUTH.md
+JBOSS-JMXINVOKERSERVLET-DESERIALIZATION	jboss	Red Hat	CRITICAL		JBoss JMXInvokerServlet 反序列化RCE漏洞	middleware/jboss/JBOSS-JMXINVOKERSERVLET-DESERIALIZATION.md
+JDWP-RCE	java	Oracle	CRITICAL		JDWP 调试接口远程代码执行漏洞	middleware/java/JDWP-RCE.md
+JENKINS-SCRIPT-CONSOLE-RCE	jenkins	Jenkins	CRITICAL		Jenkins - Script Console Groovy RCE	middleware/jenkins/JENKINS-SCRIPT-CONSOLE-RCE.md
+JINHER-FILE-READ	jinher-oa	金和软件	HIGH		金和OA C6 download.asp 任意文件读取漏洞	web/jinher-oa/JINHER-FILE-READ.md
+JIXIAN-FILE-READ	jixian-oa	极限OA	HIGH		极限OA video_file.php 任意文件读取漏洞	web/jixian-oa/JIXIAN-FILE-READ.md
+JUMPSERVER-UNAUTH-RCE	jumpserver	JumpServer	CRITICAL		JumpServer 未授权接口远程命令执行漏洞	middleware/jumpserver/JUMPSERVER-UNAUTH-RCE.md
+JUPYTER-NOTEBOOK-RCE	jupyter	Jupyter	CRITICAL		Jupyter Notebook 未授权访问RCE漏洞	middleware/jupyter/JUPYTER-NOTEBOOK-RCE.md
+K8S-APISERVER-UNAUTH	kubernetes	CNCF	CRITICAL		Kubernetes API Server 未授权访问	middleware/kubernetes/K8S-APISERVER-UNAUTH.md
+K8S-ETCD-UNAUTH	kubernetes	CNCF	CRITICAL		Kubernetes etcd 未授权访问数据泄露	middleware/kubernetes/K8S-ETCD-UNAUTH.md
+K8S-KUBELET-UNAUTH	kubernetes	CNCF	CRITICAL		Kubernetes Kubelet 未授权访问RCE	middleware/kubernetes/K8S-KUBELET-UNAUTH.md
+KIBANA-RCE	kibana	Elastic	CRITICAL		Kibana 远程代码执行与SSRF漏洞	middleware/kibana/KIBANA-RCE.md
+KINGDEE-CLOUD-FILE-READ	kingdee	金蝶软件	HIGH		金蝶云星空 CommonFileServer 任意文件读取	web/kingdee/KINGDEE-CLOUD-FILE-READ.md
+KINGDEE-CLOUD-UPLOAD	kingdee	金蝶软件	CRITICAL		金蝶云星空 ScpSupRegHandler/ImpReportFile 任意文件上传	web/kingdee/KINGDEE-CLOUD-UPLOAD.md
+KINGDEE-EAS-DESER	kingdee	金蝶软件	CRITICAL		金蝶EAS 反序列化/文件上传 RCE	web/kingdee/KINGDEE-EAS-DESER.md
+KINGDEE-EAS-TRAVERSAL	kingdee	金蝶软件	HIGH		金蝶EAS Apusic server_file 目录遍历/uploadLogo 文件上传	web/kingdee/KINGDEE-EAS-TRAVERSAL.md
+KINGDEE-K3CLOUD-DESER	kingdee	金蝶软件	CRITICAL		金蝶 K3Cloud BinaryFormatter 反序列化 RCE	web/kingdee/KINGDEE-K3CLOUD-DESER.md
+KINGSOFT-V8-MULTI-RCE	kingsoft-v8	金山	CRITICAL		金山 V8/V9 终端安全系统 多接口远程命令执行及文件上传漏洞	web/kingsoft-v8/KINGSOFT-V8-MULTI-RCE.md
+KKFILEVIEW-4.3-ZIPSLIP-RCE	kkfileview	kkFileView	CRITICAL		kkFileView ZipSlip 远程命令执行漏洞	middleware/kkfileview/KKFILEVIEW-4.3-ZIPSLIP-RCE.md
+KONG-ADMIN-SSRF	kong	Kong Inc	CRITICAL		Kong - Admin API SSRF 代理攻击	middleware/kong/KONG-ADMIN-SSRF.md
+LAMBDA-PRINCIPAL-STAR	aws-lambda	Amazon	HIGH		Lambda 资源策略 Principal:* 未授权调用	cloud/aws-lambda/LAMBDA-PRINCIPAL-STAR.md
+LANDRAY-ADMIN-JNDI-RCE	landray-oa	深圳蓝凌	CRITICAL		蓝凌OA admin.do JNDI远程命令执行	web/landray-oa/LANDRAY-ADMIN-JNDI-RCE.md
+LANDRAY-EIS-UPLOAD	landray-oa	深圳蓝凌	CRITICAL		蓝凌EIS api.aspx 任意文件上传	web/landray-oa/LANDRAY-EIS-UPLOAD.md
+LANDRAY-OA-RCE	landray-oa	深圳蓝凌	CRITICAL		蓝凌OA custom.jsp SSRF/JNDI 远程代码执行	web/landray-oa/LANDRAY-OA-RCE.md
+LANDRAY-SEARCHMAIN-RCE	landray-oa	深圳蓝凌	CRITICAL		蓝凌OA sysSearchMain.do 远程命令执行	web/landray-oa/LANDRAY-SEARCHMAIN-RCE.md
+LANDRAY-TREEXML-RCE	landray-oa	深圳蓝凌	CRITICAL		蓝凌OA treexml.tmpl 远程命令执行（Tomcat回显）	web/landray-oa/LANDRAY-TREEXML-RCE.md
+LANGFLOW-UNAUTH-RCE	langflow	langflow-ai	CRITICAL		Langflow 未授权远程代码执行与任意文件写入	ai/langflow/LANGFLOW-UNAUTH-RCE.md
+LARAVEL-ENV-LEAK	laravel	Laravel	HIGH		Laravel .env 配置文件泄露漏洞	middleware/laravel/LARAVEL-ENV-LEAK.md
+LOCALAI-RCE	localai	LocalAI	CRITICAL		LocalAI 模型加载远程代码执行漏洞	ai/localai/LOCALAI-RCE.md
+MAGENTO-2.2-SQLI	magento	Magento	HIGH		Magento 2.2 SQL注入漏洞	middleware/magento/MAGENTO-2.2-SQLI.md
+METERSPHERE-PLUGIN-RCE	metersphere	MeterSphere	CRITICAL		MeterSphere 插件接口未授权访问及远程代码执行	middleware/metersphere/METERSPHERE-PLUGIN-RCE.md
+MOJARRA-JSF-VIEWSTATE-DESERIALIZATION	mojarra	Mojarra	CRITICAL		Mojarra JSF ViewState 反序列化漏洞	middleware/mojarra/MOJARRA-JSF-VIEWSTATE-DESERIALIZATION.md
+MSSQL-CLR-RCE	mssql	Microsoft	CRITICAL		MSSQL - CLR Assembly 远程代码执行	middleware/mssql/MSSQL-CLR-RCE.md
+MSSQL-FILE-RW	mssql	Microsoft	HIGH		MSSQL - 文件读写操作	middleware/mssql/MSSQL-FILE-RW.md
+MSSQL-NTLM-RELAY	mssql	Microsoft	HIGH		MSSQL - NTLM Hash 窃取（xp_dirtree）	middleware/mssql/MSSQL-NTLM-RELAY.md
+MSSQL-XPCMDSHELL-RCE	mssql	Microsoft	CRITICAL		MSSQL - xp_cmdshell/OLE Automation/Agent Job 命令执行	middleware/mssql/MSSQL-XPCMDSHELL-RCE.md
+MYSQL-UDF-RCE	mysql	Oracle	CRITICAL		MySQL - UDF 提权与文件操作	middleware/mysql/MYSQL-UDF-RCE.md
+N8N-AUTH-BYPASS-RCE	n8n	n8n.io	CRITICAL		n8n 认证绕过与代码执行漏洞	middleware/n8n/N8N-AUTH-BYPASS-RCE.md
+NACOS-AUTH-BYPASS	nacos	Alibaba	CRITICAL		Nacos 认证绕过漏洞	middleware/nacos/NACOS-AUTH-BYPASS.md
+NACOS-DESER-RCE	nacos	Alibaba	CRITICAL		Nacos Raft反序列化与Hessian2远程代码执行	middleware/nacos/NACOS-DESER-RCE.md
+NEWCAPEC-SSTI-RCE	newcapec	新开普	CRITICAL		新开普前置服务管理平台 service.action FreeMarker SSTI 远程命令执行漏洞	web/newcapec/NEWCAPEC-SSTI-RCE.md
+NGINX-ALIAS-TRAVERSAL	nginx	Nginx	HIGH		Nginx Alias 目录穿越漏洞	middleware/nginx/NGINX-ALIAS-TRAVERSAL.md
+NGINX-CRLF-INJECTION	nginx	Nginx	MEDIUM		Nginx CRLF 注入漏洞	middleware/nginx/NGINX-CRLF-INJECTION.md
+NGINX-INSECURE-CONFIGURATION	nginx	Nginx	MEDIUM		Nginx 配置错误导致漏洞	middleware/nginx/NGINX-INSECURE-CONFIGURATION.md
+NGINX-PARSING-VULNERABILITY	nginx	Nginx	CRITICAL		Nginx 解析漏洞	middleware/nginx/NGINX-PARSING-VULNERABILITY.md
+NOCOBASE-SANDBOX-RCE	nocobase	NocoBase	CRITICAL		NocoBase 工作流脚本 VM 沙箱逃逸 RCE	web/nocobase/NOCOBASE-SANDBOX-RCE.md
+NSFOCUS-SAS-LOGIN	nsfocus	NSFOCUS (绿盟)	CRITICAL		绿盟 SAS 堡垒机 任意用户登录漏洞	network/nsfocus/NSFOCUS-SAS-LOGIN.md
+NSFOCUS-SAS-RCE	nsfocus	NSFOCUS (绿盟)	CRITICAL		绿盟 SAS 堡垒机 Exec 远程命令执行漏洞	network/nsfocus/NSFOCUS-SAS-RCE.md
+OLLAMA-UNACC-RCE	ollama	Ollama	CRITICAL		Ollama API 未授权访问导致模型窃取与命令执行	ai/ollama/OLLAMA-UNACC-RCE.md
+OPENSNS-SHARE-RCE	opensns	OpenSNS	CRITICAL		OpenSNS ShareController 远程命令执行漏洞	web/opensns/OPENSNS-SHARE-RCE.md
+OPENWEBUI-SSRF	openwebui	Open WebUI	HIGH		Open WebUI 路径穿越与认证绕过漏洞	ai/openwebui/OPENWEBUI-SSRF.md
+PBOOTCMS-RCE	pbootcms	PbootCMS	CRITICAL		PbootCMS V3.1.2 正则绕过远程命令执行漏洞	web/pbootcms/PBOOTCMS-RCE.md
+PHP-8.1-BACKDOOR	php	PHP	CRITICAL		PHP 8.1.0-dev User-Agentt 后门导致远程代码执行漏洞	middleware/php/PHP-8.1-BACKDOOR.md
+PHP-FPM-FASTCGI-UNAUTHORIZED	php	PHP	CRITICAL		PHP-FPM FastCGI 未授权访问漏洞	middleware/php/PHP-FPM-FASTCGI-UNAUTHORIZED.md
+PHP-INCLUSION	php	PHP	CRITICAL		PHP文件包含漏洞（利用phpinfo）	middleware/php/PHP-INCLUSION.md
+PHP-XDEBUG-RCE	php	XDebug	HIGH		PHP XDebug远程调试导致代码执行漏洞	middleware/php/PHP-XDEBUG-RCE.md
+PHP-XXE	php	PHP	MEDIUM		PHP XML 外部实体注入漏洞（XXE）	middleware/php/PHP-XXE.md
+PHPCMS-9.6.0-WAP-SQLI	phpcms	PHPCMS	HIGH		PHPCMS 9.6.0 前台 WAP/Content 模块 SQL 注入漏洞	web/phpcms/PHPCMS-9.6.0-WAP-SQLI.md
+PHPMYADMIN-WOOYUN-2016-199433	phpmyadmin	phpMyAdmin	CRITICAL		phpmyadmin scripts/setup.php 反序列化漏洞（WooYun-2016-199433）	middleware/phpmyadmin/PHPMYADMIN-WOOYUN-2016-199433.md
+PIGCMS-UPLOAD	pigcms	PigCMS	CRITICAL		PigCMS action_flashUpload 任意文件上传漏洞	web/pigcms/PIGCMS-UPLOAD.md
+PORTAINER-DEFAULT-CREDS	portainer	Portainer	CRITICAL		Portainer - 默认凭据与弱口令	middleware/portainer/PORTAINER-DEFAULT-CREDS.md
+PORTAINER-DOCKER-API-RCE	portainer	Portainer	CRITICAL		Portainer - 认证后Docker API特权容器逃逸RCE	middleware/portainer/PORTAINER-DOCKER-API-RCE.md
+POSTGRES-FILE-RW	postgres	PostgreSQL	HIGH		PostgreSQL - 文件读写操作	middleware/postgres/POSTGRES-FILE-RW.md
+POSTGRES-NTLM-RELAY	postgres	PostgreSQL	HIGH		PostgreSQL - NTLM Hash 窃取（UNC路径）	middleware/postgres/POSTGRES-NTLM-RELAY.md
+POSTGRES-UDF-RCE	postgres	PostgreSQL	CRITICAL		PostgreSQL - UDF/PL扩展远程代码执行	middleware/postgres/POSTGRES-UDF-RCE.md
+PYDASH-CVE-2023-26145	pydash	dgilland	CRITICAL		PyDash 原型链污染命令注入漏洞 (CVE-2023-26145)	middleware/pydash/PYDASH-CVE-2023-26145.md
+PYTHON-PIL-CVE-2017-8291	python	Python Pillow	CRITICAL		Python PIL 远程命令执行漏洞（CVE-2017-8291/GhostButt）	middleware/python/PYTHON-PIL-CVE-2017-8291.md
+PYTHON-PIL-CVE-2018-16509	python	Python Pillow	CRITICAL		Python PIL/Pillow 远程命令执行漏洞 (CVE-2018-16509)	middleware/python/PYTHON-PIL-CVE-2018-16509.md
+PYTHON-UNPICKLE	python	Python	CRITICAL		Python Unpickle 反序列化远程代码执行漏洞	middleware/python/PYTHON-UNPICKLE.md
+QDRANT-UNACC	qdrant	Qdrant	HIGH		Qdrant 向量数据库未授权访问漏洞	ai/qdrant/QDRANT-UNACC.md
+QILAI-SQLI	qilai-oa	启莱OA	HIGH		启莱OA 多接口 SQL注入漏洞	web/qilai-oa/QILAI-SQLI.md
+QVD-2023-13065	nacos	Alibaba	CRITICAL		Nacos - JRaft Hessian Deserialization RCE	middleware/nacos/QVD-2023-13065.md
+QVD-2023-1655789	nacos	Alibaba	CRITICAL		Nacos - JWT Default Secret Key Authentication Bypass	middleware/nacos/QVD-2023-1655789.md
+QVD-2023-9629	apache-druid	Apache	CRITICAL		Apache Druid Kafka JNDI 注入远程代码执行漏洞	web/apache-druid/QVD-2023-9629.md
+QVD-2024-26473	nacos	Alibaba	CRITICAL		Nacos - Derby Race Condition RCE	middleware/nacos/QVD-2024-26473.md
+QVD-2026-14149	weaver-oa	泛微网络	CRITICAL		泛微 E-cology10（E10）未授权远程代码执行漏洞（QVD-2026-14149）	web/weaver-oa/QVD-2026-14149.md
+RABBITMQ-DEFAULT-CREDS	rabbitmq	Broadcom/Pivotal	CRITICAL		RabbitMQ - 默认凭据 guest/guest 未授权访问	middleware/rabbitmq/RABBITMQ-DEFAULT-CREDS.md
+RABBITMQ-ERLANG-COOKIE-RCE	rabbitmq	Broadcom/Pivotal	CRITICAL		RabbitMQ - Erlang Cookie 泄露远程代码执行	middleware/rabbitmq/RABBITMQ-ERLANG-COOKIE-RCE.md
+RABBITMQ-MGMT-API-UNAUTH	rabbitmq	Broadcom/Pivotal	HIGH		RabbitMQ - Management API 未授权访问	middleware/rabbitmq/RABBITMQ-MGMT-API-UNAUTH.md
+RABBITMQ-PROTOCOL-ATTACKS	rabbitmq	Broadcom/Pivotal	HIGH		RabbitMQ - MQTT匿名访问与Docker环境利用	middleware/rabbitmq/RABBITMQ-PROTOCOL-ATTACKS.md
+RAGFLOW-RCE-AND-ACCOUNT-TAKEOVER	ragflow	Infiniflow	CRITICAL		RAGFlow 远程代码执行与账户接管漏洞	ai/ragflow/RAGFLOW-RCE-AND-ACCOUNT-TAKEOVER.md
+REACT2SHELL-CVE-2025-55182	nextjs	Vercel	CRITICAL		Next.js React Flight 反序列化 RCE (React2Shell)	web/nextjs/REACT2SHELL-CVE-2025-55182.md
+REALFRIEND-AGENTBOARD-RCE	realfriend	瑞友天翼	CRITICAL		瑞友天翼应用虚拟化系统 AgentBoard.XGI SQL注入写 Webshell RCE	web/realfriend/REALFRIEND-AGENTBOARD-RCE.md
+REDIS-MASTER-SLAVE-RCE	redis	Redis	CRITICAL		Redis 主从复制远程代码执行漏洞	middleware/redis/REDIS-MASTER-SLAVE-RCE.md
+REDIS-UNAUTH-WRITE-RCE	redis	Redis	CRITICAL		Redis - 未授权写文件RCE（Webshell/SSH密钥/Crontab）	middleware/redis/REDIS-UNAUTH-WRITE-RCE.md
+RSYNC-COMMON	rsync	Rsync	CRITICAL		Rsync 未授权访问漏洞	middleware/rsync/RSYNC-COMMON.md
+RUIJIE-EG-FILE-READ	ruijie	Ruijie (锐捷)	HIGH		锐捷 EG 易网关 download.php 任意文件读取漏洞	network/ruijie/RUIJIE-EG-FILE-READ.md
+RUIJIE-EG-RCE	ruijie	Ruijie (锐捷)	CRITICAL		锐捷 EG 易网关 cli.php 远程命令执行漏洞	network/ruijie/RUIJIE-EG-RCE.md
+RUOYI-SHIRO-DESER	ruoyi	若依	CRITICAL		若依CMS Shiro反序列化远程代码执行漏洞	web/ruoyi/RUOYI-SHIRO-DESER.md
+RUOYI-SQLI	ruoyi	若依	HIGH		若依CMS 后台SQL注入漏洞	web/ruoyi/RUOYI-SQLI.md
+S2-001	struts2	Apache	CRITICAL		Struts2 S2-001 远程代码执行漏洞	middleware/struts2/S2-001.md
+S2-005	struts2	Apache	CRITICAL		Struts2 S2-005 远程代码执行漏洞	middleware/struts2/S2-005.md
+S2-007	struts2	Apache	CRITICAL		Struts2 S2-007 远程代码执行漏洞	middleware/struts2/S2-007.md
+S2-008	struts2	Apache	CRITICAL		Struts2 S2-008 远程代码执行漏洞	middleware/struts2/S2-008.md
+S2-009	struts2	Apache	CRITICAL		Struts2 S2-009 远程代码执行漏洞	middleware/struts2/S2-009.md
+S2-012	struts2	Apache	CRITICAL		Struts2 S2-012 远程代码执行漏洞	middleware/struts2/S2-012.md
+S2-013	struts2	Apache	CRITICAL		Struts2 S2-013/S2-014 远程代码执行漏洞	middleware/struts2/S2-013.md
+S2-015	struts2	Apache	CRITICAL		Struts2 S2-015 远程代码执行漏洞	middleware/struts2/S2-015.md
+S2-016	struts2	Apache	CRITICAL		Struts2 S2-016 远程代码执行漏洞	middleware/struts2/S2-016.md
+S2-029	struts2	Apache	HIGH		Struts2 S2-029 OGNL 注入远程代码执行（CVE-2016-0785）	middleware/struts2/S2-029.md
+S2-032	struts2	Apache	CRITICAL		Struts2 S2-032 远程代码执行漏洞（CVE-2016-3081）	middleware/struts2/S2-032.md
+S2-033	struts2	Apache	CRITICAL		Struts2 S2-033 REST 插件 OGNL 注入远程代码执行（CVE-2016-3087）	middleware/struts2/S2-033.md
+S2-037	struts2	Apache	CRITICAL		Struts2 S2-037 REST 插件 OGNL 注入远程代码执行（CVE-2016-4438）	middleware/struts2/S2-037.md
+S2-045	struts2	Apache	CRITICAL		Struts2 S2-045 远程代码执行漏洞（CVE-2017-5638）	middleware/struts2/S2-045.md
+S2-046	struts2	Apache	CRITICAL		Struts2 S2-046 远程代码执行漏洞（CVE-2017-5638）	middleware/struts2/S2-046.md
+S2-048	struts2	Apache	CRITICAL		Struts2 S2-048 远程代码执行漏洞	middleware/struts2/S2-048.md
+S2-052	struts2	Apache	CRITICAL		Struts2 S2-052 远程代码执行漏洞	middleware/struts2/S2-052.md
+S2-053	struts2	Apache	CRITICAL		Struts2 S2-053 远程代码执行漏洞	middleware/struts2/S2-053.md
+S2-057	struts2	Apache	CRITICAL		Struts2 S2-057 远程命令执行漏洞（CVE-2018-11776）	middleware/struts2/S2-057.md
+S2-059	struts2	Apache	CRITICAL		Struts2 S2-059 远程代码执行漏洞（CVE-2019-0230）	middleware/struts2/S2-059.md
+S2-061	struts2	Apache	CRITICAL		Struts2 S2-061 远程命令执行漏洞（CVE-2020-17530）	middleware/struts2/S2-061.md
+S2-066	struts2	Apache	CRITICAL		Struts2 S2-066 文件上传路径穿越漏洞（CVE-2023-50164）	middleware/struts2/S2-066.md
+S2-067	struts2	Apache	CRITICAL		Struts2 S2-067 文件上传路径穿越漏洞（CVE-2024-53677）	middleware/struts2/S2-067.md
+S3-ACCOUNT-ID-ENUM	aws-s3	Amazon	MEDIUM		S3 Bucket Account ID 侧信道枚举 (s3:ResourceAccount)	cloud/aws-s3/S3-ACCOUNT-ID-ENUM.md
+S3-PATH-TRAVERSAL-OSPATH	aws-s3	Amazon	HIGH		S3 路径穿越 — Python os.path.join 绝对路径绕过	cloud/aws-s3/S3-PATH-TRAVERSAL-OSPATH.md
+SANGFOR-AD-LOGIN-RCE	sangfor	深信服	CRITICAL		深信服应用交付管理系统 login 远程命令执行漏洞	web/sangfor/SANGFOR-AD-LOGIN-RCE.md
+SANGFOR-EDR-RCE	sangfor	深信服	CRITICAL		深信服 EDR c.php 远程命令执行漏洞 (CNVD-2020-46552)	web/sangfor/SANGFOR-EDR-RCE.md
+SANGFOR-NGAF-RCE	sangfor-ngaf	Sangfor (深信服)	CRITICAL		深信服 NGAF 下一代防火墙 login.cgi 远程命令执行漏洞	network/sangfor-ngaf/SANGFOR-NGAF-RCE.md
+SCRAPY-SCRAPYD-UNACC	scrapy	scrapy	CRITICAL		scrapyd 未授权访问导致远程代码执行漏洞	middleware/scrapy/SCRAPY-SCRAPYD-UNACC.md
+SEEYON-A6-INFO-LEAK	seeyon-oa	北京致远互联	HIGH		致远OA A6 信息泄露（数据库配置/Session）	web/seeyon-oa/SEEYON-A6-INFO-LEAK.md
+SEEYON-A6-SQLI-RCE	seeyon-oa	致远互联	CRITICAL		致远OA A6 test.jsp/setextno.jsp SQL注入写入Webshell	web/seeyon-oa/SEEYON-A6-SQLI-RCE.md
+SEEYON-AJAX-UPLOAD-RCE	seeyon-oa	北京致远互联	CRITICAL		致远OA ajax.do 未授权文件上传 RCE	web/seeyon-oa/SEEYON-AJAX-UPLOAD-RCE.md
+SEEYON-M1SERVER-DESER-RCE	seeyon-oa	北京致远互联	CRITICAL		致远OA M1Server userTokenService 反序列化 RCE	web/seeyon-oa/SEEYON-M1SERVER-DESER-RCE.md
+SEEYON-PASSWORD-RESET	seeyon-oa	北京致远互联	CRITICAL		致远OA 未授权短信验证码绕过重置密码	web/seeyon-oa/SEEYON-PASSWORD-RESET.md
+SEEYON-SESSION-LEAK	seeyon-oa	北京致远互联	CRITICAL		致远OA Session 泄露导致任意管理员登录	web/seeyon-oa/SEEYON-SESSION-LEAK.md
+SEEYON-WPSASSIST-UPLOAD	seeyon-oa	北京致远互联	CRITICAL		致远OA wpsAssistServlet 任意文件上传	web/seeyon-oa/SEEYON-WPSASSIST-UPLOAD.md
+SHIZIYUCMS-MULTI-UPLOAD	shiziyucms	狮子鱼CMS	CRITICAL		狮子鱼CMS 多接口任意文件上传漏洞	web/shiziyucms/SHIZIYUCMS-MULTI-UPLOAD.md
+SHOPXO-FILE-READ	shopxo	ShopXO	HIGH		ShopXO 任意文件读取漏洞 (CNVD-2021-15822)	web/shopxo/SHOPXO-FILE-READ.md
+SHOWDOC-3.2.5-SQLI	showdoc	ShowDoc	HIGH		ShowDoc SQL注入漏洞	middleware/showdoc/SHOWDOC-3.2.5-SQLI.md
+SKYWALKING-8.3.0-SQLI	skywalking	Apache	HIGH		Apache SkyWalking SQL注入漏洞	middleware/skywalking/SKYWALKING-8.3.0-SQLI.md
+SMARTBI-RCE	smartbi	Smartbi	CRITICAL		Smartbi 大数据分析平台 RMIServlet 远程命令执行漏洞	web/smartbi/SMARTBI-RCE.md
+SMARTOA-FILE-READ	smartoa	智明协同	HIGH		智明SmartOA EmailDownload.ashx 任意文件下载漏洞	web/smartoa/SMARTOA-FILE-READ.md
+SNS-SUBSCRIBE-PROTOCOL-BYPASS	aws-sns	Amazon	HIGH		SNS 订阅条件绕过 — HTTPS 协议 Endpoint 构造	cloud/aws-sns/SNS-SUBSCRIBE-PROTOCOL-BYPASS.md
+SOLR-LOG4J-RCE	solr	Apache	CRITICAL		Apache Solr Log4j 组件远程代码执行漏洞	middleware/solr/SOLR-LOG4J-RCE.md
+SOLR-REMOTE-STREAMING-FILEREAD	solr	Apache	HIGH		Apache Solr RemoteStreaming 任意文件读取和SSRF漏洞	middleware/solr/SOLR-REMOTE-STREAMING-FILEREAD.md
+SPARK-UNACC	spark	Apache	CRITICAL		Apache Spark 未授权访问导致远程代码执行漏洞	middleware/spark/SPARK-UNACC.md
+SPIDERFLOW-RCE	spiderflow	SpiderFlow	CRITICAL		SpiderFlow save 远程命令执行漏洞	web/spiderflow/SPIDERFLOW-RCE.md
+SPRING-CLOUD-FUNCTION-SPEL	spring-cloud	Spring	CRITICAL		Spring Cloud Function SpEL 远程命令执行漏洞 (CVE-2022-22963)	middleware/spring-cloud/SPRING-CLOUD-FUNCTION-SPEL.md
+Shiro-550	shiro	Apache	CRITICAL		Apache Shiro RememberMe 反序列化 RCE	middleware/shiro/Shiro-550.md
+TAIJI-GOV-SERVICE-CENTER-IDOR	taiji	深圳太极软件有限公司（Shenzhen Taiji）	HIGH		深圳太极政府服务中心系统通用多处越权漏洞（wooyun-2014-066231）	web/taiji/TAIJI-GOV-SERVICE-CENTER-IDOR.md
+TGWUI-UNACC-RCE	text-generation-webui	oobabooga	CRITICAL		text-generation-webui 未授权访问与代码执行漏洞	ai/text-generation-webui/TGWUI-UNACC-RCE.md
+THINKPHP-2-RCE	thinkphp	ThinkPHP	CRITICAL		ThinkPHP 2.x 任意代码执行漏洞	web/thinkphp/THINKPHP-2-RCE.md
+THINKPHP-5-RCE	thinkphp	ThinkPHP	CRITICAL		ThinkPHP5 5.0.22/5.1.29 远程代码执行漏洞	web/thinkphp/THINKPHP-5-RCE.md
+THINKPHP-5.0.23-RCE	thinkphp	ThinkPHP	CRITICAL		ThinkPHP5 5.0.23 远程代码执行漏洞	web/thinkphp/THINKPHP-5.0.23-RCE.md
+THINKPHP-IN-SQLINJECTION	thinkphp	ThinkPHP	HIGH		ThinkPHP5 SQL注入漏洞	web/thinkphp/THINKPHP-IN-SQLINJECTION.md
+THINKPHP-LANG-RCE	thinkphp	ThinkPHP	CRITICAL		ThinkPHP 多语言本地文件包含漏洞	web/thinkphp/THINKPHP-LANG-RCE.md
+TOMCAT-TOMCAT8	tomcat	Apache	CRITICAL		Tomcat7+ 弱口令 && 后台Getshell漏洞	middleware/tomcat/TOMCAT-TOMCAT8.md
+TONGDA-API-ALI-UPLOAD	tongda-oa	北京通达信科	CRITICAL		通达OA v11.8 api.ali.php 任意文件上传	web/tongda-oa/TONGDA-API-ALI-UPLOAD.md
+TONGDA-LOGIN-BYPASS	tongda-oa	北京通达信科	CRITICAL		通达OA 多版本认证绕过任意用户登录	web/tongda-oa/TONGDA-LOGIN-BYPASS.md
+TONGDA-SWFUPLOAD-SQLI	tongda-oa	通达信科	HIGH		通达OA v11.5 swfupload_new.php SQL注入漏洞	web/tongda-oa/TONGDA-SWFUPLOAD-SQLI.md
+TONGDA-V116-PRINT-DELETE-RCE	tongda-oa	北京通达信科	CRITICAL		通达OA v11.6 print.php 文件删除+未授权上传 RCE	web/tongda-oa/TONGDA-V116-PRINT-DELETE-RCE.md
+TONGDA-V118-GETWAY-RFI	tongda-oa	北京通达信科	CRITICAL		通达OA v11.8 getway.php 远程文件包含	web/tongda-oa/TONGDA-V118-GETWAY-RFI.md
+TONGDA-V119-GETDATA-RCE	tongda-oa	北京通达信科	CRITICAL		通达OA v11.9 getdata 接口任意命令执行	web/tongda-oa/TONGDA-V119-GETDATA-RCE.md
+TONGDA-V2017-FILE-READ	tongda-oa	通达信科	HIGH		通达OA v2017 video_file.php 任意文件下载漏洞	web/tongda-oa/TONGDA-V2017-FILE-READ.md
+TOPSEC-TOPAPP-RCE	topsec	天融信	CRITICAL		天融信 TopApp-LB 负载均衡系统远程命令执行漏洞	web/topsec/TOPSEC-TOPAPP-RCE.md
+TRS-TEST-RCE	trs	拓尔思	CRITICAL		拓尔思 TRS 媒资管理系统 testCommandExecutor.jsp 远程命令执行漏洞	web/trs/TRS-TEST-RCE.md
+TRS-WCM-READ_IMAGE-DOWNLOAD	trs-wcm	北京拓尔思信息技术股份有限公司	HIGH		TRS WCM read_image.jsp 任意文件下载漏洞（SSV-94688）	web/trs-wcm/TRS-WCM-READ_IMAGE-DOWNLOAD.md
+TRS-WCM-WEBSERVICE-FILE-WRITE	trs-wcm	北京拓尔思信息技术股份有限公司	CRITICAL		TRS WCM 6.X WebService templateservicefacade 任意文件写入漏洞（wooyun-2013-034315 / SSV-62530）	web/trs-wcm/TRS-WCM-WEBSERVICE-FILE-WRITE.md
+UEDITOR-NET-UPLOAD	ueditor	Baidu	CRITICAL		UEditor .NET 版 catchimage 远程文件上传漏洞	web/ueditor/UEDITOR-NET-UPLOAD.md
+UEDITOR-SSRF	ueditor	Baidu	HIGH		UEditor catchimage SSRF 漏洞	web/ueditor/UEDITOR-SSRF.md
+UWSGI-UNACC	uwsgi	uWSGI	HIGH		uWSGI 未授权访问漏洞	middleware/uwsgi/UWSGI-UNACC.md
+V2BOARD-1.6-PRIVILEGE-ESCALATION	v2board	V2board	HIGH		V2board 1.6.1 提权漏洞	middleware/v2board/V2BOARD-1.6-PRIVILEGE-ESCALATION.md
+VCENTER-FILE-READ	vcenter	VMware	HIGH		VMware vCenter Server EAM 任意文件读取漏洞	middleware/vcenter/VCENTER-FILE-READ.md
+VLLM-UNACC	vllm	vLLM Project	HIGH		vLLM API 未授权访问漏洞	ai/vllm/VLLM-UNACC.md
+WANHU-FILE-READ	wanhu-oa	万户网络	HIGH		万户OA ezOFFICE 多接口任意文件读取漏洞	web/wanhu-oa/WANHU-FILE-READ.md
+WANHU-FILE-UPLOAD	wanhu-oa	万户网络	CRITICAL		万户OA ezOFFICE 多接口任意文件上传漏洞	web/wanhu-oa/WANHU-FILE-UPLOAD.md
+WANHU-SQLI	wanhu-oa	万户网络	HIGH		万户OA ezOFFICE DocumentEdit.jsp SQL注入漏洞	web/wanhu-oa/WANHU-SQLI.md
+WANHU-XXE	wanhu-oa	万户网络	HIGH		万户OA ezOFFICE TeleConferenceService XXE注入漏洞	web/wanhu-oa/WANHU-XXE.md
+WEAVER-DBCONFIG-LEAK	weaver-oa	泛微网络	HIGH		泛微OA DBconfigReader.jsp 数据库配置泄露	web/weaver-oa/WEAVER-DBCONFIG-LEAK.md
+WEAVER-ECOLOGY-BSH-RCE	weaver-oa	泛微网络	CRITICAL		泛微OA E-Cology BshServlet 远程代码执行漏洞	web/weaver-oa/WEAVER-ECOLOGY-BSH-RCE.md
+WEAVER-ECOLOGY-FILEREAD	weaver-oa	泛微网络	HIGH		泛微OA E-Cology 任意文件读取漏洞	web/weaver-oa/WEAVER-ECOLOGY-FILEREAD.md
+WEAVER-ECOLOGY-GETFILEVIEWURL-SSRF	weaver-oa	泛微网络	MEDIUM		泛微 E-Cology getFileViewUrl 接口 SSRF 漏洞	web/weaver-oa/WEAVER-ECOLOGY-GETFILEVIEWURL-SSRF.md
+WEAVER-ECOLOGY-SQLI	weaver-oa	泛微网络	HIGH		泛微OA E-Cology WorkflowServiceXml SQL注入漏洞	web/weaver-oa/WEAVER-ECOLOGY-SQLI.md
+WEAVER-ECOLOGY-UPLOAD-RCE	weaver-oa	泛微网络	CRITICAL		泛微OA E-Cology 多接口任意文件上传	web/weaver-oa/WEAVER-ECOLOGY-UPLOAD-RCE.md
+WEAVER-EOFFICE-UPLOAD-RCE	weaver-oa	泛微网络	CRITICAL		泛微 E-Office 多路径任意文件上传	web/weaver-oa/WEAVER-EOFFICE-UPLOAD-RCE.md
+WEAVER-ETEAMS-IDOR-USERINFO	weaver-oa	泛微网络	MEDIUM		泛微 eteams OA 越权修改任意用户信息漏洞（wooyun-2014-072571）	web/weaver-oa/WEAVER-ETEAMS-IDOR-USERINFO.md
+WEAVER-OA-AUTH-BYPASS	weaver-oa	泛微网络	CRITICAL		泛微OA ofsLogin/VerifyQuickLogin 任意用户登录	web/weaver-oa/WEAVER-OA-AUTH-BYPASS.md
+WEAVER-WORKFLOWSERVICE-RCE	weaver-oa	泛微网络	CRITICAL		泛微OA E-Cology WorkflowServiceXml XStream反序列化RCE	web/weaver-oa/WEAVER-WORKFLOWSERVICE-RCE.md
+WEBLOGIC-SSRF	weblogic	Oracle	HIGH		Weblogic UDDI Explorer SSRF漏洞	middleware/weblogic/WEBLOGIC-SSRF.md
+WEBLOGIC-WEAK-UPLOAD	weblogic	Oracle	HIGH		WebLogic 弱口令后台部署 War 包 getshell	middleware/weblogic/WEBLOGIC-WEAK-UPLOAD.md
+WEBLOGIC-WEAK_PASSWORD	weblogic	Oracle	CRITICAL		WebLogic 弱口令、任意文件读取与远程代码执行	middleware/weblogic/WEBLOGIC-WEAK_PASSWORD.md
+WEIPHP-FILE-READ	weiphp	WeiPHP	HIGH		WeiPHP 5.0 前台任意文件读取漏洞 (CNVD-2020-68596)	web/weiphp/WEIPHP-FILE-READ.md
+WEWORK-AGENTINFO-LEAK	wework	Tencent	MEDIUM		企业微信 agentinfo 接口敏感信息泄露	web/wework/WEWORK-AGENTINFO-LEAK.md
+WORDPRESS-PWNSCRIPTUM	wordpress	WordPress	CRITICAL		WordPress 4.6 任意命令执行漏洞（PwnScriptum）	web/wordpress/WORDPRESS-PWNSCRIPTUM.md
+WP-3DPRINT-UPLOAD	wordpress	WordPress	CRITICAL		WordPress 3DPrint Lite 插件未授权文件上传漏洞	web/wordpress/WP-3DPRINT-UPLOAD.md
+XXL-JOB-DEFAULT-TOKEN	xxl-job	XXL-JOB	CRITICAL		XXL-JOB 默认 accessToken 身份认证绕过漏洞	web/xxl-job/XXL-JOB-DEFAULT-TOKEN.md
+XXL-JOB-UNACC	xxl-job	XXL-JOB	CRITICAL		XXL-JOB executor 未授权访问漏洞	web/xxl-job/XXL-JOB-UNACC.md
+YAPI-MONGODB-INJ	yapi	YApi	CRITICAL		YApi NoSQL注入导致远程命令执行漏洞	middleware/yapi/YAPI-MONGODB-INJ.md
+YAPI-UNACC	yapi	YApi	CRITICAL		YApi 开放注册导致RCE	middleware/yapi/YAPI-UNACC.md
+YIMI-FILE-READ	yimi-oa	一米OA	HIGH		一米OA getfile.jsp 任意文件读取漏洞	web/yimi-oa/YIMI-FILE-READ.md
+YONGYOU-GRP-U8-RCE	yongyou	用友	CRITICAL		用友 GRP-U8 SQL注入/任意文件上传 RCE	web/yongyou/YONGYOU-GRP-U8-RCE.md
+YONGYOU-KSOA-UPLOAD	yongyou	用友网络	CRITICAL		用友时空 KSOA ImageUpload 任意文件上传漏洞	web/yongyou/YONGYOU-KSOA-UPLOAD.md
+YONGYOU-MOBILE-UPLOAD	yongyou	用友网络	CRITICAL		用友移动管理系统 uploadApk.do 任意文件上传漏洞	web/yongyou/YONGYOU-MOBILE-UPLOAD.md
+YONGYOU-NC-DESER-RCE	yongyou	用友	CRITICAL		用友 NC FileReceiveServlet/XbrlPersistence 反序列化 RCE	web/yongyou/YONGYOU-NC-DESER-RCE.md
+YONGYOU-NC-JSINVOKE-RCE	yongyou	用友	CRITICAL		用友 NC Cloud jsinvoke JNDI/EL表达式注入 RCE	web/yongyou/YONGYOU-NC-JSINVOKE-RCE.md
+YONGYOU-U8-CLOUD-UPLOAD	yongyou	用友网络	CRITICAL		用友 U8 Cloud upload.jsp 任意文件上传漏洞	web/yongyou/YONGYOU-U8-CLOUD-UPLOAD.md
+YONGYOU-U8-CRM-RCE	yongyou	用友网络	CRITICAL		用友 U8 CRM getemaildata.php 任意文件上传/读取漏洞	web/yongyou/YONGYOU-U8-CRM-RCE.md
+ZENTAO-RCE	zentao	青岛易软天创	CRITICAL		禅道项目管理系统远程代码执行漏洞	web/zentao/ZENTAO-RCE.md
+ZENTAO-SQLI	zentao	青岛易软天创	HIGH		禅道项目管理系统SQL注入漏洞	web/zentao/ZENTAO-SQLI.md
+ZHIXIANG-SQLI	zhixiang-oa	致翔软件	HIGH		致翔OA msglog.aspx SQL注入漏洞	web/zhixiang-oa/ZHIXIANG-SQLI.md
+ZZZCMS-SSTI-RCE	zzzcms	zzzcms	CRITICAL		zzzcms v1.7.5 前台模板注入远程命令执行漏洞	web/zzzcms/ZZZCMS-SSTI-RCE.md
