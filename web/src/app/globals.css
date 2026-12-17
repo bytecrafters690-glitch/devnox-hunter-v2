@@ -1,0 +1,289 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* DEVNOX design system -------------------------------------------------------
+   Identity: deep ink/slate neutrals with a single signature teal accent.
+   Teal reads as "verified / safe to proceed" in security tooling and stays
+   distinct from the amber warning and red danger status colours, so brand
+   and status never compete. The sidebar is deep ink in both modes; content
+   is slate-tinted light (DEVNOX Light) or ink dark (DEVNOX Dark, default).
+   Radius is a restrained 8px; surfaces are flat borders, not glows. */
+@import "../styles/presets/devnox-contrast.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-danger: var(--danger);
+  --color-danger-foreground: var(--danger-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --font-heading: var(--font-sans);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+/* DEVNOX Light (default preset, light mode) */
+:root {
+  --radius: 0.5rem;
+  --background: oklch(0.977 0.004 235);
+  --foreground: oklch(0.21 0.03 250);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.03 250);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.03 250);
+  --primary: oklch(0.51 0.085 192);
+  --primary-foreground: oklch(0.99 0.005 190);
+  --secondary: oklch(0.94 0.008 235);
+  --secondary-foreground: oklch(0.27 0.03 250);
+  --muted: oklch(0.955 0.006 235);
+  --muted-foreground: oklch(0.46 0.025 250);
+  --accent: oklch(0.94 0.02 195);
+  --accent-foreground: oklch(0.37 0.07 195);
+  --destructive: oklch(0.52 0.19 25);
+  --success: oklch(0.5 0.12 160);
+  --success-foreground: oklch(0.99 0.005 160);
+  --warning: oklch(0.54 0.13 68);
+  --warning-foreground: oklch(0.99 0.01 80);
+  --danger: oklch(0.52 0.19 25);
+  --danger-foreground: oklch(0.99 0.005 25);
+  --info: oklch(0.51 0.11 245);
+  --info-foreground: oklch(0.99 0.005 245);
+  --border: oklch(0.9 0.01 240);
+  --input: oklch(0.65 0.02 240);
+  --ring: oklch(0.6 0.1 192);
+  --chart-1: oklch(0.55 0.1 192);
+  --chart-2: oklch(0.45 0.04 250);
+  --chart-3: oklch(0.68 0.13 72);
+  --chart-4: oklch(0.55 0.11 245);
+  --chart-5: oklch(0.72 0.07 185);
+  --sidebar: oklch(0.19 0.03 252);
+  --sidebar-foreground: oklch(0.87 0.015 240);
+  --sidebar-primary: oklch(0.72 0.11 190);
+  --sidebar-primary-foreground: oklch(0.16 0.03 252);
+  --sidebar-accent: oklch(0.27 0.035 252);
+  --sidebar-accent-foreground: oklch(0.98 0.005 240);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.72 0.11 190);
+
+  /* fonts: Inter (UI) + JetBrains Mono (code/terminal), self-hosted */
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+/* DEVNOX Dark (default preset, dark mode — the product default) */
+.dark {
+  --background: oklch(0.165 0.022 252);
+  --foreground: oklch(0.93 0.01 240);
+  --card: oklch(0.205 0.025 252);
+  --card-foreground: oklch(0.93 0.01 240);
+  --popover: oklch(0.225 0.025 252);
+  --popover-foreground: oklch(0.93 0.01 240);
+  --primary: oklch(0.72 0.11 190);
+  --primary-foreground: oklch(0.16 0.03 252);
+  --secondary: oklch(0.26 0.028 252);
+  --secondary-foreground: oklch(0.93 0.01 240);
+  --muted: oklch(0.24 0.025 252);
+  --muted-foreground: oklch(0.71 0.02 245);
+  --accent: oklch(0.29 0.04 200);
+  --accent-foreground: oklch(0.87 0.06 190);
+  --destructive: oklch(0.68 0.17 25);
+  --success: oklch(0.72 0.13 160);
+  --success-foreground: oklch(0.16 0.03 160);
+  --warning: oklch(0.78 0.13 75);
+  --warning-foreground: oklch(0.2 0.04 75);
+  --danger: oklch(0.68 0.17 25);
+  --danger-foreground: oklch(0.16 0.03 25);
+  --info: oklch(0.72 0.11 245);
+  --info-foreground: oklch(0.16 0.03 245);
+  --border: oklch(1 0 0 / 9%);
+  --input: oklch(1 0 0 / 34%);
+  --ring: oklch(0.72 0.11 190);
+  --chart-1: oklch(0.72 0.11 190);
+  --chart-2: oklch(0.7 0.03 245);
+  --chart-3: oklch(0.78 0.13 75);
+  --chart-4: oklch(0.7 0.11 245);
+  --chart-5: oklch(0.6 0.08 185);
+  --sidebar: oklch(0.14 0.025 252);
+  --sidebar-foreground: oklch(0.87 0.015 240);
+  --sidebar-primary: oklch(0.72 0.11 190);
+  --sidebar-primary-foreground: oklch(0.16 0.03 252);
+  --sidebar-accent: oklch(0.24 0.032 252);
+  --sidebar-accent-foreground: oklch(0.98 0.005 240);
+  --sidebar-border: oklch(1 0 0 / 9%);
+  --sidebar-ring: oklch(0.72 0.11 190);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans), system-ui, sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    letter-spacing: -0.006em;
+  }
+  html {
+    @apply font-sans;
+  }
+  ::selection {
+    background: oklch(0.72 0.11 190 / 35%);
+  }
+
+  /* Raw interactive elements (hand-rolled buttons/links) get the same
+     visible keyboard focus as the component primitives. :where() keeps
+     specificity at zero so component focus rings still win. */
+  :where(button, a, [tabindex], summary):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* Scrollable tab strips / chip rows without a visible scrollbar. */
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Terminal/log blocks scroll inside themselves instead of stretching the
+     page; wrapping variants keep wrapping (overflow only kicks in when a
+     line truly cannot wrap). */
+  pre {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  /* Typography floor: micro text never renders below 11px, whatever utility
+     a page asks for. Dense data stays dense; it just stays legible. */
+  [class~="text-[8px]"],
+  [class~="text-[9px]"],
+  [class~="text-[10px]"] {
+    font-size: 0.6875rem;
+    line-height: 1rem;
+  }
+
+  html[data-font="inter"] body {
+    --font-sans: var(--font-inter);
+  }
+  html[data-font="geist"] body {
+    --font-sans: var(--font-geist);
+  }
+  html[data-font="jetBrainsMono"] body {
+    --font-sans: var(--font-jetbrains-mono);
+  }
+  html[data-font="geistMono"] body {
+    --font-sans: var(--font-geist-mono);
+  }
+}
+
+html {
+  overscroll-behavior: none;
+}
+
+.disable-transitions * {
+  transition: none !important;
+}
+
+[data-print-root] {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: Letter;
+    margin: 0;
+  }
+
+  html,
+  body {
+    width: 8.5in !important;
+    height: 11in !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+
+  body > *:not([data-print-root]) {
+    display: none !important;
+  }
+
+  [data-print-root] {
+    display: block !important;
+    width: 8.5in !important;
+    height: 11in !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    background: white !important;
+  }
+
+  [data-print-root] [data-print-paper] {
+    width: 8.5in !important;
+    height: 11in !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+
+  [data-print-root] [data-print-paper],
+  [data-print-root] [data-print-paper] * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
